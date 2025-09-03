@@ -1,0 +1,14 @@
+notation,name.en,name.id,description.en,description.id
+basins,within basins,cekungan,A depression of the sea floor more or less equidimensional in form and of very variable extent,Depresi dasar laut yang bentuknya kurang lebih sama dan dengan luas yang sangat bervariasi
+guyots,within guyots,guyot,An undersea mountain having a comparatively smooth flat top. Also called a table mount,Sebuah gunung bawah laut yang memiliki puncak datar yang relatif mulus. Juga disebut dudukan meja
+hills,within hills,bukit,"Medium relief  (differences 250-1000 m within 5-10 km range) on land, tending to divergent form","Relief sedang (perbedaan 250-1000 m dalam jarak 5-10 km) di darat, cenderung bentuk divergen"
+hollows,within hollows,lubang,"Low relief  (differences 30-250 m within 5-10 km range) on land, tending to convergent form","Relief rendah (perbedaan 30-250 m dalam jarak 5-10 km) di darat, cenderung berbentuk konvergen"
+mountains,within mountains,pengunungan,High relief (differences > 1000 m within 5-10 km range) on land,Relief tinggi (perbedaan > 1000 m dalam jarak 5-10 km) di darat
+inapplicable,inapplicable,tidak dapat diterapkan,None of the codes in the table are applicable in the context of this particular station/platform.,Tak satu pun dari kode dalam tabel yang berlaku dalam konteks stasiun/platform tertentu ini.
+plains,within plains,dataran,Very low relief  (differences <30 m within 5-10 km range) on land,Relief sangat rendah (perbedaan <30 m dalam jarak 5-10 km) di darat
+ridges,within ridges,punggung bukit,"A long, narrow elevation with steep sides; or: A long, narrow elevation often separating ocean basins; or: The major oceanic mountain systems of global extent",Elevasi yang panjang dan sempit dengan sisi yang curam; atau: Ketinggian yang panjang dan sempit sering memisahkan cekungan laut; atau: Sistem pegunungan samudera utama yang luasnya global
+rises,within rises,bukit kecil,"Low relief (differences 30-250 m within 5-10 km range) on land, tending to divergent form","Relief rendah (selisih 30-250 m dalam jarak 5-10 km) di darat, bentuk cenderung divergen"
+seaMounts,within sea mounts,gunung laut,An isolated or comparatively isolated elevation rising 1 000 meters or more from the sea floor and of limited extent across the summit,Ketinggian yang terisolasi atau relatif terisolasi yang naik 1.000 meter atau lebih dari dasar laut dan dengan luas terbatas melintasi puncak
+trenches,within trenches,parit,"A long, narrow and deep depression of the sea floor with relatively steep sides","Depresi dasar laut yang panjang, sempit dan dalam dengan sisi yang relatif curam"
+valleys,within valleys,lembah,"Medium relief (differences 250-1000 m within 5-10 km range) on land, tending to convergent form","Relief sedang (perbedaan 250-1000 m dalam jarak 5-10 km) di darat, cenderung berbentuk konvergen"
+unknown,unknown,tidak diketahui,The topographic context is unknown.,Konteks topografi tidak diketahui.

@@ -1,0 +1,8 @@
+notation,name.en,name.id,description.en,description.id
+class1,Class 1,Kelas 1,Exposure of instrument allows reference level measurements,Tutupan terhadap instrumen ...
+class2,Class 2,Kelas 2,Exposure of instrument has small or infrequence influence on measurement,Tutupan terhadap instrumen jarang
+class3,Class 3,Kelas 3,Exposure of instrument leads to increased uncertainty or occasional invalid measurements,Tutupan terhadap instrumen 
+class4,Class 4,Kelas 4,Exposure of instrument leads to high uncertainty or regular invalid measurements,Tutupan terhadap instrumen 
+class5,Class 5,Kelas 5,Exposure of instrument leads to invalid measurements,Tutupan terhadap instrumen 
+inapplicable,inapplicable,,None of the codes in the table are applicable in the context of this particular observation,
+unknown,unknown,,Classification unknown,Tidak diketahui klasifikasinya

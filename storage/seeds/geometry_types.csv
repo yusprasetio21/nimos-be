@@ -1,0 +1,9 @@
+notation,name.en,name.id,description.en,description.id
+point,Point,Titik,a zero-dimensional feature,fitur dimensi nol
+totalColumn,Total column,Jumlah kolom,the integral of the vertical distribution of a feature,integral dari distribusi vertikal suatu fitur
+verticalProfile,Vertical profile,Profil vertikal,synonymous to vertical distribution of a feature,sinonim dengan distribusi vertikal fitur
+line,Line,Garis,"a one-dimensional feature, either a straight line, or a curve; synonymous with trajectory","fitur satu dimensi, baik garis lurus, atau kurva; identik dengan lintasan"
+area,Area,Daerah,"a two-dimensional feature, either a plane, or some other surface","fitur dua dimensi, baik bidang, atau permukaan lainnya"
+volume,Volume,Volume,a three-dimensional feature,fitur tiga dimensi
+unknown,unknown,tidak dikenal,observing geometry unknown,mengamati geometri tidak diketahui
+inapplicable,inapplicable,tidak dapat diterapkan,observing geometry inapplicable,mengamati geometri tidak dapat diterapkan

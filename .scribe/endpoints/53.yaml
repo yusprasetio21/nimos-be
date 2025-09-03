@@ -1,0 +1,31 @@
+name: 'SampleTreatment List'
+description: |-
+
+  APIs for viewing sample_treatment list
+endpoints:
+  -
+    httpMethods:
+      - GET
+    uri: api/lists/types/sample-treatments
+    metadata:
+      title: 'Display a listing of the resource.'
+      description: ''
+      authenticated: false
+      custom: []
+    headers:
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters: []
+    queryParameters: []
+    bodyParameters: []
+    responses:
+      -
+        status: 200
+        content: '{"environment":{"application_name":"Sistem Metadata","laravel_version":"9.38.0","php_version":"8.1.11","composer_version":"2.4.3","environment":"local","debug_mode":"ENABLED","url":"localhost:${APP_PORT}","maintenance_mode":"OFF"},"cache":{"config":"CACHED","events":"NOT CACHED","routes":"CACHED","views":"NOT CACHED"},"drivers":{"broadcasting":"log","cache":"redis","database":"pgsql","logs":"stack \/ daily","mail":"smtp","octane":"swoole","queue":"redis","session":"redis"}}'
+        headers:
+          cache-control: 'no-cache, private'
+          content-type: application/json
+          vary: Origin
+          set-cookie: 'XSRF-TOKEN=eyJpdiI6IlBpRGtQZnRtVTQ5akI0TWxWRUhYbEE9PSIsInZhbHVlIjoiL2orc0tGYU1PdEpCckdKelJwQnhwNEpXU0htUHE5NUtwQkhoK0dsTkIrbFJYV0R0L1RBbVVLdjEvNUNPWDZBZmNQNjFkTVR3R0MyaUltRWM3RWxvdU5YYzdXU0dUZFdac2htNDdEa2E5djlrZVNxeEYrWDVHamg0djhJZjFzMmgiLCJtYWMiOiJmNzJjZDEwZDg0MmI4MDhjMzg3YWFmN2MzNWRlMWI0Y2VkNDEwZDA2ZDc2ZWMyNzA2OGJlMDI1NWJkYTYzOGIwIiwidGFnIjoiIn0%3D; expires=Wed, 02 Nov 2022 12:25:07 GMT; Max-Age=7200; path=/; domain=localhost; samesite=lax; sistem_metadata_session=eyJpdiI6Ii8xWG5waFRMdHpZTjhFalJ0RkVEVEE9PSIsInZhbHVlIjoiSDNZQkxYck5GUW90NjQwaUV2NXBGVWJOWVo3b01Ia3JvS1Y3UGgrR2xrb0MrZ3QxRjhuOFBNVGNlZ3lkVzNyOFprVGY4VzExYm5XSVdRVnAvSXJnb3hjNEU0MmIvRXlkVDhVaUlpUzZJUjRldXNoRURmeGdwdWFsbHhSa3pialUiLCJtYWMiOiJhNzdkYTUwOWRhZTc4YTYzYzlmMzMzMjI3ZGYwNDIzMDAwYjk5ZDJlNzYzNGRmMzU2NzVkNWQ2MzViYTNkYWM3IiwidGFnIjoiIn0%3D; expires=Wed, 02 Nov 2022 12:25:07 GMT; Max-Age=7200; path=/; domain=localhost; httponly; samesite=lax'
+        description: null
+    responseFields: []

@@ -1,0 +1,86 @@
+name: "Stations' Contacts management"
+description: |-
+
+  APIs for viewing stations' contacts and assigning them
+endpoints:
+  -
+    httpMethods:
+      - GET
+    uri: 'api/stations/{station_id}/contacts'
+    metadata:
+      title: 'Display a listing of the resource.'
+      description: ''
+      authenticated: true
+      custom: []
+    headers:
+      Authorization: 'Bearer {YOUR_AUTH_KEY}'
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters:
+      station_id:
+        name: station_id
+        description: 'The ID of the station.'
+        required: true
+        example: 1
+        type: integer
+        custom: []
+    queryParameters: []
+    bodyParameters: []
+    responses:
+      -
+        status: 200
+        content: '{"environment":{"application_name":"Sistem Metadata","laravel_version":"9.38.0","php_version":"8.1.11","composer_version":"2.4.3","environment":"local","debug_mode":"ENABLED","url":"localhost:${APP_PORT}","maintenance_mode":"OFF"},"cache":{"config":"CACHED","events":"NOT CACHED","routes":"CACHED","views":"NOT CACHED"},"drivers":{"broadcasting":"log","cache":"redis","database":"pgsql","logs":"stack \/ daily","mail":"smtp","octane":"swoole","queue":"redis","session":"redis"}}'
+        headers:
+          cache-control: 'no-cache, private'
+          content-type: application/json
+          vary: Origin
+          set-cookie: 'XSRF-TOKEN=eyJpdiI6Inh5SEZEdHNMUzBLWGdlY0VLL3kwdkE9PSIsInZhbHVlIjoiOFo1UWZYU2tyYXF4ajBHdDdNNklybFJsVnRxVXRZMjdWWVRYRFdVaUhoZG1sM3pJWXlrSURSZmZ2ZVpKalVaeGhzNDFjL1A0MjJxNk9jbWpqbDRNM0JhUDRZd0xzWS85c0VycWs3VUpxdGhiT3ZJS21MYXN3OEJ1azhJbnFZdFYiLCJtYWMiOiI3NzA2M2RmOTk3ZTZjNjUwOThmZTdlZDM4MjZlNDljMDUwMzE5NDVlY2FkMGIzMjE0NjAzZGEzMjk4ZGU2ODgwIiwidGFnIjoiIn0%3D; expires=Wed, 02 Nov 2022 12:28:34 GMT; Max-Age=7200; path=/; domain=localhost; samesite=lax; sistem_metadata_session=eyJpdiI6IlJmSVgvdDhYaXdBTEMrNGtmeFY0bXc9PSIsInZhbHVlIjoibDFqMWhWRVFJUC8zR0RXZ0NzMVRnNElCVEVZbHQzNG5iZmJKcU5rd1RyVGRQMWJVamdndHVIQW13R0xsUzdKTFpScDdnbmtDVklvQUkrcGN5aG4rVmNPc2J0d0M4bzM5d3R0U2FySk9OSXIxeEMrSlVrOHdBZ29kbUwzUXdublkiLCJtYWMiOiJiYmJjNGMyNGU4YjZkZWNhZDM2YjM5NWM3YjU1OGRkMjQ2MDY2Y2M2NWRjMDA3YmZhNzViODU3OGVkZmI4ZmM2IiwidGFnIjoiIn0%3D; expires=Wed, 02 Nov 2022 12:28:34 GMT; Max-Age=7200; path=/; domain=localhost; httponly; samesite=lax'
+        description: null
+    responseFields: []
+  -
+    httpMethods:
+      - POST
+    uri: 'api/stations/{station_id}/contacts'
+    metadata:
+      title: 'Store a newly created resource in storage.'
+      description: ''
+      authenticated: true
+      custom: []
+    headers:
+      Authorization: 'Bearer {YOUR_AUTH_KEY}'
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters:
+      station_id:
+        name: station_id
+        description: 'The ID of the station.'
+        required: true
+        example: 1
+        type: integer
+        custom: []
+    queryParameters: []
+    bodyParameters:
+      contacts:
+        name: contacts
+        description: ''
+        required: false
+        example:
+          - []
+        type: 'object[]'
+        custom: []
+      'contacts[].user_id':
+        name: 'contacts[].user_id'
+        description: ''
+        required: true
+        example: quibusdam
+        type: string
+        custom: []
+      'contacts[].station_roles':
+        name: 'contacts[].station_roles'
+        description: ''
+        required: false
+        example: aliquid
+        type: string
+        custom: []
+    responses: []
+    responseFields: []

@@ -1,0 +1,106 @@
+notation,name.en,name.id,description.en,description.id
+barren,Barren or sparsely vegetated,Tandus atau jarang bervegetasi,NA,NA
+closedShrublands,Closed shrublands,Lahan semak tertutup,NA,NA
+mosaic,Cropland/Natural vegetation mosaic,Lahan pertanian/Mosaik vegetasi alami,NA,NA
+croplands,Croplands,Lahan pertanian,NA,NA
+deciduousBroadleafForest,Deciduous Broadleaf forest,Hutan Daun Lebar Gugur,NA,NA
+deciduousNeedleleafForest,Deciduous Needleleaf forest,Hutan Daun Jarum Gugur,NA,NA
+evergreenBroadleafForest,Evergreen Broadleaf forest,Hutan berdaun lebar yang selalu hijau,NA,NA
+evergreenNeedleleafForest,Evergreen Needleleaf forest,Hutan Daun Jarum Evergreen,NA,NA
+grasslands,Grasslands,Padang rumput,NA,NA
+mixedForest,Mixed forest,Hutan campuran,NA,NA
+inapplicable,inapplicable,tidak dapat diterapkan,None of the codes in the table are applicable in the context of this particular observation.,Tak satu pun dari kode dalam tabel yang berlaku dalam konteks pengamatan khusus ini.
+openShrublands,Open shrublands,Buka semak belukar,NA,NA
+permanentWetlands,Permanent wetlands,Lahan basah permanen,NA,NA
+savannas,Savannas,sabana,NA,NA
+snowIce,Snow and ice,Salju dan es,NA,NA
+unknown,unknown,tidak dikenal,Unknown surface cover type.,Jenis penutup permukaan tidak diketahui.
+urbanBuiltup,Urban and built-up,Perkotaan dan terbangun,NA,NA
+water,Water,Air,NA,NA
+woodySavannas,Woody savannas,sabana berkayu,NA,NA
+barren,Barren or sparsely vegetated,Tandus atau jarang bervegetasi,NA,NA
+closedShrublands,Closed shrublands,Lahan semak tertutup,NA,NA
+croplands,Croplands,Lahan pertanian,NA,NA
+deciduousBroadleafForest,Deciduous Broadleaf forest,Hutan Daun Lebar Gugur,NA,NA
+deciduousNeedleleafForest,Deciduous Needleleaf forest,Hutan Daun kecil Gugur,NA,NA
+evergreenBroadleafForest,Evergreen Broadleaf forest,Hutan berdaun lebar yang selalu hijau,NA,NA
+evergreenNeedleleafForest,Evergreen Needleleaf forest,Hutan berdaun kecil yang selalu hijau,NA,NA
+grasslands,Grasslands,Padang rumput,NA,NA
+mixedForest,Mixed forest,Hutan campuran,NA,NA
+inapplicable,inapplicable,tidak dapat diterapkan,None of the codes in the table are applicable in the context of this particular observation.,Tak satu pun dari kode dalam tabel yang berlaku dalam konteks pengamatan khusus ini.
+openShrublands,Open shrublands,Semak belukar terbuka,NA,NA
+savannas,Savannas,sabana,NA,NA
+unknown,unknown,tidak dikenal,Unknown surface cover type.,Jenis penutup permukaan tidak diketahui.
+urbanBuiltup,Urban and built-up,Perkotaan dan terbangun,NA,NA
+water,Water,Air,NA,NA
+woodySavannas,Woody savannas,sabana berkayu,NA,NA
+broadleafCrops,Broadleaf crops,Tanaman berdaun lebar,NA,NA
+deciduousBroadleafForest,Deciduous broadleaf forest,Hutan gugur daun lebar,NA,NA
+deciduousNeedleleafForest,Deciduous needleleaf forest,Hutan gugur daun kecil,NA,NA
+evergreenBroadleafForest,Evergreen broadleaf forest,Hutan berdaun lebar yang selalu hijau,NA,NA
+evergreenNeedleleafForest,Evergreen needleleaf forest,Hutan berdaun kecil yang selalu hijau,NA,NA
+grassesCerealCrops,Grasses/Cereal crops,Tanaman rumput/sereal,NA,NA
+nonVegetated,Non vegetated,Tidak bervegetasi,NA,NA
+inapplicable,inapplicable,tidak dapat diterapkan,None of the codes in the table are applicable in the context of this particular observation.,Tak satu pun dari kode dalam tabel yang berlaku dalam konteks pengamatan khusus ini.
+savannas,Savanna,sabana,NA,NA
+shrubs,Shrubs,Semak belukar,NA,NA
+unknown,unknown,tidak dikenal,Unknown surface cover type.,Jenis penutup permukaan tidak diketahui.
+urban,Urban,perkotaan,NA,NA
+water,Water,Air,NA,NA
+annualBroadleafVegetation,Annual broadleaf vegetation,Vegetasi berdaun lebar tahunan,NA,NA
+deciduousBroadleafVegetation,Deciduous broadleaf vegetation,Vegetasi daun lebar gugur,NA,NA
+deciduousNeedleleafVegetation,Deciduous needleleaf vegetation,Vegetasi daun kecil gugur,NA,NA
+evergreenBroadleafVegetation,Evergreen broadleaf vegetation,Vegetasi berdaun lebar selalu hijau,NA,NA
+evergreenNeedleleafVegetation,Evergreen needleleaf vegetation,Vegetasi daun kecil yang selalu hijau,NA,NA
+nonVegetated,Non-vegetated land,Lahan tidak bervegetasi,NA,NA
+inapplicable,inapplicable,tidak dapat diterapkan,None of the codes in the table are applicable in the context of this particular observation.,Tak satu pun dari kode dalam tabel yang berlaku dalam konteks pengamatan khusus ini.
+unknown,unknown,tidak dikenal,Unknown surface cover type.,Jenis penutup permukaan tidak diketahui.
+urban,Urban,perkotaan,NA,NA
+water,Water,Air,NA,NA
+barren,Barren or sparse vegetation,Vegetasi tandus atau jarang,NA,NA
+broadLeafCrops,Broad-leaf crops,Tanaman berdaun lebar,NA,NA
+cerealCrops,Cereal crops,Tanaman sereal,NA,NA
+deciduousBroadleafTrees,Deciduous Broadleaf trees,Pohon berdaun lebar gugur,NA,NA
+deciduousNeedleafTrees,Deciduous Needleleaf trees,Pohon berdaun kecil gugur,NA,NA
+evergreenBroadleafTrees,Evergreen Broadleaf trees,Pohon berdaun lebar yang selalu hijau,NA,NA
+evergreenNeedleTrees,Evergreen Needleleaf trees,Pohon berdaun kecil yang selalu hijau,NA,NA
+fillValue,Fill Value,Isi Nilai,NA,NA
+grass,Grass,Rumput,NA,NA
+shrub,Shrub,Belukar,NA,NA
+snowIce,Snow and ice,Salju dan es,NA,NA
+unknown,unknown,tidak dikenal,Unknown surface cover type.,Jenis penutup permukaan tidak diketahui.
+urbanBuiltUp,Urban and built-up,Perkotaan dan terbangun,NA,NA
+water,Water,Air,NA,NA
+artificialSurfaces,Artificial Surfaces and Associated Areas,Permukaan Buatan dan Area Terkait,,
+artificialWaterbodiesSnowIce,"Artificial Waterbodies, Snow and Ice","Perairan Buatan, Salju dan Es",,
+bareAreas,Bare Areas,Area kosong,,
+cultivatedManagedTerrestrial,Cultivated and Managed Terrestrial Areas,Kawasan Terestrial yang Dibudidayakan dan Dikelola,,
+cultivatedAquatic,Cultivated Aquatic or Regularly Flooded Areas,Daerah Perairan yang Dibudidayakan atau Sering Tergenang,,
+naturalSemiNaturalAquatic,Natural and Semi-Natural Aquatic or Regularly Flooded Vegetation,Perairan Alami dan Semi Alami atau Vegetasi Tergenang Secara Teratur,,
+naturalSemiNaturalTerrestrial,Natural and Semi-Natural Terrestrial Vegetation,Vegetasi Darat Alami dan Semi Alami,,
+naturalWaterbodiesSnowIce,"Natural Waterbodies, Snow and Ice","Perairan Alami, Salju dan Es",,
+inapplicable,inapplicable,tidak dapat diterapkan,None of the codes in the table are applicable in the context of this particular observation.,Tak satu pun dari kode dalam tabel yang berlaku dalam konteks pengamatan khusus ini.
+unknown,unknown,tidak dikenal,Unknown surface cover type.,Jenis penutup permukaan tidak diketahui.
+urbanBuiltup,Artificial surfaces and associated areas (Urban areas >50%),Permukaan buatan dan area terkait (Area perkotaan >50%),NA,NA
+bareAreas,Bare areas,Area kosong,NA,NA
+closedDeciduousBroadleafForest,Closed (>40%) broadleaved deciduous forest (>5m),Tertutup (>40%) hutan gugur daun lebar (>5m),NA,NA
+closedBroadleavedForestFloodedShrubland,Closed (>40%) broadleaved forest or shrubland permanently flooded - Saline or brackish water,Tertutup (>40%) hutan berdaun lebar atau semak belukar yang tergenang secara permanen - Air asin atau payau,NA,NA
+closedEvergreenNeedleleafForest,Closed (>40%) needleleaved evergreen forest (>5m),Tertutup (>40%) hutan berdaun jarum yang selalu hijau (>5m),NA,NA
+closedToOpenBroadleavedEvergreenForest,Closed to open (>15%) broadleaved evergreen or semi-deciduous forest (>5m),Tertutup hingga terbuka (>15%) hutan berdaun lebar atau hutan semi-gugur daun lebar (>5m),NA,NA
+closedToOpenBroadleavedForest,Closed to open (>15%) broadleaved forest regularly flooded (semi-permanently or temporarily) - Fresh or brackish water,Tertutup sampai terbuka (>15%) hutan berdaun lebar sering tergenang (semi permanen atau sementara) - Air tawar atau payau,NA,NA
+closedToOpenShrubland,"Closed to open (>15%) (broadleaved or needleleaved, evergreen or deciduous) shrubland (<5m)","Tertutup hingga terbuka (>15%) (berdaun lebar atau berdaun jarum, hijau abadi atau gugur) semak belukar (<5m)",NA,NA
+closedToOpenGrasslandWoodyVegetation,"Closed to open (>15%) grassland or woody vegetation on regularly flooded or waterlogged soil - Fresh, brackish or saline water","Tertutup hingga terbuka (>15%) padang rumput atau vegetasi berkayu pada tanah yang sering tergenang air atau tergenang air - Air tawar, payau atau asin",NA,NA
+closedToOpenHerbaceousVegetation,"Closed to open (>15%) herbaceous vegetation (grassland, savannas or lichens/mosses)","Tertutup hingga terbuka (>15%) vegetasi herba (padang rumput, sabana atau lumut kerak/lumut)",NA,NA
+mixedForest,Closed to open (>15%) mixed broadleaved and needleleaved forest (>5m),Tertutup hingga terbuka (>15%) hutan campuran berdaun lebar dan berdaun kecil (>5m),NA,NA
+mosaicCroplands,Mosaic cropland (50-70%) / vegetation (grassland/shrubland/forest) (20-50%),Lahan pertanian mosaik (50-70%) / vegetasi (padang rumput/semak belukar/hutan) (20-50%),NA,NA
+mosaicForest,Mosaic forest or shrubland (50-70%) / grassland (20-50%),Hutan mosaik atau semak belukar (50-70%) / padang rumput (20-50%),NA,NA
+mosaicGrassland,Mosaic grassland (50-70%) / forest or shrubland (20-50%),Padang rumput mosaik (50-70%) / hutan atau semak belukar (20-50%),NA,NA
+mosaicVegetation,Mosaic vegetation (grassland/shrubland/forest) (50-70%) / cropland (20-50%),Vegetasi mosaik (padang rumput/semak belukar/hutan) (50-70%) / lahan pertanian (20-50%),NA,NA
+unknown,"No data (burnt areas, clouds,…)","Tidak ada data (area terbakar, awan,…)",NA,NA
+openDeciduousBroadleafForest,Open (15-40%) broadleaved deciduous forest/woodland (>5m),Terbuka (15-40%) hutan gugur/kayu berdaun lebar (>5m),NA,NA
+openDeciduousEvergreenNeedleleafForest,Open (15-40%) needleleaved deciduous or evergreen forest (>5m),Terbuka (15-40%) hutan gugur atau hutan cemara berdaun kecil (>5m),NA,NA
+snowIce,Permanent snow and ice,Salju dan es permanen,NA,NA
+irrigatesCroplands,Post-flooding or irrigated croplands (or aquatic),Lahan pertanian pasca-banjir atau irigasi (atau perairan),NA,NA
+rainfedCroplands,Rainfed croplands,Lahan pertanian tadah hujan,NA,NA
+sparseVegetation,Sparse (<15%) vegetation,Vegetasi jarang (<15%),NA,NA
+water,Water bodies,Badan air,NA,NA

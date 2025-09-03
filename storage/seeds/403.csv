@@ -1,0 +1,42 @@
+notation,name,description,type
+depression,A depression,"Lower than surrounding land beyond a 50 m radius, with no surface outlet for water.",localTopograhpy
+flat,A flat,"Slope less than 3 degrees and not a hilltop, ridge, valley bottom or depression.",localTopograhpy
+hilltop,A hilltop,Higher than all or nearly all of the surrounding land beyond a 50 m radius.,localTopograhpy
+ridge,A ridge,"Higher than all or nearly all of the surrounding land, but elongated and extending beyond a 50 m radius.",localTopograhpy
+saddle,A saddle,A depression located along the axial trend of an anticline; an area confined on two sides by downward slopes and on two sides by upward slopes.,localTopograhpy
+slope,A slope,"Neither crest nor depression or valley bottom, and with slope more than 3 degrees.",localTopograhpy
+valleyBottom,A valley bottom,"Lower than nearly all of surrounding land beyond a 50 m radius, but water can flow out.",localTopograhpy
+inapplicable,inapplicable,None of the codes in the table are applicable in the context of this particular station/platform.,localTopograhpy
+unknown,unknown,Unknown local topography,localTopograhpy
+high,at High,Between 75% and 95% of the elevation range,relativeElevation
+highest,at Highest,In the highest 5% of the elevation range,relativeElevation
+low,at Low,Between 5% and 25% of the elevation range,relativeElevation
+lowest,at Lowest,In the bottom 5% of the elevation range,relativeElevation
+middle,at Middle,Between 25% and 75% of the elevation range,relativeElevation
+inapplicable,inapplicable,Inapplicable (topographic context is "Plains" or "Basins"),relativeElevation
+unknown,unknown,The relative elevation is unknown.,relativeElevation
+basins,within basins,A depression of the sea floor more or less equidimensional in form and of very variable extent,topographicContext
+guyots,within guyots,An undersea mountain having a comparatively smooth flat top. Also called a table mount,topographicContext
+hills,within hills,"Medium relief  (differences 250-1000 m within 5-10 km range) on land, tending to divergent form",topographicContext
+hollows,within hollows,"Low relief  (differences 30-250 m within 5-10 km range) on land, tending to convergent form",topographicContext
+mountains,within mountains,High relief (differences > 1000 m within 5-10 km range) on land,topographicContext
+inapplicable,inapplicable,None of the codes in the table are applicable in the context of this particular station/platform.,topographicContext
+plains,within plains,Very low relief  (differences <30 m within 5-10 km range) on land,topographicContext
+ridges,within ridges,"A long, narrow elevation with steep sides; or: A long, narrow elevation often separating ocean basins; or: The major oceanic mountain systems of global extent",topographicContext
+rises,within rises,"Low relief (differences 30-250 m within 5-10 km range) on land, tending to divergent form",topographicContext
+seaMounts,within sea mounts,An isolated or comparatively isolated elevation rising 1 000 meters or more from the sea floor and of limited extent across the summit,topographicContext
+trenches,within trenches,"A long, narrow and deep depression of the sea floor with relatively steep sides",topographicContext
+valleys,within valleys,"Medium relief (differences 250-1000 m within 5-10 km range) on land, tending to convergent form",topographicContext
+unknown,unknown,The topographic context is unknown.,topographicContext
+inapplicable,inapplicable,None of the codes in the table are applicable in the context of this particular station/platform.,altitudeOrDepth
+greatDepth,of great depth,Between 1000 and 3000 m below mean sea level,altitudeOrDepth
+highAltitude,of high altitude,Between 1000 and 3000 m above mean sea level,altitudeOrDepth
+lowAltitude,of low altitude,Between 100 and 300 m above mean sea level,altitudeOrDepth
+middleAltitude,of middle altitude,Between 300 and 1000 m above mean sea level,altitudeOrDepth
+middleDepth,of middle depth,Between 300 and 1000 m below mean sea level,altitudeOrDepth
+shallowDepth,of shallow depth,Between 100 and 300 m below mean sea level,altitudeOrDepth
+veryGreatDepth,of very great depth,Deeper than 3000 m below mean sea level,altitudeOrDepth
+veryHighAltitude,of very high altitude,Higher than 3000 m above mean sea level,altitudeOrDepth
+veryLowAltitude,of very low altitude,Less than 100 m above mean sea level,altitudeOrDepth
+veryShallowDepth,of very shallow depth,Less than 100 m below mean sea level,altitudeOrDepth
+unknown,unknown,The elevation is unknown.,altitudeOrDepth

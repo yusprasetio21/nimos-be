@@ -1,0 +1,199 @@
+name: 'User management'
+description: |-
+
+  APIs for managing users
+endpoints:
+  -
+    httpMethods:
+      - GET
+    uri: api/users
+    metadata:
+      title: 'Display a listing of the resource.'
+      description: ''
+      authenticated: true
+      custom: []
+    headers:
+      Authorization: 'Bearer {YOUR_AUTH_KEY}'
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters: []
+    queryParameters: []
+    bodyParameters: []
+    responses:
+      -
+        status: 200
+        content: '{"environment":{"application_name":"Sistem Metadata","laravel_version":"9.38.0","php_version":"8.1.11","composer_version":"2.4.3","environment":"local","debug_mode":"ENABLED","url":"localhost:${APP_PORT}","maintenance_mode":"OFF"},"cache":{"config":"CACHED","events":"NOT CACHED","routes":"CACHED","views":"NOT CACHED"},"drivers":{"broadcasting":"log","cache":"redis","database":"pgsql","logs":"stack \/ daily","mail":"smtp","octane":"swoole","queue":"redis","session":"redis"}}'
+        headers:
+          cache-control: 'no-cache, private'
+          content-type: application/json
+          vary: Origin
+          set-cookie: 'XSRF-TOKEN=eyJpdiI6IlZveXhoWlF1MXR0MTc3Rm1oZFZsUHc9PSIsInZhbHVlIjoiYmFhM04vNW5yeFhhVEdiUVhTdnFjUW5ISkVMZ01KSGkwV1IweFZTMGhKVDEwVE1TMWlFTi9BYW5WZUJDVVY0WDJhWTJzNHp6YWNZM0xOcHR5ZWpKeGRUOVVwM0pDcDl3K1lkRzdPblQrV3RZdEZhMnFXTTlxUDVTakF6V05zRFYiLCJtYWMiOiI1ZjMyYTY3ZGZjNWY5ZTBmZTg0MmVhNDNkOTEyMWQ0M2VlOGVmOTdiMTRlYTlhYWM3ZTllMzEwNGEzMDRhNzVlIiwidGFnIjoiIn0%3D; expires=Wed, 02 Nov 2022 12:21:48 GMT; Max-Age=7200; path=/; domain=localhost; samesite=lax; sistem_metadata_session=eyJpdiI6InZmdnlwQUhoMnE0UDVnOUpheFBmTVE9PSIsInZhbHVlIjoieHdQWmszeTJ6QU5GbW4rSm9ocXZjTmV5VkY2dUI5WGErVG1JRGcrUGt2NWtsMURXNlhFMzJzNWUrMFRoeGljWEhBUG5CdVlvdnhOTFVCQVU4cmlrTnpMdTZjcG1qM0lWUDBlMUpVTWIzYmNyOGZveCtUMDdIb0VaYlltYThDRmIiLCJtYWMiOiIxNzhhZGRmNWZlYzEwMTI1YWQ5ZmJmZWYzY2ZjYjVmZTMxMjE2Y2JlODFhYmE1ZGU5ZDU2MmM5Y2NkYjAxYzZkIiwidGFnIjoiIn0%3D; expires=Wed, 02 Nov 2022 12:21:48 GMT; Max-Age=7200; path=/; domain=localhost; httponly; samesite=lax'
+        description: null
+    responseFields: []
+  -
+    httpMethods:
+      - POST
+    uri: api/users
+    metadata:
+      title: 'Store a newly created resource in storage.'
+      description: ''
+      authenticated: true
+      custom: []
+    headers:
+      Authorization: 'Bearer {YOUR_AUTH_KEY}'
+      Content-Type: multipart/form-data
+      Accept: application/json
+    urlParameters: []
+    queryParameters: []
+    bodyParameters:
+      name:
+        name: name
+        description: 'Must not be greater than 255 characters.'
+        required: true
+        example: ptdqifuhdripdfnvzmkqfupahmpgvkutkjmbpvwxwbcyankksbhikdrepywkntmjpbnrvifdnlxqpixqxmaipjuczshzrldaqoggsjqtpavgegrnxocvyyfnuzzgqhukdlmlwxrtiliyjhencvjoujckmnzicskzosojfdj
+        type: string
+        custom: []
+      phone:
+        name: phone
+        description: 'Must not be greater than 255 characters.'
+        required: false
+        example: dxglirswqeymjcvhowkcnwqwvpvxprynifabupgqznbrtbsivxkvzdwebshppdaqkyvtowcycyrmfkamvrjqyklhcjzvumctx
+        type: string
+        custom: []
+      email:
+        name: email
+        description: 'Must be a valid email address. Must not be greater than 255 characters.'
+        required: true
+        example: spcjojrqpzyiolpgrkmkbhlcbkzawomxilzyxzphxkaaoaeaadpmhefncnsotjgfbooisezhhjwtfqtcsbfksowaovyrnqocxopqlptmgycmzeomowxasjwpqajmutnsuazuyvcxynabdvpudvhxyjsvlfwfyznntxrsubfafnxwvptrhoznkrwbklieovcrmrfzftkmxoznnbbcqjkvma
+        type: string
+        custom: []
+      category:
+        name: category
+        description: ''
+        required: false
+        example: 5
+        type: integer
+        custom: []
+      organization_id:
+        name: organization_id
+        description: ''
+        required: false
+        example: 17
+        type: integer
+        custom: []
+      email_organization:
+        name: email_organization
+        description: 'Must be a valid email address. Must not be greater than 255 characters.'
+        required: false
+        example: xfndlvtxpqyaoktahwoqoyvzftisgeyfdytfidpimgfdsklgznknbccnqsobkaaxqsqccjskrfuquxpakhgqphuxebxahqvm
+        type: string
+        custom: []
+      document:
+        name: document
+        description: 'Must be a file.'
+        required: false
+        example: null
+        type: file
+        custom: []
+      role_id:
+        name: role_id
+        description: ''
+        required: false
+        example:
+          - est
+        type: 'string[]'
+        custom: []
+      is_active:
+        name: is_active
+        description: 'Must be between 0 and 2 digits.'
+        required: true
+        example: '33'
+        type: string
+        custom: []
+    responses: []
+    responseFields: []
+  -
+    httpMethods:
+      - GET
+    uri: 'api/users/{id}'
+    metadata:
+      title: 'Display the specified resource.'
+      description: ''
+      authenticated: true
+      custom: []
+    headers:
+      Authorization: 'Bearer {YOUR_AUTH_KEY}'
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters:
+      id:
+        name: id
+        description: 'The ID of the user.'
+        required: true
+        example: 1
+        type: integer
+        custom: []
+    queryParameters: []
+    bodyParameters: []
+    responses:
+      -
+        status: 200
+        content: '{"environment":{"application_name":"Sistem Metadata","laravel_version":"9.38.0","php_version":"8.1.11","composer_version":"2.4.3","environment":"local","debug_mode":"ENABLED","url":"localhost:${APP_PORT}","maintenance_mode":"OFF"},"cache":{"config":"CACHED","events":"NOT CACHED","routes":"CACHED","views":"NOT CACHED"},"drivers":{"broadcasting":"log","cache":"redis","database":"pgsql","logs":"stack \/ daily","mail":"smtp","octane":"swoole","queue":"redis","session":"redis"}}'
+        headers:
+          cache-control: 'no-cache, private'
+          content-type: application/json
+          vary: Origin
+          set-cookie: 'XSRF-TOKEN=eyJpdiI6IjZveWI5d1U0Ylpma1lld1dyMVhyZnc9PSIsInZhbHVlIjoiK0lDK0FnZGlZMGZqUUFzM1ExK1A2dWZvd3pkOFlrS1pGSXZLUUQwOHVKQUpDa09SZUM5bmxXbnhwMHprUUdJZ240YzBKVm5HZVNvQm5veDRBaTdnZmI0V1NqUy8xSXprTzF5M3Yyd29KTU5relh4elY4R3NrcHdEd1JuQklYVFUiLCJtYWMiOiIyOTZkNzkwNmM0MThlY2EwOGY3ZjAzYWY2MTJjNjY3OWFhM2YzMzcwY2FmYjJkNDVkMjYxMmFiMDRiYmY2MmU3IiwidGFnIjoiIn0%3D; expires=Wed, 02 Nov 2022 12:21:52 GMT; Max-Age=7200; path=/; domain=localhost; samesite=lax; sistem_metadata_session=eyJpdiI6IjdCempENHZCNGlaU3kyaXg1Qlg5T1E9PSIsInZhbHVlIjoiRmFTaFEwLzdCYUZlMENqLythZ0l5akl3SUVNUUNzRkloQjNVR2NZUWxpcTVqVVN1VW02K3JoNW5BZHBicUJVaGVaSnhGMnFoWGVFVEg5VXJUSU9tODJ3clhOSlpmL081N2NkaGdzWXkvQ1JFY055TWZRaStKSHMzMEhOOVEvV1UiLCJtYWMiOiJiZGQ1MDk3NDQ4MTc0MmJmZDNiMTlmMjg3OTkyNTY2YjNiODY3MWZmNDIyNGQ5MTFhM2ZiMGJjZTVkYmI3OWQ2IiwidGFnIjoiIn0%3D; expires=Wed, 02 Nov 2022 12:21:52 GMT; Max-Age=7200; path=/; domain=localhost; httponly; samesite=lax'
+        description: null
+    responseFields: []
+  -
+    httpMethods:
+      - DELETE
+    uri: 'api/users/{id}'
+    metadata:
+      title: 'Remove the specified resource from storage.'
+      description: ''
+      authenticated: true
+      custom: []
+    headers:
+      Authorization: 'Bearer {YOUR_AUTH_KEY}'
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters:
+      id:
+        name: id
+        description: 'The ID of the user.'
+        required: true
+        example: 1
+        type: integer
+        custom: []
+    queryParameters: []
+    bodyParameters: []
+    responses: []
+    responseFields: []
+  -
+    httpMethods:
+      - POST
+    uri: api/users/destroy
+    metadata:
+      title: 'Remove User collection by id'
+      description: ''
+      authenticated: true
+      custom: []
+    headers:
+      Authorization: 'Bearer {YOUR_AUTH_KEY}'
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters: []
+    queryParameters: []
+    bodyParameters:
+      data:
+        name: data
+        description: ''
+        required: true
+        example:
+          - aut
+        type: 'string[]'
+        custom: []
+    responses: []
+    responseFields: []

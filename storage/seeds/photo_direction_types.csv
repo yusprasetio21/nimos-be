@@ -1,0 +1,12 @@
+notation,name,description.en,description.id
+pointingN,N,Pointing North,Menunjuk ke Utara
+pointingNE,NE,Pointing Northeast,Menunjuk ke Timur Laut
+pointingE,E,Pointing East,Menunjuk ke Timur
+pointingSE,SE,Pointing Southeast,Menunjuk ke Tenggara
+pointingS,S,Pointing South,Menunjuk ke Selatan
+pointingSW,SW,Pointing Southwest,Menunjuk ke Barat Daya
+pointingW,W,Pointing West,Menunjuk ke Barat
+pointingNW,NW,Pointing Northwest,Menunjuk ke Barat Laut
+pointingDown,DOWN,Pointing down,Menunjuk ke bawah
+unknown,unknown,Unknown pointing direction,Arah penunjuk tidak diketahui
+inapplicable,inapplicable,None of the codes in the table are applicable.,Tak satu pun dari kode dalam tabel yang berlaku.

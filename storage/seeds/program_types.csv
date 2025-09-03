@@ -1,0 +1,553 @@
+id,text,parent_id,country_id,definition,state,notation
+551,AARI,68,100,"Buoys managed by Arctic and Antarctic Research Institute, Russian Federation",{"disabled":false},AARI
+396,ABOS,311,100,Aircraft-Based Observing Systems,{"disabled":false},
+414,ACTRIS,315,100,"The Aerosol, Clouds and Trace Gases Research Infrastructure",{"disabled":false},ACTRIS
+392,ADD,396,100,Aircraft Derived Data (Mode-S/ADS-B),{"disabled":false},ADD
+37,ADNet,5,100,AD-Net Asian Dust and Lidar Observation Network,{"disabled":false},ADNet
+556,Adriatic Sea Observatory,439,100,Repeated section in the Adriatic water transformation region,{"disabled":false},ASOGlider
+391,ADS-C,396,100,Automatic Data Surveillance (ICAO). These are transmitted at selected points of the flightpath.,{"disabled":false},ADSC
+43,AEROCAN,315,100,"AEROCAN, federated to AERONET",{"disabled":false},AEROCAN
+44,AERONET,315,100,AErosol RObotic NETwork,{"disabled":false},AERONET
+394,AFIRS,396,100,"Automated Flight Information & Reporting System (Commercial/FLYHT). Not currently open to GTS, contract with Panasonic and airline and/or NMHS",{"disabled":false},AFIRS
+23,AGAGE,315,100,AGAGE/SOGE/NIES,{"disabled":false},AGAGE
+390,AIREP,396,100,Aircraft Report (Manual). These are transmitted by the aircraft when a weather event encountered e.g. severe turbulence or icing.,{"disabled":false},AIREP
+465,Alseamar scientific glider program,439,100,Open Glider program of the French Manufacturer Alseamar,{"disabled":false},AlseamarGlider
+466,Alter_Eco glider program,439,100,An Alternative Framework to Assess Marine Ecosystem Functioning in Shelf Seas,{"disabled":false},AlterECOGlider
+12,AMDAR,396,100,Aircraft Meteorological DAta Relay,{"disabled":false},AMDAR
+578,ANTON,309,100,,{"disabled":false},
+50,ANTON - deprecated,578,100,Antarctic Observing Network surface synoptic station (SYNOP/CLIMAT),{"disabled":false},
+51,ANTON(T) - to be deprecated,578,100,Antarctic Observing Network upper-air station (TEMP),{"disabled":false},
+70,AOML,68,100,,{"disabled":false},AOML
+71,AOML-E-SURFMAR,68,100,,{"disabled":false},AOMLeSurfmar
+467,AOML Glider Program,439,100,AOML Glider program is part of the CARICOOS Network,{"disabled":false},AOMLGlider
+576,AOML Hurricane ALAMO Floats,13,100,Hurricane float programme,{"disabled":false},AOMLHurricaneALAMOFloats
+330,AOML-MF DB,68,100,,{"disabled":false},AOMLMFDB
+468,AOOS Gliders,439,100,AOOS glider is the glider program of the Alaska Ocean Observing System part of IOOS program.,{"disabled":false},AOOSGlider
+72,APL-UW,68,100,,{"disabled":false},APLUW
+13,Argo,62,100,IOC/WMO Argo program of drifting sub-surface floats,{"disabled":false},
+73,ARGO ARGENTINA,13,100,ARGO ARGENTINA,{"disabled":false},argoArgentina
+74,ARGO AUSTRALIA,13,100,ARGO AUSTRALIA,{"disabled":false},argoAustralia
+75,ARGO AUSTRALIA EQ.,13,100,ARGO AUSTRALIA EQ.,{"disabled":false},argoAustraliaEq
+76,ARGO AWI,13,100,ARGO AWI,{"disabled":false},argoAWI
+77,ARGO BRAZIL,13,100,ARGO BRAZIL,{"disabled":false},argoBrazil
+318,ARGO BRAZIL NAVY,13,100,ARGO BRAZIL NAVY,{"disabled":false},argoBrazilNavy
+78,ARGO BSH,13,100,ARGO BSH,{"disabled":false},argoBSH
+79,ARGO CANADA,13,100,ARGO CANADA,{"disabled":false},argoCanada
+440,Argo CANADA eq.,13,100,Canadian Argo equivalent program,{"disabled":false},argoCanadaEq
+80,ARGO CHILE,13,100,ARGO CHILE,{"disabled":false},argoChile
+81,ARGO CHINA,13,100,ARGO CHINA,{"disabled":false},argoChina
+82,ARGO CHINA SOA,13,100,ARGO CHINA SOA,{"disabled":false},argoChinaSOA
+83,ARGO COSTA RICA,13,100,ARGO COSTA RICA,{"disabled":false},argoCostaRica
+84,ARGO DENMARK,13,100,ARGO DENMARK,{"disabled":false},argoDenmark
+85,ARGO ECUADOR,13,100,ARGO ECUADOR,{"disabled":false},argoEcuador
+86,ARGO EQ. AOML,13,100,ARGO EQ. AOML,{"disabled":false},argoEqAOML
+87,ARGO EQ. AWI,13,100,ARGO EQ. AWI,{"disabled":false},argoEqAWI
+88,ARGO EQ. BSH,13,100,ARGO EQ. BSH,{"disabled":false},argoEqBSH
+89,ARGO EQ. CHINA,13,100,ARGO EQ. CHINA,{"disabled":false},argoEqChina
+90,ARGO EQ. ESP-OMZ,13,100,ARGO EQ. ESP-OMZ,{"disabled":false},argoEqESPOMZ
+91,ARGO EQ. FERHRI,13,100,ARGO EQ. FERHRI,{"disabled":false},argoEqFERHRI
+92,ARGO EQ. FSU,13,100,ARGO EQ. FSU,{"disabled":false},argoEqFSU
+93,ARGO EQ. HNFRI,13,100,ARGO EQ. HNFRI,{"disabled":false},argoEqHNFRI
+441,Argo eq. HU,13,100,Hokkaido University contribution to Argo,{"disabled":false},argoHUEq
+94,ARGO EQ. IFM,13,100,ARGO EQ. IFM,{"disabled":false},argoEqIFM
+95,ARGO EQ. IFM2,13,100,ARGO EQ. IFM2,{"disabled":false},argoEqIFM2
+96,ARGO EQ. IRELAND,13,100,ARGO EQ. IRELAND,{"disabled":false},argoEqIreland
+97,ARGO EQ. JAMSTEC,13,100,ARGO EQ. JAMSTEC,{"disabled":false},argoEqJamstec
+98,ARGO EQ. JMA,13,100,ARGO EQ. JMA,{"disabled":false},argoEqJMA
+99,ARGO EQ. NAVOCEANO,13,100,ARGO EQ. NAVOCEANO,{"disabled":false},argoEqNavoceano
+100,ARGO EQ. NDBC,13,100,ARGO EQ. NDBC,{"disabled":false},argoEqNDBC
+101,ARGO EQ. NIPR,13,100,ARGO EQ. NIPR,{"disabled":false},argoEqNIPR
+102,ARGO EQ. NRIFS,13,100,ARGO EQ. NRIFS,{"disabled":false},argoEqNRIFS
+103,ARGO EQ. OIST,13,100,ARGO EQ. OIST,{"disabled":false},argoEqOIST
+104,ARGO EQ. ORI,13,100,ARGO EQ. ORI,{"disabled":false},argoEqORI
+105,ARGO EQ. PMEL,13,100,ARGO EQ. PMEL,{"disabled":false},argoEqPMEL
+106,ARGO EQ. POMME,13,100,ARGO EQ. POMME,{"disabled":false},argoEqPomme
+107,ARGO EQ. SAGE,13,100,ARGO EQ. SAGE,{"disabled":false},argoEqSage
+108,ARGO EQ. TNFRI,13,100,ARGO EQ. TNFRI,{"disabled":false},argoEqTNFRI
+109,ARGO EQ. TSK,13,100,ARGO EQ. TSK,{"disabled":false},argoEqTSK
+110,ARGO EQ. TU,13,100,ARGO EQ. TU,{"disabled":false},argoEqTU
+111,ARGO EQ. UH,13,100,ARGO EQ. UH,{"disabled":false},argoEqUH
+112,ARGO EQ. UHH,13,100,ARGO EQ. UHH,{"disabled":false},argoEqUHH
+113,ARGO EQ. UM-OSU,13,100,ARGO EQ. UM-OSU,{"disabled":false},argoEqUMOSU
+114,ARGO EQ. VOCALS,13,100,ARGO EQ. VOCALS,{"disabled":false},argoEqVocals
+115,ARGO EQ. WHOI,13,100,ARGO EQ. WHOI,{"disabled":false},argoEqWHOI
+116,ARGO FINLAND,13,100,ARGO FINLAND,{"disabled":false},argoFinland
+415,Argo FPAII-GMMC,13,100,"Argo FPAII-GMMC,Argo FPAII-GMMC,Fondation Prince Albert II de Monaco - Groupe Mission Mercator Coriolis Argo programme",{"disabled":false},ARGOFPAIIGMMC
+117,ARGO GABON,13,100,ARGO GABON,{"disabled":false},argoGabon
+118,ARGO GERMANY,13,100,ARGO GERMANY,{"disabled":false},argoGermany
+442,Argo GERMANY 2025,13,100,German Argo 2025,{"disabled":false},argoGermany2025
+443,"Argo GO-BGC, SIO",13,100,SCRIPPS institute Argo BGC program,{"disabled":false},argoGOBGCSIO
+444,"Argo GO-BGC, UW",13,100,Argo BGC program of UW,{"disabled":false},argoGOBGCUW
+445,"Argo GO-BGC, WHOI",13,100,Woods Hole Oceanographic Institution Argo BGC program,{"disabled":false},argoGOBGCWHOI
+446,Argo GOM-BOEM eq.,13,100,Gulf of Mexico US Argo research program,{"disabled":false},argoGOMBoemEq
+119,ARGO GREECE,13,100,ARGO GREECE,{"disabled":false},argoGreece
+120,ARGO IFM-GEOMAR,13,100,ARGO IFM-GEOMAR,{"disabled":false},argoIFMGeomar
+121,ARGO INDIA,13,100,ARGO INDIA,{"disabled":false},argoIndia
+447,Argo INDONESIA,13,100,Indonesian Argo program,{"disabled":false},argoIndonesia
+122,ARGO IRELAND,13,100,ARGO IRELAND,{"disabled":false},argoIreland
+123,ARGO ITALY,13,100,ARGO ITALY,{"disabled":false},argoItaly
+124,ARGO JAMSTEC,13,100,ARGO JAMSTEC,{"disabled":false},argoJamstec
+125,ARGO JMA,13,100,ARGO JMA,{"disabled":false},argoJMA
+126,ARGO KENYA,13,100,ARGO KENYA,{"disabled":false},argoKenya
+127,ARGO KIOST,13,100,ARGO KIOST,{"disabled":false},argoKiost
+128,ARGO LEBANON,13,100,ARGO LEBANON,{"disabled":false},argoLebanon
+129,ARGO MAURITIUS,13,100,ARGO MAURITIUS,{"disabled":false},argoMauritius
+130,ARGO MEX-CO-US,13,100,ARGO MEX-CO-US,{"disabled":false},argoMexCoUS
+131,ARGO MEXICO,13,100,ARGO MEXICO,{"disabled":false},argoMexico
+416,Argo Morocco,13,100,Morocco Argo programme,{"disabled":false},ARGOMorocco
+132,ARGO NETHERLANDS,13,100,ARGO NETHERLANDS,{"disabled":false},argoNetherlands
+133,ARGO NEW ZEALAND,13,100,ARGO NEW ZEALAND,{"disabled":false},argoNewZealand
+134,ARGO NIMR/KMA,13,100,ARGO NIMR/KMA,{"disabled":false},argoMIMRKMA
+417,Argo NIMS/KMA,13,100,National Institute of Meteorological Science/Korean Meteorological Administration Argo programme,{"disabled":false},ARGONIMSKMA
+135,ARGO NORWAY,13,100,ARGO NORWAY,{"disabled":false},argoNorway
+418,Argo PERU,13,100,Argo project - Peru,{"disabled":false},ARGOPeru
+136,ARGO PMEL,13,100,ARGO PMEL,{"disabled":false},argoPMEL
+137,ARGO POLAND,13,100,ARGO POLAND,{"disabled":false},argoPoland
+138,ARGO RUSSIA,13,100,ARGO RUSSIA,{"disabled":false},argoRussia
+139,ARGO SAUDI ARABIA,13,100,ARGO SAUDI ARABIA,{"disabled":false},argoSaudiArabia
+140,ARGO SIO,13,100,ARGO SIO,{"disabled":false},argoSIO
+141,ARGO SIO EQ (ASIRI),13,100,ARGO SIO EQ (ASIRI),{"disabled":false},argoSIOEqASIRI
+142,ARGO SIO EQ. (OKMC),13,100,ARGO SIO EQ. (OKMC),{"disabled":false},argoSIOEqOKMC
+448,Argo SIO eq. (SBE61NOPP),13,100,NOPP Deep Argo pilot,{"disabled":false},argoSIOEqSBE61NOPP
+143,ARGO SOUTH AFRICA,13,100,ARGO SOUTH AFRICA,{"disabled":false},argoSouthAfrica
+144,ARGO SPAIN,13,100,ARGO SPAIN,{"disabled":false},argoSpain
+145,ARGO SRI LANKA,13,100,ARGO SRI LANKA,{"disabled":false},argoSriLanka
+146,ARGO TWR ENGINEERING,13,100,ARGO TWR ENGINEERING,{"disabled":false},argoTWREng
+147,ARGO UK,13,100,ARGO UK,{"disabled":false},argoUK
+148,ARGO UK BIO,13,100,ARGO UK BIO,{"disabled":false},argoUKBIO
+149,ARGO UK EQ.,13,100,ARGO UK EQ.,{"disabled":false},argoUKEq
+150,ARGO UW,13,100,ARGO UW,{"disabled":false},argoUW
+152,ARGO UW-APL EQ.,13,100,ARGO UW-APL EQ.,{"disabled":false},argoUWAplEq
+151,ARGO UW EQ.,13,100,ARGO UW EQ.,{"disabled":false},argoUWEq
+419,Argo UW-MBARI,13,100,University of Washington – Monterey Bay Aquarium Research Institute Argo programme,{"disabled":false},ARGOUWMBARI
+153,ARGO UW-MBARI EQ.,13,100,ARGO UW-MBARI EQ.,{"disabled":false},argoUWMbariEq
+420,Argo UW-SOCCOM,13,100,University of Washington - Southern Ocean Carbon and Climate Observations and Modelling Argo programme,{"disabled":false},ARGOUWSOCCOM
+154,ARGO UW-SOCCOM EQ.,13,100,ARGO UW-SOCCOM EQ.,{"disabled":false},argoUWSoccomEq
+155,ARGO UW-SPURS  EQ.,13,100,ARGO UW-SPURS  EQ.,{"disabled":false},
+421,Argo UW-TPOS eq.,13,100,University of Washington – Tropical Pacific Observing System Argo equivalent programme,{"disabled":false},ARGOUWTPOSEQ
+156,ARGO UW-UA EQ.,13,100,ARGO UW-UA EQ.,{"disabled":false},argoUWUAEq
+157,ARGO WHOI,13,100,ARGO WHOI,{"disabled":false},argoWHOI
+158,ARGO WHOI EQ. IR,13,100,ARGO WHOI EQ. IR,{"disabled":false},argoWHOIEqIR
+423,Argo WHOI-Loop Current eq.,13,100,"Woods Hole Oceanographic Institution - Loop Current, Gulf of Mexico Argo equivalent programme",{"disabled":false},ARGOWHOIloopcurrentEQ
+159,ARGO WHOI-MRV EQ.,13,100,ARGO WHOI-MRV EQ.,{"disabled":false},argoWHOIMRVEq
+422,Argo WHOI-SODA eq.,13,100,Woods Hole Oceanographic Institution - Stratified Ocean Dynamics of the Arctic Argo equivalent programme,{"disabled":false},ARGOWHOISODAEQ
+14,ASAP,69,100,GOS Automated Shipboard Upper-Air Sounding Program,{"disabled":false},
+160,ASAP-AWI,14,100,,{"disabled":false},ASAPAWI
+543,ASAP-JP,14,100,Japanese ASAP program,{"disabled":false},ASAPJP
+571,ASAP-KR,14,100,Korean ASAP program,{"disabled":false},ASAPKR
+544,ASAP-MPI,14,100,ASAP on MPI operated RVs like German RV Sonne,{"disabled":false},ASAPMPI
+572,ASAP-US,14,100,US ASAP program led by NOAA,{"disabled":false},ASAPUS
+319,ASAP-ZA,69,100,,{"disabled":false},ASAPZA
+424,AtlantOS_H2020,13,100,Atlantic Ocean Observing System Horizon 2020 Argo project,{"disabled":false},AtlantOSH2020
+161,AWI-DB,68,100,Alfred Wagner Institute Drifter Buoy program,{"disabled":false},AWIDB
+469,Balearic Islands Observatory,439,100,"SOCIB operational program is, covering the Eivissa channel (6 transects) and Mallorca channel (1 transect) from APR to MAY 2019, sampling physical and biogeochemical parameters (CTD, fluorescence and turbidity, and oxygen).",{"disabled":false},SOCIBGlider
+449,BioArgo UMaine,13,100,BGC Argo contribution from University of Maine,{"disabled":false},bioargoUMaine
+162,BOM DB,68,100,Bureau of Meteorology (BOM) Drifting Buoy program,{"disabled":false},BOMDB
+552,BOM MB,68,100,Bureau of Meteorology (BOM) Moored Buoy,{"disabled":false},BOMMB
+163,BOM-TSU,68,100,Bureau of Meteorology (BOM) Tsunameter Buoy,{"disabled":false},BOMTSU
+164,BP INC,68,100,,{"disabled":false},BPINC
+165,BRAZIL PNBOIA-INPE,68,100,Programa Nacional de Boias (PNBOIA) is the brazilian contribution to the Global Ocean Observation System (GOOS). Instituto Nacional de Pesquisas Espacias (INPE),{"disabled":false},brazilPNBOIAINPE
+166,BSH-DWD-FIXED,68,100,,{"disabled":false},BSHDWDfixed
+167,BSH-DWD-MB,68,100,,{"disabled":false},BSHDWDMB
+168,BSH-MB,68,100,,{"disabled":false},BSHMB
+32,BSRN,2,100,Baseline Surface Radiation Network,{"disabled":false},BSRN
+169,BULARGO,13,100,,{"disabled":false},BULARGO
+170,CANDHIS,68,100,CANDHIS Wave buoys (CETMEF/Meteo France - (Centre d´Archivage National de Données de Houle In-Situ)),{"disabled":false},CANDHIS
+24,CAPMoN,315,100,Canadian Air and Precipitation Monitoring Network,{"disabled":false},CAPMoN
+171,CARICOOS,68,100,CarICOOS is the observing arm of the Caribbean Regional Association for Integrated Coastal Ocean Observing (CaRA),{"disabled":false},CARICOOS
+172,CARIOCA,68,100,CARIOCA SOUTHERN OCEAN,{"disabled":false},CARIOCA
+34,CASTNET,5,100,Clean Air Status and Trends Network,{"disabled":false},CASTNET
+173,CDIP,68,100,Coastal Data Information Program (CDIP),{"disabled":false},CDIP
+64,Ceilometers,311,100,Elastic lidar (ceilometer) networks,{"disabled":false},ceilometers
+400,Centennial Observing Stations,,100,"""Long-term meteorological observations are unique sources of past information about atmospheric parameters, thus are references for climate variability and change assessments. To highlight this importance, WMO has a mechanism to recognize centennial observing stations. By so doing, the Organization promotes sustainable observational standards and best practices that facilitate the generation of high-quality time series data.""",{"disabled":false},centennialObservingstations
+470,CEOAS glider program,439,100,"College of Earth, Ocean, and Atmospheric Sciences glider program contribute to the CeNCOOS is the Central and Northern California Ocean Observing System.",{"disabled":false},CEOASGlider
+471,Challenger,439,100,The Silbo Challenger mission is a partnership between industry and academia.,{"disabled":false},Challenger
+39,CIS-LiNet,315,100,Atmosphere aerosol and ozone monitoring in CIS regions through lidar stations network,{"disabled":false},CIS-LiNet
+52,CLIMAT(C) - to be deprecated,579,100,Station for which monthly climatological means of surface elements are transmitted,{"disabled":false},
+54,CLIMAT(CT) - to be deprecated,579,100,Station for which monthly climatological means of both surface and upper- air elements are transmitted,{"disabled":false},
+53,CLIMAT(T) - to be deprecated,579,100,Station for which monthly climatological means of upper-air elements are transmitted,{"disabled":false},
+42,CLN,315,100,The NOAA Cooperative Remote Sensing Science and Technology (CREST) Lidar network,{"disabled":false},CLN
+472,CNR Ismar Glider Program,439,100,Glider program operated by CNR ISMAR including repeated section between Sardinia and Balearic Island,{"disabled":false},ISMARGlider
+473,Coastal Observing System for Northern and Arctic Seas,439,100,German multi-platform Observatory of the Northern and Arctic Sea,{"disabled":false},COSYNA
+174,COLOMBIA-TSU,68,100,Colombia Tsunameter buoy,{"disabled":false},colombiaTSU
+453,COMPS-MB,68,100,Owned and maintained by COMPS (University of South Florida) Offshore Buoy,{"disabled":false},COMPSMB
+405,COPERNICUS-HRSST-FRM,68,100,,{"disabled":false},copernicusHRSSTFRM
+175,CORIOLIS,13,100,CORIOLIS,{"disabled":false},coriolis
+176,CORIOLIS-BIOARGO,13,100,,{"disabled":false},coriolisBioargo
+177,CORIOLIS-CANOA,13,100,,{"disabled":false},coriolisCanoa
+178,CORIOLIS-CONGAS,13,100,,{"disabled":false},coriolisCongas
+179,CORIOLIS-DRAKE,13,100,ARGO South West Atlantic,{"disabled":false},coriolisDrake
+180,CORIOLIS-EGEE,13,100,,{"disabled":false},coriolisEGEE
+181,CORIOLIS-EGYPT,13,100,,{"disabled":false},coriolisEqypt
+182,CORIOLIS-FLOPS,13,100,CORIOLIS project for FLOtteurs du Pacifique Sud-es,{"disabled":false},coriolisFlops
+183,CORIOLIS-FLOSTRAL,13,100,,{"disabled":false},coriolisFlostral
+184,CORIOLIS-FNOB-JCOMMOPS,13,100,"CORIOLIS project under JCOMMOPS initiative, within a larger cooperation between the Fundacio Navegacio Oceanica Barcelona (FNOB)",{"disabled":false},coriolisFNOBJCOMMOPS
+185,CORIOLIS-FRONTALIS,13,100,,{"disabled":false},coriolisFrontalis
+186,CORIOLIS-GOOD HOPE,13,100,,{"disabled":false},coriolisGoodHope
+187,CORIOLIS-OVIDE,13,100,,{"disabled":false},coriolisOvide
+188,CORIOLIS-PIRATA,13,100,,{"disabled":false},coriolisPirata
+189,CORIOLIS-PREVIMER,13,100,,{"disabled":false},coriolisPrevimer
+190,CORIOLIS-PROSAT,13,100,,{"disabled":false},coriolisProsat
+191,CORIOLIS-REMOCEAN,13,100,,{"disabled":false},coriolisRemocean
+320,CORIOLIS-REMOCEAN EQ.,13,100,,{"disabled":false},coriolisRemoceanEq
+192,CORIOLIS-SPICE,13,100,,{"disabled":false},coriolisSpice
+193,CORIOLIS-TRACK,13,100,,{"disabled":false},coriolisTrack
+194,CORMP-NC,68,100,Coastal Ocean Research and Monitoring Program -NC,{"disabled":false},CORMPNC
+17,Co-sponsored,,100,WMO contributions to co-sponsored observing systems,{"disabled":true},
+454,CSI-MB,68,100,"Owned and maintained by UNC Coastal Studies Institute, Data provided by Scripps Institution of Oceanography",{"disabled":false},CSIMB
+55,CTBTO,310,100,Comprehensive Nuclear-Test Ban Treaty Organization International Monitoring System Network monitoring station,{"disabled":false},CTBTO
+474,Cyprus Coastal Ocean Forecasting and Observing System,439,100,"Sub-regional forecasting and observing system in the Eastern Mediterranean Levantine Basin, which covers the coastal and open sea areas of Cyprus, Cilician and Lattakian basins and the Eastern Levantine Base",{"disabled":false},CYCOFOS
+68,DBCP,62,100,,{"disabled":true},
+195,DBCP others,68,100,,{"disabled":false},DBCPothers
+196,DEKOSIM,13,100,DEKOSIM is an interdisciplinary research project funded by the Turkish Ministry of Development,{"disabled":false},DEKOSIM
+475,Department of Fisheries and Oceans Canada Glider Program,439,100,The Department of Fisheries and Oceans Canada Glider Program,{"disabled":false},DFOGlider
+197,DFO DB,68,100,Department of Fisheries and Oceans Drifter Buoys,{"disabled":false},DFODB
+476,DFO/University of Victoria Glider program,439,100,Glider program operated by University of Victoria in collaboration with DFO,{"disabled":false},DFOUVicGlider
+455,DFO USVs,68,100,"Unmanned/Autonomous Surface Vehicles by DFO, Canada",{"disabled":false},DFOUSVs
+477,DTINSU international,439,100,Sustained programme of non-repeated National and International deployment of the French Gliders Facility,{"disabled":false},FranceGlider
+198,E-AIMS,13,100,Euro-Argo Improvements for the GMES Marine Service,{"disabled":false},eAIMS
+25,EANET,5,100,EANET Acid Deposition Monitoring Network in East Asia,{"disabled":false},EANET
+35,EARLINET,5,100,European Aerosol Research Lidar Network,{"disabled":false},EARLINET
+199,E-ASAP,14,100,European - Automated Shipboard Aerological Program,{"disabled":false},eASAP
+205,EC DB,68,100,Canada Drifting Buoys,{"disabled":false},ECDB
+321,EC-IABP,68,100,International Arctic Buoy Program,{"disabled":false},ECIABP
+206,EC MB,68,100,Canadian Moored Buoy Programme (MSC),{"disabled":false},ECMB
+21,EMEP,315,100,European Monitoring and Evaluation Programme ,{"disabled":false},EMEP
+200,E-SURFMAR,68,100,EUMETNET Composite Observing System (EUCOS)Surface Marine Programme,{"disabled":false},eSurfmar
+201,E-SURFMAR-IRISH IMI,68,100,EUMETNET Composite Observing System (EUCOS)Surface Marine Programme and IRISH MARINE INSTITUTE (EUROPEAN CONTRIBUTION),{"disabled":false},eSurfmarIrishIMI
+202,E-SURFMAR-NOAA,68,100,,{"disabled":false},eSurfmarNOAA
+204,E-SURFMAR-UK/FR MB,68,100,,{"disabled":false},eSurfmarUKFRMB
+203,E-SURFMAR-UK MB,68,100,UKMO moored buoy programme,{"disabled":false},eSurfmarUKMB
+207,EUROARGO,13,100,European contribution to Argo program,{"disabled":false},EUROARGO
+425,Euro-Argo RISE,13,100,Euro-Argo Research Infrastructure Sustainability and Enhancement project,{"disabled":false},EuroARGORISE
+450,EuroSea Argo,13,100,Argo part of the EuroSea project,{"disabled":false},euroSeaArgo
+208,EUROSITES PLANIER,68,100,,{"disabled":false},EurositesPlanier
+478,Extended Ellett Array,439,100,"The Ellett Array uses moorings, gliders and ship-based hydrography to observe the warm-water pathways of the AMOC, located in the Rockall Trough and the Hatton-Rockall Basin.",{"disabled":false},EEAGlider
+209,FERHRI-TSU,68,100,Far Eastern Regional Hydrometeorological Research Institute Tsunameter Buoys,{"disabled":false},FERHRITSU
+479,FMI Glider Program,439,100,Glider program operated by the Finish Institute of Meteorology. FMI operate gliders in the Baltic Sea.,{"disabled":false},FMIGlider
+36,GALION,1,100,GAW Aerosol Lidar Observation Network,{"disabled":false},GALION
+1,GAW,15,100,Global Atmosphere Watch,{"disabled":true},
+5,GAW Contributing networks,1,100,Networks contributing to GAW that have signed an agreement with GAW,{"disabled":false},
+306,GAW Global,1,100,Global GAW station,{"disabled":false},GAWglobal
+308,GAW Local,1,100,Local GAW station,{"disabled":false},GAWlocal
+315,GAW Other elements,1,100,Other international/national networks that provide atmospheric composition observations but are not (yet) affiliated with GAW,{"disabled":false},
+8,GAW-PFR,5,100,GAW Precision Filter Radiometer Network,{"disabled":false},GAWPFR
+307,GAW Regional,1,100,Regional GAW station,{"disabled":false},GAWregional
+438,GBON,309,100,Global Basic Observing Network,{"disabled":false},GBON
+2,GCOS,17,100,Global Climate Observing System,{"disabled":false},
+3,GCW,15,100,Global Cryosphere Watch,{"disabled":false},
+402,GCW affiliated station,3,100,"A station of an GCW affiliated network measuring at least one cryospheric variable, contributing to GCW in addition to CryoNet and GCW contributing stations",{"disabled":false},GCWaffiliated
+401,GCW Contributing station,3,100,A GCW station which provides useful measurements of the cryosphere but does not meet all requirements for a CryoNet Station,{"disabled":false},GCWcontributing
+66,GCW CryoNet station,3,100,"A GCW station measuring at least one variable of one cryosphere component, and meeting a set of defined requirements",{"disabled":false},GCWCryoNet
+403,GDP-ESURFMAR,68,100,Global Drifter Program drifters with E-SURFMAR barometer upgrades,{"disabled":false},
+404,GDP-MF,68,100,Global Drifter Program drifters with Meteo-France barometer upgrades,{"disabled":false},
+480,GEOMAR Glider program,439,100,Glider program operated by GEOMAR. Regular cooperation with Cape Verde Oceanographic institute.,{"disabled":false},GEOMARGlider
+47,German AOD network,315,100,German Aerosol Optical Depth Network,{"disabled":false},germanAODnetwork
+210,GERMANY MB,68,100,KIEL GEK BUOY ,{"disabled":false},germanyMB
+481,Glider In The Agulhas,439,100,Glider program operated by CSIR in South Africa along the Agulhas current,{"disabled":false},GINA
+482,Global Ocean Monitoring and Observing Program - Glider,439,100,GOMO provide and support high quality global ocean observations and research to improve our scientific understanding and inform society about the ocean's role in environmental change. GOMO glider is the glider component of GOMO.,{"disabled":false},GOMOGlider
+211,GLOSCAL,68,100,"GLOSCAL is a  French Project sponsored by ESA , which aims to calibrate and validate sea surface salinity (SSS) measurements carried out by satellite (e.g. SMOS and Aquarius).",{"disabled":false},GLOSCAL
+314,GNSS radio-occultation system,311,100,,{"disabled":false},GNSSradioOccultation
+483,GOMIX,439,100,GOMIX glider program lead by University of Texas,{"disabled":false},GOMIX
+62,GOOS,17,100,Global Ocean Observing System,{"disabled":false},
+4,GOS,15,100,Global Observing System,{"disabled":false},
+310,GOS Contributing networks,4,100,Networks contributing to the Global Observing System (GOS),{"disabled":false},
+577,GOS General,309,100,,{"disabled":false},GOSGeneral
+304,GO-SHIP,69,100,Global Ocean Ship-Based Hydrographic Investigations Programme,{"disabled":false},GOship
+311,GOS Other elements,4,100,Other elements of the Global Observing System (GOS),{"disabled":false},
+309,GOS Surface networks,4,100,Surface-based observing networks of the Global Observing System (GOS),{"disabled":false},
+484,Great Lakes Observing System Glider Program,439,100,Great Lakes Observing System Glider Program,{"disabled":false},GreatLakeGlider
+212,GREECE MB,68,100,Moored buoys in the Greek Poseiden Network,{"disabled":false},greeceMB
+9,GRUAN,2,100,GCOS Reference Upper-Air Network,{"disabled":false},GRUAN
+10,GSN,2,100,GCOS Surface Network,{"disabled":false},GSN
+63,GTOS,17,100,Global Terrestrial Observing System,{"disabled":false},GTOS
+11,GUAN,2,100,GCOS Upper-Air Network,{"disabled":false},GUAN
+213,GYROSCOPE,13,100,"GyroScope project is aimed to develop a European component of a global in situ observing system of ocean variability in the North Atlantic, as a contribution to the Argo project.",{"disabled":false},gyroscope
+485,HCMR glider program,439,100,HCMR maintain the Cretan Line.,{"disabled":false},HCMRGlider
+322,HK-OBS-DB,68,100,Hong Kong Observatory Drifter Buoy,{"disabled":false},HKOBSDB
+486,HZG glider program,439,100,Glider program operated by Helmholtz-Zentrum Geesthacht,{"disabled":false},HZGGlider
+214,IABP,68,100,International Arctic Buoy Programme (IABP),{"disabled":false},IABP
+215,IABP CANADA,68,100,ICE FLOE DRIFT ,{"disabled":false},IABPcanada
+218,IABP-EC,68,100,,{"disabled":false},IABPEC
+216,IABP NIC,68,100,,{"disabled":false},IABPNIC
+217,IABP US,68,100,Coordination/data management of the Intl Arctic Buoy program,{"disabled":false},IABPUS
+219,IABP-UW,68,100,Intl Arctic Buoy Program (IABP) University of Washington (UW),{"disabled":false},IABPUW
+27,IAGOS,5,100,In-service Aircraft for a Global Observing System,{"disabled":false},IAGOS
+220,IBPIO,68,100,International Buoy Programme for the Indian Ocean (IBPIO),{"disabled":false},IBPIO
+413,ICOS,5,100,"Integrated Carbon Observation System.
+          ICOS is a distributed research infrastructure under European law, which means the key functions, including their funding, are shared and distributed among the member countries.",{"disabled":false},ICOS
+553,IL-DB,68,100,Drifting buoy by Israel,{"disabled":false},ILBD
+456,IL-MB,68,100,Moored buoys by Israel,{"disabled":false},ILMB
+28,IMPROVE,5,100,IMPROVE Optical Aerosol,{"disabled":false},IMPROVE
+221,INCOIS-TSU,68,100,Indian National Centre for Ocean Information Services Tsunameter buoys,{"disabled":false},INCOISTSU
+316,INDAAF,5,100,International Network to study Deposition and Atmospheric composition in Africa,{"disabled":false},INDAAF
+222,INDIA NIO,68,100,Collection of METOCEAN data in India Ocean,{"disabled":false},INDIANIO
+224,INDIA-NIOT,68,100,Indian Ocean Observing Program,{"disabled":false},indiaNIOT
+223,INDIA NIO-TSU,68,100,NIO Tsunameter buoys,{"disabled":false},indiaNIOTSU
+225,INOCAR-TSU,68,100,Instituto Oceanografico de la Armada Tsunameter buoys,{"disabled":false},INOCARTSU
+487,INTAROS french glider program,439,100,Glider deployment run by CNRS in the Fram Strait during INTAROS project,{"disabled":false},INTAROSGlider
+488,Integrated Marine Observing System - Glider,439,100,The Ocean Gliders facility operates a fleet of autonomous underwater ocean gliders that undertake measurements from shelf and boundary currents in Australian waters.,{"disabled":false},IMOSGlider
+406,IPAB-US,68,100,International Programme for Antarctic Buoys - US,{"disabled":false},
+489,Irish sustained glider deployment,439,100,Irish deployment on sustained endurance line,{"disabled":false},irishGlider
+490,Israeli National Monitoring,439,100,3 SeaExplorer gliders purchased and operated under consortium agreement between the four institutes.,{"disabled":false},IsraelGlider
+226,ITALY DB,68,100,Italian Drifting Buoys (EXPARGOS),{"disabled":false},italyDB
+227,ITALY-OGS,68,100,,{"disabled":false},italyOGS
+228,ITP-DAMOCLES,13,100,,{"disabled":false},ITPdamocles
+229,ITP-WHOI,13,100,,{"disabled":false},ITPWHOI
+408,JAMSTEC-DB,68,100,Japan Agency for Marine-Earth Science and Technology Drifting Buoy,{"disabled":false},
+554,JAMSTEC-MB,68,100,Japan Agency for Marine-Earth Science and Technology Moored Buoy,{"disabled":false},JAMSTECMB
+230,JMA DB,68,100,JMA Drifting Buoy,{"disabled":false},JMADB
+231,JMA-TSU,68,100,JMA Tsunameter buoys,{"disabled":false},JMATSU
+491,KIOST glider program,439,100,Glider program operated by KIOST. Storm tracking applications.,{"disabled":false},KIOSTGlider
+232,KMA MB,68,100,Korea Meteorological Department Moored Buoy programme,{"disabled":false},KMAMB
+492,Korea Underwater Glider Observing Network,439,100,Korea Underwater Glider Observing Network,{"disabled":false},KUGON
+38,LALINET,5,100,LALINET Latin America Lidar Network,{"disabled":false},LALINET
+493,Large Lakes Observatory Glider Program,439,100,Large Lakes Observatory Glider Program,{"disabled":false},LargeLakeGlider
+313,Lightning detection system,311,100,Surface-based lightning detection system,{"disabled":false},lightningDetection
+233,LOCEAN,68,100,Laboratory of Oceanography and Climate: Experiments and Digital Approaches ,{"disabled":false},LOCEAN
+494,Macaronesian Marine and Maritime Observation Network,439,100,Repeated Gliders deployments across the Macaronesian region,{"disabled":false},PLOCANGlider
+495,Marine Autonomous and Robotic Systems,439,100,UK sustained program for Autonomous Underwater Vehicles,{"disabled":false},MARSGlider
+496,Marine Institute Glider Program,439,100,Glider program operated by the Marine Institute (Ireland),{"disabled":false},MIGlider
+323,MARLIN-DB,68,100,,{"disabled":false},marlinDB
+497,MBARI glider program,439,100,MBARI and Naval Postgraduate School glider program,{"disabled":false},MBARIGlider
+234,MEDARGO,13,100,,{"disabled":false},MEDARGO
+498,Mediterranean Ocean Observing System for the Environment,439,100,Mediterranean Ocean Observing System for the Environment,{"disabled":false},MOOSEnvironment
+499,Memorial University of Newfoundland Glider program,439,100,Glider operation leaded by MUN,{"disabled":false},MUNGlider
+235,MERIDIAN GOODHOPE,13,100,,{"disabled":false},meridianGoodHope
+236,MERSEA,13,100,,{"disabled":false},MERSEA
+237,METEO FRANCE DB,68,100,MF Drifters Atlantic and Indian Ocean,{"disabled":false},MeteoFranceDB
+238,METEO FRANCE MB,68,100,MF Drifters Atlantic and Indian Ocean,{"disabled":false},MeteoFranceMB
+239,METEO FRANCE WB,68,100,Meteo-France waverider (operational),{"disabled":false},MeteoFranceWB
+500,Mid Atlantic Glider Initiative and Collaboration,439,100,Mid Atlantic Glider Initiative and Collaboration,{"disabled":false},MAGIC
+433,MOCCA-EU,13,100,Monitoring the Oceans and Climate Change with Argo – EU,{"disabled":false},MOCCAEU
+427,MOCCA-GER,13,100,Monitoring the Oceans and Climate Change with Argo – Germany,{"disabled":false},MOCCAGER
+428,MOCCA-IT,13,100,Monitoring the Oceans and Climate Change with Argo – Italy,{"disabled":false},MOCCAIT
+429,MOCCA-NETH,13,100,Monitoring the Oceans and Climate Change with Argo – Netherlands,{"disabled":false},MOCCANETH
+430,MOCCA-POL,13,100,Monitoring the Oceans and Climate Change with Argo – Poland,{"disabled":false},MOCCAPOL
+41,MPLNET,5,100,Micro-Pulse Lidar Network ,{"disabled":false},MPLNET
+22,NADP,5,100,National Atmospheric Deposition Program,{"disabled":false},NADP
+451,NAOS-Canada,13,100,Canadian contribution to NAOS program,{"disabled":false},NAOSCanada
+240,NAOS-FRANCE,13,100,Novel Argo Ocean Observing System (NOAS) France project,{"disabled":false},NAOSfrance
+431,Navoceano DBCP,68,100,Naval Oceanographic Office DBCP programme,{"disabled":false},NAVOCEANODBCP
+241,NCCOOS,68,100,,{"disabled":false},NCCOOS
+33,NDACC,315,100,Network for the Detection of Atmospheric Composition Change,{"disabled":false},NDACC
+242,NDBC-BP,68,100,,{"disabled":false},NDBCBP
+243,NDBC-COE,68,100,,{"disabled":false},NDBCCOE
+244,NDBC-CSI,68,100,,{"disabled":false},NDBCCSI
+245,NDBC-MB,68,100,,{"disabled":false},NDBCMB
+246,NDBC-MBARI,68,100,,{"disabled":false},NDBCMBARI
+247,NDBC-NASA,68,100,,{"disabled":false},NDBCNASA
+248,NDBC-NOAA-NWS,68,100,,{"disabled":false},NDBCNOAANWS
+249,NDBC-TABS,68,100,,{"disabled":false},NDBCTABS
+250,NDBC-TSU,68,100,NDBC Tsunameter buoys,{"disabled":false},NDBCTSU
+251,NDBC-USCG,68,100,,{"disabled":false},NDBCUSCG
+252,NDWC-TSU,68,100,National Disaster Warning Center Tsunameter buoys,{"disabled":false},NDWCTSU
+457,NERACOOS-MB,68,100,"Owned and maintained by Woods Hole Group/NERACOOS, Data provided by Scripps Institution of Oceanography",{"disabled":false},NERACOOSMB
+253,NEW ZEALAND DB,68,100,,{"disabled":false},NewZealandDB
+324,NIC-IABP,68,100,,{"disabled":false},NICIABP
+501,NIWA Glider Program,439,100,Glider program operated by NIWA is New Zealand.,{"disabled":false},NIWAGlider
+254,NOAA-CBIBS,68,100,"The National Oceanic and Atmospheric Administration´s (NOAA) Chesapeake Bay Interpretive Buoy System (CBIBS) is a network of observing platforms (buoys) that collect meteorological, oceanographic, and water-quality data and relay that information using wireless technology to a variety of users.",{"disabled":false},NOAACBIBS
+502,NOAA Glider Hurricane Program,439,100,NOAA Glider Hurricane Program aims at improving hurricane forecasting by assimilating observations from gliders situated in the passage of a a hurricane in the coastal seas of US.,{"disabled":false},HurricaneGlider
+26,NOAA-GML,315,100,NOAA Global Monitoring Laboratory,{"disabled":false},NOAAGML
+503,NOC Liverpool Glider Program,439,100,NOC Liverpool Glider Program covers the glider deployments lead by NOC_L that are not part of a sustained program.,{"disabled":false},NOCLGlider
+317,Non-affiliated,315,100,Observing elements that are not affiliated with GAW or any of the co-sponsored programs,{"disabled":false},GAWnonAffiliated
+303,Non-affiliated,,100,Observing elements that are not affiliated with WIGOS or any of the co-sponsored programs,{"disabled":false},GAWnonAffiliated
+504,NorGlider - NorEMSO,439,100,Norwegian Glider program around EMSO sites,{"disabled":false},NorEMSOGlider
+505,NorGliders - Nansen Legacy,439,100,Nansen Legacy glider program Operated by NorGliders,{"disabled":false},NansenLegacyGlider
+506,NorGliders - other,439,100,"Norwegian national facility for ocean gliders (NorGliders) is running glider missions along repeated section in outstanding sites of interest are the Svinøy Section, the Lofoten Basin of the Norwegian Sea, the Mohn ridge, as well as the Iceland and Greenland Seas.",{"disabled":false},NorwayGlider
+557,NorGliders - OVENS,439,100,OVENS glider program operated by UiB,{"disabled":false},OVENSGlider
+507,NorGliders - ProVoLo,439,100,ProVoLo glider program operated by UiB,{"disabled":false},ProVoLoGlider
+508,NorGliders - SIOS,439,100,SIOS glider program operated by UiB,{"disabled":false},SIOSGlider
+255,NORWAY-IMR,68,100,Institute of Marine Research Drifting Buoy Program,{"disabled":false},NorwayIMR
+509,NSF Long Term Ecological Research,439,100,The Long Term Ecological Research (LTER) program in Antarctica.,{"disabled":false},LTERGlider
+510,NSF Northern Gulf of Alaska Long Term Ecological Research,439,100,NSF Northern Gulf of Alaska Long Term Ecological Research,{"disabled":false},AlaskaLTERGlider
+256,NWS-NDBC-MB,68,100,NWS NDBC Moored buoy,{"disabled":false},NWSNDBCMB
+257,NWS-NDBC-WB,68,100,NWS NDBC Wave buoy,{"disabled":false},NWSNDBCWB
+458,NZ-TSU,68,100,GNS Science is a New Zealand Crown Research Institute,{"disabled":false},NZTSU
+439,Ocean gliders,62,100,Ocean gliders,{"disabled":false},
+329,OceanSITES,62,100,,{"disabled":false},
+511,ODYSSEA H2020 Glider program,439,100,"ODYSSEA developed, operate and demonstrate an interoperable and cost-effective platform that fully integrates networks of observing and forecasting systems across the Mediterranean basin, addressing both the open sea and the coastal zone. ODYSSEA program started in 2018 and finished in 2021.",{"disabled":false},ODYSSEAGlider
+512,OGS glider program,439,100,Istituto Nazionale di Oceanografia e di Geofisica Sperimentale glider program,{"disabled":false},OGSGlider
+513,OOI - Coastal and Global Scale Nodes,439,100,"The Ocean Observatories Initiative is funded by the National Science Foundation and is managed and coordinated by the OOI Program Management Office (PMO) at the Woods Hole Oceanographic Institution (WHOI) in Woods Hole, MA.",{"disabled":false},OOICGSNGlider
+514,OOI - Coastal Endurance Array,439,100,"The OOI is funded by the National Science Foundation and is managed and coordinated by the OOI Program Management Office (PMO) at the Woods Hole Oceanographic Institution (WHOI) in Woods Hole, MA.",{"disabled":false},OOIEnduranceGlider
+459,OOI-MB,68,100,"Station owned and maintained by Ocean Observatories Initiative, Buoy",{"disabled":false},OOIMB
+331,OS-AWI,329,100,AWI OceanSITES program,{"disabled":false},OSAWI
+332,OS-BAS,329,100,,{"disabled":false},OSBAS
+333,OS-BCCR,329,100,,{"disabled":false},OSBCCR
+334,OS-BIOS,329,100,,{"disabled":false},OSBIOS
+335,OS-CENTRE D'OCEANOLOGIE DE MARSEILLE,329,100,,{"disabled":false},OSCOM
+336,OS-CNR,329,100,,{"disabled":false},OSCNR
+337,OS-CNRS,329,100,,{"disabled":false},OSCNRS
+338,OS-CSIRO,329,100,,{"disabled":false},OSCSIRO
+339,OS-DFO,329,100,,{"disabled":false},OSDFO
+340,OS-DML,329,100,,{"disabled":false},OSDML
+341,OS-EU-THOR,329,100,,{"disabled":false},OSEUTHOR
+540,OS-FSC,329,100,Program monitoring the Atlantic Inflow of the Shetland Branch. Faroe-Shetland Channel,{"disabled":false},OSFSC
+342,OS-GEOMAR,329,100,,{"disabled":false},OSGEOMAR
+343,OS-HAMBURG UNIVERSITY,329,100,,{"disabled":false},OShamburgUniversity
+344,OS-HAV,329,100,,{"disabled":false},OSHAV
+345,OS-HELLENIC CENTRE FOR MARINE RESEARCH,329,100,,{"disabled":false},OSHCMR
+346,OS-ICCM - ACIISI - GOBIERNO DE CANARIAS,329,100,,{"disabled":false},OSICCMCanarias
+559,OS-ICELAND,329,100,OceanSITES operated by Iceland,{"disabled":false},OSIceland
+560,OS-IEO,329,100,"OceanSITES operated by IEO, Spain",{"disabled":false},OSIEO
+347,OS-IFREMER,329,100,,{"disabled":false},OSIFREMER
+348,OS-IMARPE,329,100,,{"disabled":false},OSIMARPE
+349,OS-INSTITUTE OF MARINE RESEARCH,329,100,,{"disabled":false},OSIMR
+350,OS-IO-NTU,329,100,,{"disabled":false},OSIONTU
+351,OS-IO-WARNEMUENDE,329,100,,{"disabled":false},OSIOwarnemuende
+352,OS-IRD,329,100,,{"disabled":false},OSIRD
+353,OS-JAMSTEC,329,100,,{"disabled":false},OSJAMSTEC
+561,OS-JMA/JAMSTEC,329,100,Moorings Operated by JMA-JAMSTEC,{"disabled":false},OSJMAJAMSTEC
+354,OS-KIOST,329,100,,{"disabled":false},OSKIOST
+541,OS-KNMI,329,100,"Moorings operated by ROYAL NETHERLANDS METEOROLOGICAL INSTITUTE (KNMI), the Netherlands",{"disabled":false},OSKNMI
+562,OS-KORS Pilot,329,100,"Pilot coastal moorings by KOIST, ROK",{"disabled":false},OSKORSPilot
+355,OS-LDEO,329,100,,{"disabled":false},OSLDEO
+356,OS-MARUM,329,100,,{"disabled":false},OSMARUM
+357,OS-MBARI,329,100,,{"disabled":false},OSMBARI
+563,OS-MBL,329,100,"Moorings operated by Marine Biological Lab, USA",{"disabled":false},OSMBL
+564,OS-MNR,329,100,"OceanSITES operated by Ministry of Natural Resources, China",{"disabled":false},OSMNR
+542,OS-MSS,329,100,"Shetland-branch monitoring in the Faroe-Shetland Channel, contributing to the Greenland-Scotland Ridge Transport Mooring Array within AtlantOS and the THOR, NACLIM and Blue-Action projects.",{"disabled":false},OSMSS
+358,OS-NIO,329,100,,{"disabled":false},OSNIO
+359,OS-NIOT,329,100,,{"disabled":false},OSNIOT
+360,OS-NIWA,329,100,,{"disabled":false},OSNIWA
+565,OS-NOAA,329,100,Moorings operated generically by NOAA,{"disabled":false},OSNOAA
+361,OS-NOAA/AOML,329,100,,{"disabled":false},OSNOAA-AOML
+566,OS-NOAA/NDBC,329,100,Moorings operated by NDBC,{"disabled":false},OSNOAANDBC
+362,OS-NOAA/PMEL,329,100,,{"disabled":false},OSNOAA-PMEL
+363,OS-NOC,329,100,,{"disabled":false},OSNOC
+567,OS-OCEANOR,329,100,"Moorings operated by OCEANOR, Greece",{"disabled":false},OSOCEANOR
+364,OS-OGS,329,100,,{"disabled":false},OSOGS
+365,OS-ROYAL NETHERLANDS INSTITUTE FOR SEA RESEARCH (NIOZ),329,100,,{"disabled":false},OSNIOZ
+568,OS-SAM,329,100,Southwest Atlantic MOC,{"disabled":false},OSSAM
+569,OS-SAMS_DML,329,100,"Moorings operated by SAMS, UK",{"disabled":false},OSSAMSDML
+366,OS-SIO,329,100,,{"disabled":false},OSSIO
+367,OS-SNU,329,100,,{"disabled":false},OSSNU
+368,OS-SOA,329,100,,{"disabled":false},OSSOA
+369,OS-UN_HAWAII_MANOA,329,100,,{"disabled":false},OSUNhawaiiManoa
+370,OS-UN_MIAMI,329,100,,{"disabled":false},OSUNmiami
+371,OS-USP,329,100,,{"disabled":false},OSUSP
+570,OS-UTokyo,329,100,Cabled sites operated by Tokyo University,{"disabled":false},OSUTokyo
+372,OS-UW,329,100,,{"disabled":false},OSUW
+373,OS-WHOI,329,100,,{"disabled":false},OSWHOI
+374,OS-WHOI/SIO/OSU,329,100,,{"disabled":false},OSWHOI-SIO-OSU
+515,Overturning in the Subpolar North Atlantic Program,439,100,"Overturning in the Subpolar North Atlantic Program (OSNAP) is an international program designed to provide a continuous record of the full-water column, trans-basin fluxes of heat, mass and freshwater in the subpolar North Atlantic.",{"disabled":false},OSNAPGlider
+258,PACIOOS,68,100,Pacific Islands Ocean Observing System Stations,{"disabled":false},pacIOOS
+460,Peru-MB,68,100,Moored Buoys deployed by SENAMHI-Peru,{"disabled":false},peruMB
+259,PETROBRAS,68,100,,{"disabled":false},petrobras
+45,PHOTONS,315,100,"PHOTONS, federated to AERONET",{"disabled":false},PHOTONS
+325,PMEL MB,68,100,PMEL Moored Buoys,{"disabled":false},PMELMB
+46,PolarAOD,315,100,Polar Aerosol Optical Depth Measurement Network Project,{"disabled":false},polarAOD
+516,Polar Glider,439,100,Polar Gliders in a glider program within the University of Gothenburg. It is led by Sebastiaan Swart and focuses on understanding the importance and variability of the upper ocean.,{"disabled":false},PolarGlider
+409,PORTUGAL-MB,68,100,Portugal - Instituto Hidrografico (IH),{"disabled":false},PortugalMB
+517,Projeto Azul,439,100,"Project Azul is a cooperation between SHELL Brazil, the Laboratory of Computational Methods in Engineering (LAMCE) COPPE / UFRJ's and PROOCEANO, a Brazilian oceanographic technology company.",{"disabled":false},projetoAzul
+579,RBCN,309,100,,{"disabled":false},RBCN
+56,RBCN - deprecated,579,100,Regional Basic Climatological Networks,{"disabled":false},
+436,RBON,309,100,,{"disabled":false},RBON
+580,RBSN,309,100,,{"disabled":false},RBSN
+16,RBSN - deprecated,580,100,GOS Regional Basic Synoptic Networks,{"disabled":false},
+59,RBSN(P) - deprecated,580,100,Regional Basic Synoptic Network upper-air station (PILOT),{"disabled":false},
+57,RBSN(S) - deprecated,580,100,Regional Basic Synoptic Network surface station (SYNOP),{"disabled":false},
+61,RBSN(SP) - deprecated,580,100,,{"disabled":false},
+60,RBSN(ST) - deprecated,580,100,Regional Basic Synoptic Network surface and upper-air station (SYNOP/TEMP),{"disabled":false},
+58,RBSN(T) - deprecated,580,100,Regional Basic Synoptic Network upper-air station (TEMP),{"disabled":false},
+518,Real-Time Aquatic Ecosystem Observation Network Glider program,439,100,Canadian contribution of the great lake observation using gliders,{"disabled":false},RAEONGlider
+519,RUCOOL - Collaborative Reasearch,439,100,"This project integrated a deep rated version of the Ion Sensitive Field Effect Transistor (ISFET)-based pH sensor, the Deep ISFET pH, into a Slocum Webb G2 glider.",{"disabled":false},RUCOOLColResGlider
+520,Rutgers Center for Ocean Observing Leadership Glider Program,439,100,The Rutgers University Center for Ocean Observing Leadership (RUCOOL) Glider program.,{"disabled":false},RUCOOLGlider
+407,SAILDRONE,68,100,,{"disabled":false},saildrone
+461,SAS-DB,68,100,Voluntary buoys deployed by Sailing for Science,{"disabled":false},SASDB
+432,SAWS DB,68,100,South African Weather Service Drifting Buoys programme,{"disabled":false},SAWSDB
+555,SBU-MB,68,100,Owned and maintained by Stony Brook University Buoy,{"disabled":false},SBUMB
+521,SCALE glider program,439,100,Glider program operated by CSIR in the Antarctic/Southern Atlantic.,{"disabled":false},SCALE
+522,Scientific NATO glider experiment,439,100,Sustained gliders scientific experiments from NATO,{"disabled":false},NATOGlider
+260,SCRIPPS,68,100,,{"disabled":false},scripps
+523,Scripps Glider Program,439,100,The Scripps Glider Program is part of the Southern California Coastal Ocean Observing System (SCCOOS) is one of eleven regions that contributes to the national U.S. Integrated Ocean Observing System (IOOS).,{"disabled":false},ScrippsGlider
+30,SHADOZ,315,100,Southern Hemisphere ADditional Ozonesondes,{"disabled":false},SHADOZ
+261,SHELL,68,100,SHELL Beaufort sea ice movement,{"disabled":false},shell
+262,SHOA-TSU,68,100,Chilean Navy Hydrographic And Oceanographic Service Tsunameter buoys,{"disabled":false},shoaTSU
+48,SibRad,315,100,SibRad,{"disabled":false},sibRad
+263,SIO-DB,68,100,Scripps Institution of Oceanography Drifter Buoy ,{"disabled":false},SIODB
+524,SKIO Glider Program,439,100,"SKIO Glider Program is part of SECOORA's observatories to observe, understand, and increase awareness of our coastal ocean; promoting knowledge, economic and environmental health through strong regional partnerships.",{"disabled":false},SKIOGlider
+49,SKYNET,315,100,Aerosol-cloud-radiation interaction in the atmosphere project,{"disabled":false},skynet
+452,SOCLIM,13,100,Southern Ocean Climate: Field studies with innovative tools,{"disabled":false},soclim
+305,SOOP,69,100,Ship Of Opportunity Programme,{"disabled":false},SOOP
+326,SOOP-BOM,69,100,,{"disabled":false},SOOPBOM
+545,SOOP-FVP-BDC,14,100,"SOOP-FVP-Beering Data Collective. Collaborative data collection as a service, using S/T probes on fishing equipment",{"disabled":false},SOOPFVPBDC
+546,SOOP-FVP-Catching Data,14,100,"Collection of T/S data from fishing equipment, developed by the Fishing Vessel Industry in Netherland",{"disabled":false},SOOPFVPCatchingData
+547,SOOP-FVP-RECOPESCA,14,100,A new example of participative approach to collect in-situ environmental and fisheries data using fisheries vessels of opportunity,{"disabled":false},SOOPFPVRECOPESCA
+548,SOOP-FVP-Vistools,14,100,ILVO fishing Vessel Observation Activities,{"disabled":false},SOOPFVPVistools
+549,SOOP-IFREMER-TSG,14,100,T/S underway data collection program from Ifremer operated TSG and similar instruments,{"disabled":false},SOOPIFREMERTSG
+573,SOOP-IRD-TSG,14,100,T/S underway data collection program from IRD operated TSG and similar instruments,{"disabled":false},SOOPIRDTSG
+550,SOOP-IRD-XBT,14,100,XBT program from IRD institute,{"disabled":false},SOOPIRDXBT
+525,SOSCEx glider program,439,100,The Southern Ocean Seasonal Cycle Experiment glider program.,{"disabled":false},SOSCEX
+69,SOT,62,100,,{"disabled":false},
+412,Space Weather (experimental entry),311,100,Stations contributing observations to the WMO Space Weather Program,{"disabled":false},
+410,SPAIN-IEO-MB,68,100,,{"disabled":false},SpainIEOMB
+264,SPAIN-PDE MB,68,100,Puertos del EStado Spain Moored buoy,{"disabled":false},spainPDEMB
+526,Stony Brook Glider Program,439,100,SoMas Glider Program is part of the CARICOOS program,{"disabled":false},StonyBrookGlider
+265,STRATUS,68,100,Woodshole IO OceanSITES ,{"disabled":false},stratus
+527,Tallin University Glider Program,439,100,Estonian Glider program operated by Tallin University of Technology.,{"disabled":false},TTUGlider
+393,TAMDAR,396,100,"Tropospheric Aircraft Meteorological Data Relay (Commercial/Panasonic). Not currently open to GTS, contract with Panasonic and airline and/or NMHS",{"disabled":false},TAMDAR
+462,TAMU-MB,68,100,"Developed and maintained by Texas A&M University, Funding provided by the Texas General Land Office's Oil Spill Prevention & Response Program",{"disabled":false},TAMUMB
+266,TAO ATLAS,68,100,TAO Array of ATLAS buoys in the Equatorial Ocean,{"disabled":false},taoAtlas
+267,TAO PIRATA,68,100,Prediction and Research Moored Array in the Atlantic,{"disabled":false},taoPirata
+268,TAO PIRATA US,68,100,,{"disabled":false},taoPirataUS
+269,TAO RAMA US-INDIA,68,100,Research Moored Array for African-Asian-Australian Monsoon Analysis and Prediction,{"disabled":false},taoRamaUSindia
+270,TAO TRITON,68,100,Triton buoy network,{"disabled":false},taoTriton
+31,TCCON,5,100,Total Carbon Column Observing Network,{"disabled":false},TCCON
+528,Texas University Glider Program,439,100,Texas University Glider Program is part of GCOOS Regional Alliance. Gulf of Mexico regional component of the U.S. Integrated Ocean Observing System (IOOS).,{"disabled":false},texasUniversityGlider
+271,UCSD-SCRIPPS,68,100,SIO/CICESE Sea of Cortez Drifters,{"disabled":false},UCSDscripps
+272,UK-JERSEY MB,68,100,,{"disabled":false},UKjerseyMB
+273,UK-MO DB,68,100,UK MetOffice Iridium Drifters ,{"disabled":false},UKMODB
+274,UK-MO FIXED,68,100,UK Metoffice Fixed station,{"disabled":false},UKMOfixed
+327,UK-MO LV,68,100,UK Metoffice Light Vessel,{"disabled":false},UKMOLV
+275,UK-MO MB,68,100,United Kingdom Met Office Moored Buoys,{"disabled":false},UKMOMB
+463,UNH-MB,68,100,"Owned and maintained by the University of New Hampshire, Moored Buoy",{"disabled":false},UNHMB
+531,University of East Anglia Glider Program,439,100,Glider program operated by UEA. UEA operated all over the world in area of interest for their science.,{"disabled":false},UEAGlider
+532,University of Massachussetts Dartmouth Glider Program,439,100,Program created for the deployment operated by the University of Massachusetts Dartmouth not registered under any other observation program.,{"disabled":false},UMasGlider
+533,University of South Florida Glider Program,439,100,USF Glider Program is part of SECOORA monitoring program,{"disabled":false},USFGlider
+530,Univ las Palmas glider program,439,100,Glider program of SITMA-ULPGC,{"disabled":false},UnivLasPalmasGlider
+464,USACE,68,100,"Owned and maintained by U.S. Army Corps of Engineers, data provided by Scripps Institution of Oceanography, WaveRider Buoy",{"disabled":false},USACE
+529,U.S. Antarctic Marine Living Resources Program,439,100,U.S. Antarctic Marine Living Resources glider program,{"disabled":false},USAMLRPGlider
+276,US-CG DB,68,100,USCG Drift Buoys,{"disabled":false},USCGDB
+558,US EPA Great Lakes National Program,439,100,US EPA Great Lakes National Glider Program.,{"disabled":false},USEPAGLGlider
+535,USM Glider Program,439,100,USM Glider Program is part of the Gulf of Mexico Coastal Ocean Observing System (GCOOS) is the Gulf of Mexico regional component of the U.S. Integrated Ocean Observing System (IOOS).,{"disabled":false},USMGlider
+534,US NAVY glider program,439,100,Glider program operated by NAVOCANO (Oceanographic component of the US navy).,{"disabled":false},NavoceanGlider
+536,Virginia Institute of Marine Science Glider Program,439,100,Glider deployment operated by VIMS with observation program.,{"disabled":false},VIMGlider
+19,VOS,69,100,GOS Voluntary Observing Ship Program,{"disabled":false},
+277,VOS-3P,19,100,,{"disabled":false},VOS3P
+278,VOS-AU,19,100,,{"disabled":false},VOSAU
+279,VOS-CA,19,100,,{"disabled":false},VOSCA
+280,VOS-CL,19,100,,{"disabled":false},VOSCL
+281,VOS-DE,19,100,,{"disabled":false},VOSDE
+574,VOS-DK,19,100,Danish VOS program,{"disabled":false},VOSDK
+282,VOS-ES,19,100,,{"disabled":false},VOSES
+283,VOS-EU,19,100,,{"disabled":false},VOSEU
+284,VOS-FR,19,100,,{"disabled":false},VOSFR
+285,VOS-GB,19,100,,{"disabled":false},VOSGB
+286,VOS-GR,19,100,,{"disabled":false},VOSGR
+287,VOS-HK,19,100,,{"disabled":false},VOSHK
+288,VOS-IE,19,100,,{"disabled":false},VOSIE
+289,VOS-IL,19,100,,{"disabled":false},VOSIL
+290,VOS-IN,19,100,,{"disabled":false},VOSIN
+291,VOS-IS,19,100,,{"disabled":false},VOSIS
+292,VOS-JP,19,100,,{"disabled":false},VOSJP
+293,VOS-KR,19,100,,{"disabled":false},VOSKR
+294,VOS-MY,19,100,,{"disabled":false},VOSMY
+295,VOS-NL,19,100,,{"disabled":false},VOSNL
+296,VOS-NO,19,100,,{"disabled":false},VOSNO
+297,VOS-NZ,19,100,,{"disabled":false},VOSNZ
+328,VOS-PL,69,100,,{"disabled":false},VOSPL
+298,VOS-RU,19,100,,{"disabled":false},VOSRU
+299,VOS-SE,19,100,,{"disabled":false},VOSSE
+300,VOS-SHIP-MASK,19,100,Program created for platforms transmitting under ""SHIP"" GTS identifier,{"disabled":false},VOSSHIPMASK
+575,VOS-TH,19,100,Thai VOS program,{"disabled":false},VOSTH
+301,VOS-US,19,100,,{"disabled":false},VOSUS
+302,VOS-ZA,19,100,,{"disabled":false},VOSZA
+537,VOTO: Ocean Knowledge glider program,439,100,Ocean Knowledge at Voice of the Ocean glider program,{"disabled":false},VOTOGlider
+538,Whale Glider Program,439,100,Whale Glider program in the Chukchi Sea.,{"disabled":false},WhaleGlider
+65,Woods Hole Spray glider Program,15,100,,{"disabled":false},WHOIGlider
+67,WHYCOS,65,100,World Hydrological Cycle Observing System,{"disabled":false},WHYCOS
+15,WIGOS,,100,WMO Integrated Observing System components,{"disabled":true},
+312,Wind Profilers,311,100,Wind profilers for upper-air wind observations,{"disabled":false},windProfiler
+539,Woods Hole Spray glider Program,439,100,Woods Hole Spray glider surveys of the Gulf Stream and other regions.,{"disabled":false},WHOIGlider
+20,WRO,311,100,GOS Weather Radar,{"disabled":false},WRO

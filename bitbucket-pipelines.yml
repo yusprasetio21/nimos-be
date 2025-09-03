@@ -1,0 +1,21 @@
+pipelines:
+  branches:
+    staging:
+      - step:
+          name: 'Deployment to Staging'
+          deployment: staging
+          script:
+            - echo "Deploying to Staging Environment"
+            - pipe: atlassian/ssh-run:0.4.1
+              variables:
+                SSH_USER: 'apps'
+                SERVER: '128.199.124.242'
+                COMMAND: './deploy-staging.sh'
+                MODE: 'script'
+    # main:
+      # - step:
+      #     name: 'Deployment to Production'
+      #     deployment: production
+      #     trigger: 'manual'
+      #     script:
+      #       - echo "Your deployment to production script goes here..."

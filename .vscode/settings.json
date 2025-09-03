@@ -1,0 +1,5 @@
+{
+  "phpstan.configuration": "./phpstan.neon",
+  "phpstan.level": "config",
+  "intelephense.diagnostics.undefinedMethods": false
+}

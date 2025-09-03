@@ -1,0 +1,31 @@
+name: 'OperatingStatus List'
+description: |-
+
+  APIs for viewing operating_statuses list
+endpoints:
+  -
+    httpMethods:
+      - GET
+    uri: api/lists/types/operating-statuses
+    metadata:
+      title: 'Display a listing of the resource.'
+      description: ''
+      authenticated: false
+      custom: []
+    headers:
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters: []
+    queryParameters: []
+    bodyParameters: []
+    responses:
+      -
+        status: 200
+        content: '{"environment":{"application_name":"Sistem Metadata","laravel_version":"9.38.0","php_version":"8.1.11","composer_version":"2.4.3","environment":"local","debug_mode":"ENABLED","url":"localhost:${APP_PORT}","maintenance_mode":"OFF"},"cache":{"config":"CACHED","events":"NOT CACHED","routes":"CACHED","views":"NOT CACHED"},"drivers":{"broadcasting":"log","cache":"redis","database":"pgsql","logs":"stack \/ daily","mail":"smtp","octane":"swoole","queue":"redis","session":"redis"}}'
+        headers:
+          cache-control: 'no-cache, private'
+          content-type: application/json
+          vary: Origin
+          set-cookie: 'XSRF-TOKEN=eyJpdiI6ImNUUWI5NnNuNi9PL0RadzcvVG1LWVE9PSIsInZhbHVlIjoiVTIvMHpZb0RLanY2Z1d5MGs1YU9CdEJqR2wrZGlXWGkvUWd1WkI5Qjg0Ujk3dm9wMEg4ZVpyZUVQN2pMM0RYa0JKanFRN0habzZWUjhoa0hPcTYxVlF4L3hxdFZkRFFkcFdhM0o2bGdCdFFnSWIwZ0RIbi85dzhUM2dUUHBHYk8iLCJtYWMiOiI5MzhmZWQ2YzA4ZmNjMmUyOTA3ZmU5YmFhNDZjYjkwNGQzNTdmMzJjM2U4YzM5ODc4NTY2MTI5OTE4NjNmM2YzIiwidGFnIjoiIn0%3D; expires=Wed, 02 Nov 2022 12:24:19 GMT; Max-Age=7200; path=/; domain=localhost; samesite=lax; sistem_metadata_session=eyJpdiI6IllCem5TblU1RFg3ZVlwR200UnFOc0E9PSIsInZhbHVlIjoianhUNmMzMDY5alRyM1pZM0NWdE1QZkN4NGZoRko5RStxVlYrSzZpVllQTlU1U3lFM2JLN3lVWHo0V0plYjZSbE55dGhjQUNZSHdtTXlGS1RNSk5WUlpOZU9hWWFkMzZGdnRZalR3R2I3UWtXRVBHM3VBUWhSTFB0amR0VDRZeEIiLCJtYWMiOiIxZDllMmU1NTY2OWJmNWQzNGFhYjRhYzBiNTEwNDQyZTZiNTBjNjdhODJhOTMwZGI4OWQ0YzVkYzY2MzllNDVkIiwidGFnIjoiIn0%3D; expires=Wed, 02 Nov 2022 12:24:19 GMT; Max-Age=7200; path=/; domain=localhost; httponly; samesite=lax'
+        description: null
+    responseFields: []

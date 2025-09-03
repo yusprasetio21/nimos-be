@@ -1,0 +1,9 @@
+notation,name.en,name.id,description.en,description.id
+closed,Closed,Tertutup,The station has been declared as closed by the responsible supervising organization.,Stasiun telah dinyatakan ditutup oleh organisasi pengawas yang bertanggung jawab.
+nonReporting,Non-reporting,Non-pelaporan,"The station is considered non-operational/non-reporting temporarily, but is expected to resume its operations/reporting after the temporary suspension.","Stasiun dianggap tidak beroperasi/tidak melaporkan sementara, tetapi diharapkan untuk melanjutkan operasi/pelaporannya setelah penghentian sementara."
+operational,Operational,Operasional,The station fully complies with the reporting obligations of the observation programme/network concerned.,Stasiun sepenuhnya mematuhi kewajiban pelaporan program/jaringan pengamatan yang bersangkutan.
+partlyOperational,Partly operational,Sebagian operasional,The station partially complies with the reporting obligations of the observation programme/network concerned.,Stasiun sebagian memenuhi kewajiban pelaporan program/jaringan pengamatan yang bersangkutan.
+planned,Planned,Terencana,"The station is planned to be deployed sometime in the future, and all information provided is indicative only. No observations are taken.","Stasiun ini direncanakan akan dikerahkan di masa mendatang, dan semua informasi yang diberikan hanya bersifat indikatif. Tidak ada pengamatan yang diambil."
+preOperational,Pre-operational,Pra-operasional,The station is deployed and producing data but still not fully ready to start reporting operationally.,Stasiun dikerahkan dan menghasilkan data tetapi masih belum sepenuhnya siap untuk mulai melaporkan secara operasional.
+standBy,Stand-by,Bersiap,NA,NA
+unknown,unknown,tidak dikenal,The declared operating status of this particular station/platform is unknown.,Status pengoperasian stasiun/platform khusus ini tidak diketahui.

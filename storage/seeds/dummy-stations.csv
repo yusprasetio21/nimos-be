@@ -1,0 +1,198 @@
+"wmo_id","name","lat","lon","elevation","city_id","station_local_type_id","usage_type_id","supervising_organization_id"
+96001,"Stasiun Meteorologi Maimun Saleh",5.87655,95.33785,126,1172,1,1,18
+96003,"Balai Besar Meteorologi Klimatologi  dan Geofisika Wilayah III",-8.7381,115.1786,0,5103,,,56
+96009,"Stasiun Meteorologi Malikussaleh",5.22869,96.94749,28,1108,1,1,18
+96011,"Stasiun Meteorologi Sultan Iskandar Muda",5.52244,95.417,20,1106,1,1,18
+96013,"Stasiun Geofisika Aceh Besar",5.496,95.296,32,1106,3,1,18
+96015,"Stasiun Meteorologi Cut Nyak Dhien Nagan Raya",4.04928,96.24796,3,1115,1,2,18
+96017,"Stasiun Klimatologi Aceh",5.404,95.464,40,1106,2,3,18
+96031,"Stasiun Klimatologi Sumatera Utara",3.62114,98.71485,25,1207,2,4,18
+96033,"Stasiun Meteorologi Maritim Belawan",3.78824,98.71492,3,1271,1,5,18
+96035,"Stasiun Meteorologi Kualanamu",3.64573,98.88488,23,1207,1,1,18
+96037,"Stasiun Geofisika Deli Serdang",3.501,98.56,86,1207,3,1,18
+96039,"Stasiun Geofisika Aceh Selatan",3.17333,97.28637,2,1101,3,1,18
+96041,"Balai Besar Meteorologi Klimatologi dan Geofisika Wilayah I",3.5397,98.64,0,1271,1,1,56
+96043,"Stasiun Meteorologi Silangit",2.26136,98.99357,1420,1202,1,1,18
+96071,"Stasiun Meteorologi Aek Godang",1.55,99.45,281,1220,1,1,18
+96073,"Stasiun Meteorologi FL Tobing",1.55,98.88,10,1201,1,1,18
+96075,"Stasiun Meteorologi Binaka",1.1649,97.7036,7,1204,1,1,18
+96077,"Stasiun Geofisika Gunungsitoli",1.3,97.58,175,1204,3,1,18
+96087,"Stasiun Meteorologi Hang Nadim",1.11667,104.11667,26,2171,1,1,18
+96089,"Stasiun Meteorologi Raja Haji Abdullah ",1.03,103.38,1,2102,1,1,18
+96091,"Stasiun Meteorologi Raja Haji Fisabilillah",0.9227,104.5289,15,2172,1,1,18
+96107,"Stasiun Klimatologi Riau",0.407,101.217,15,1401,2,1,18
+96109,"Stasiun Meteorologi Sultan Syarif Kasim II",0.45924,101.44743,39,1471,1,1,18
+96145,"Stasiun Meteorologi Tarempa",3.2,106.25,2,2105,1,1,18
+96147,"Stasiun Meteorologi Ranai",3.91206,108.39,2,2103,1,1,18
+96161,"Stasiun Meteorologi Maritim Teluk Bayur",-0.99639,100.37222,2,1371,1,1,18
+96163,"Stasiun Meteorologi Minangkabau",-0.79355,100.28917,6,1305,1,1,18
+96165,"Stasiun Geofisika Padang Panjang",-0.4663,100.3797,735,1374,3,1,18
+96167,"Stasiun Klimatologi Sumatera Barat",-0.54549,100.29786,128,1305,2,1,18
+96169,"Stasiun Pemantau Atmosfer Global Bukit Koto Tabang",-0.2505,100.3823,895,1306,,,18
+96171,"Stasiun Meteorologi Japura",-0.33,102.32,19,1402,1,1,18
+96179,"Stasiun Meteorologi Dabo ",-0.48,104.58,29,2104,1,1,18
+96191,"Stasiun Klimatologi Jambi",-1.6019,103.48444,24,1505,2,1,18
+96195,"Stasiun Meteorologi Sultan Thaha",-1.63368,103.64,26,1571,1,2,18
+96207,"Stasiun Meteorologi Depati Parbo",-2.083,101.45,782,1501,1,3,18
+96221,"Stasiun Meteorologi Sultan Mahmud Badaruddin II",-2.89468,104.70129,10,1671,1,4,18
+96223,"Stasiun Klimatologi Sumatera Selatan",-2.92732,104.77197,11,1671,2,5,18
+96237,"Stasiun Meteorologi Depati Amir",-2.17,106.13,0,1971,1,1,18
+96239,"Stasiun Klimatologi Bangka Belitung",-2.518,106.422,6,1904,2,1,18
+96247,"Stasiun Geofisika Tanjung Pandan",-2.7575,107.65,22,1902,3,1,18
+96249,"Stasiun Meteorologi H. AS. Hanandjoeddin",-2.75,107.75,50,1902,1,1,18
+96253,"Stasiun Meteorologi Fatmawati Soekarno",-3.8582,102.3367,24,1771,1,1,18
+96255,"Stasiun Klimatologi Bengkulu",-3.8652,102.3119,12,1771,2,1,18
+96257,"Stasiun Geofisika Kepahiang",-3.55,102.589,517,1708,3,1,18
+96291,"Stasiun Klimatologi Lampung",-5.17236,105.18,71,1809,2,1,18
+96293,"Stasiun Meteorologi Maritim Panjang",-5.4721,105.321,7,1871,1,1,18
+96295,"Stasiun Meteorologi Radin Inten II",-5.16,105.11,85,1801,1,1,18
+96297,"Stasiun Geofisika Lampung Utara",-4.83631,104.87,60,1803,3,1,18
+96503,"Stasiun Meteorologi Nunukan",4.13,117.67,8,6503,1,1,18
+96505,"Stasiun Meteorologi Yuvai Semaring",3.86,115.68,1090,6503,1,1,18
+96509,"Stasiun Meteorologi Juwata",3.33,117.57,6,6571,1,1,18
+96525,"Stasiun Meteorologi Tanjung Harapan",2.5,117.22,3,6501,1,1,18
+96529,"Stasiun Meteorologi Kalimarau ",2.14562,117.43375,13,6403,1,1,18
+96535,"Stasiun Meteorologi Paloh",1.74,109.3,15,6101,1,1,18
+96557,"Stasiun Meteorologi Nangapinoh",-0.42,111.47,40,6110,1,1,18
+96559,"Stasiun Meteorologi Tebelian",0.06,111.47,31,6105,1,1,18
+96565,"Stasiun Meteorologi Pangsuma",0.84,112.93,43,6106,1,1,18
+96581,"Stasiun Meteorologi Supadio",-0.14206,109.45,3,6112,1,1,18
+96583,"Stasiun Klimatologi Kalimantan Barat",0.075,109.19,2,6102,2,1,18
+96585,"Stasiun Meteorologi Maritim Pontianak",-0.03,109.34,4,6171,1,1,18
+96595,"Stasiun Meteorologi Beringin",-0.56,114.53,42,6205,1,1,18
+96607,"Stasiun Meteorologi Aji Pangeran Tumenggung Pranoto",-0.48,117.16,10,6472,1,1,18
+96615,"Stasiun Meteorologi Rahadi Oesman",-1.8,109.97,9,6104,1,1,18
+96633,"Stasiun Meteorologi Sultan Aji Muhammad Sulaiman Sepinggan",-1.26,116.9,3,6471,1,1,18
+96635,"Stasiun Geofisika Balikpapan",-1.2553,116.91463,31,6471,3,1,18
+96645,"Stasiun Meteorologi Iskandar",-2.73,111.66,22,6201,1,1,18
+96651,"Stasiun Meteorologi H. Asan",-2.55,112.93,3,6202,1,1,18
+96653,"Stasiun Meteorologi Sanggu",-1.67,114.9,37,6204,1,1,18
+96655,"Stasiun Meteorologi Tjilik Riwut",-2.22,113.95,27,6271,1,1,18
+96685,"Stasiun Meteorologi Syamsudin Noor",-3.442,114.754,32,6371,1,1,18
+96687,"Stasiun Klimatologi Kalimantan Selatan",-3.46225,114.84,55,6372,2,1,18
+96695,"Stasiun Meteorologi Gusti Syamsir Alam",-3.3,116.17,2,6302,1,1,18
+96733,"Stasiun Klimatologi Banten",-6.26151,106.75084,27,3674,2,1,18
+96735,"Stasiun Geofisika Tangerang",-6.1,106.38,14,3603,1,1,18
+96737,"Stasiun Meteorologi Maritim Serang",-6.11185,106.11,100,3604,1,1,18
+96739,"Stasiun Meteorologi Budiarto",-6.2867,106.56389,42,3603,1,1,18
+96741,"Stasiun Meteorologi Maritim Tanjung Priok",-6.10781,106.88053,3,3172,1,1,18
+96743,"Stasiun Geofisika Gorontalo",0.55588,123.1406,4,7503,3,1,18
+96745,"Stasiun Meteorologi Kemayoran",-6.15559,106.84,4,3171,1,1,18
+96747,"Halim Perdana Kusuma Jakarta",-6.27036,106.88926,28,3175,1,1,18
+96749,"Stasiun Meteorologi Soekarno Hatta",-6.12,106.65,11,3603,1,1,18
+96751,"Stasiun Meteorologi Citeko",-6.7,106.85,920,3201,1,1,18
+96753,"Stasiun Klimatologi Jawa Barat",-6.5,106.75,207,3201,2,1,18
+96783,"Stasiun Geofisika Bandung",-6.88356,107.59733,791,3204,3,2,18
+96791,"Stasiun Meteorologi Kertajati",-6.7344,108.263,85,3210,1,3,18
+96793,"Pos Meteorologi Penggung",-6.7553,108.53904,23,3209,1,4,18
+96797,"Stasiun Meteorologi Maritim Tegal",-6.86817,109.12103,1,3328,1,5,18
+96805,"Stasiun Meteorologi Tunggul Wulung",-7.7189,109.0149,8,3301,1,1,18
+96807,"Stasiun Geofisika Banjarnegara",-7.333,109.7069,608,3304,3,1,18
+96835,"Stasiun Klimatologi Jawa Tengah",-6.9847,110.3812,6,3322,2,1,18
+96837,"Stasiun Meteorologi Maritim Tanjung Emas",-6.9486,110.4199,2,3322,1,1,18
+96839,"Stasiun Meteorologi Ahmad Yani",-6.97683,110.3778,5,3322,1,1,18
+96851,"Stasiun Klimatologi DI Yogyakarta",-7.731,110.354,182,3404,2,1,18
+96855,"Stasiun Geofisika Sleman",-7.82,110.3,153,3404,3,1,18
+96859,"Stasiun Meteorologi Yogyakarta",-7.90746,110.05448,7,3401,1,1,18
+96925,"Stasiun Meteorologi Sangkapura",-5.8511,112.6578,3,3525,1,1,18
+96933,"Stasiun Meteorologi Perak I",-7.2236,112.7239,3,3578,1,1,18
+96935,"Stasiun Meteorologi Juanda",-7.3846,112.7833,3,3515,1,1,18
+96937,"Stasiun Meteorologi Maritim Tanjung Perak",-7.2053,112.7353,3,3578,1,1,18
+96939,"Stasiun Meteorologi Tuban",-6.8229,111.99177,5,3523,1,1,18
+96943,"Stasiun Klimatologi Jawa Timur",-7.9008,112.5979,590,3507,2,1,18
+96945,"Stasiun Geofisika Pasuruan",-7.70456,112.63533,832,3514,3,1,18
+96949,"Stasiun Geofisika Malang",-8.15,112.45,285,3507,3,1,18
+96973,"Stasiun Meteorologi Trunojoyo",-7.03976,113.914,3,3529,1,1,18
+96975,"Stasiun Geofisika Nganjuk",-7.73486,111.76682,723,3518,3,1,18
+96987,"Stasiun Meteorologi Banyuwangi",-8.215,114.3553,52,3510,1,1,18
+97008,"Stasiun Meteorologi Naha",3.68594,125.52881,6,7103,1,1,18
+97010,"Stasiun Geofisika Manado",1.4434,124.8389,204,7171,3,1,18
+97012,"Stasiun Klimatologi Sulawesi Utara",1.54585,124.9233,84,7106,2,1,18
+97014,"Stasiun Meteorologi Sam Ratulangi",1.54575,124.9234,80,7171,1,2,18
+97016,"Stasiun Meteorologi Maritim Bitung",1.4431,125.1797,4,7172,1,3,18
+97028,"Stasiun Meteorologi Sultan Bantilan",1.12114,120.79433,8,7204,1,4,18
+97048,"Stasiun Meteorologi Djalaluddin",0.6385,122.8525,33,7501,1,5,18
+97052,"Stasiun Klimatologi Gorontalo",0.556,123.14,15,7503,2,1,18
+97072,"Stasiun Meteorologi Mutiara Sis-Al Jufri",-0.91589,119.90554,79,7271,1,1,18
+97074,"Stasiun Geofisika Palu",-0.90536,119.8367,75,7271,3,1,18
+97086,"Stasiun Meteorologi Syukuran Aminudin Amir",-1.04064,122.771,19,7201,1,1,18
+97094,"Stasiun Pemantau Atmosfer Global Lore Lindu Bariri",-1.6499,120.183,1369,7271,,,18
+97096,"Stasiun Meteorologi Kasiguncu",-1.42038,120.65701,10,7202,1,1,18
+97116,"Pos Meteorologi Tampa Padang Mamuju",-2.58939,119.02949,0,7602,1,1,18
+97120,"Stasiun Meteorologi Majene",-3.55074,118.98054,29,7605,1,1,18
+97124,"Stasiun Meteorologi Toraja",-3.04524,119.81885,829,7318,1,1,18
+97126,"Stasiun Meteorologi Andi Jemma",-2.55472,120.32422,43,7322,1,1,18
+97142,"Stasiun Meteorologi Sangia Ni Bandera",-4.18059,121.61077,14,7401,1,1,18
+97144,"Stasiun Meteorologi Maritim Kendari",-3.9701,122.5895,2,7471,1,1,18
+97150,"Stasiun Klimatologi Sulawesi Tenggara",-4.056,122.449,30,7405,2,1,18
+97180,"Stasiun Meteorologi Sultan Hasanuddin",-5.07,119.55,14,7309,1,1,18
+97182,"Stasiun Meteorologi Maritim Paotere",-5.11375,119.41983,5,7371,1,1,18
+97184,"Stasiun Klimatologi Sulawesi Selatan",-4.9308,119.572,13,7309,2,1,18
+97186,"Stasiun Geofisika Gowa",-5.218,119.47,22,7306,3,1,18
+97192,"Stasiun Meteorologi Beto Ambari",-5.47,122.62,233,7472,1,1,18
+97230,"Stasiun Meteorologi I Gusti Ngurah Rai ",-8.75,115.17,4,5103,1,1,18
+97232,"Stasiun Geofisika Denpasar",-8.67689,115.21,15,5171,3,1,18
+97234,"Pos Pengamatan Kahang-Kahang",-8.365,115.61083,155,5107,3,1,18
+97236,"Stasiun Klimatologi Bali",-8.341,114.6176,25,5101,2,1,18
+97240,"Stasiun Meteorologi Zainuddin Abdul Madjid",-8.75277,116.24982,92,5271,1,1,18
+97242,"Stasiun Klimatologi Nusa Tenggara Barat",-8.63627,116.17094,55,5201,2,1,18
+97247,"Stasiun Geofisika Alor",-8.1445,124.5903,0,5305,3,1,18
+97260,"Stasiun Meteorologi Sultan Muhammad Kaharuddin",-8.48845,117.41336,10,5204,1,1,18
+97270,"Stasiun Meteorologi Sultan Muhammad Salahuddin",-8.54279,118.6928,5,5206,1,1,18
+97282,"Stasiun Meteorologi Komodo",-8.48673,119.88683,67,5315,1,1,18
+97284,"Stasiun Meteorologi Frans Sales Lega",-8.63,120.45,1070,5310,1,1,18
+97300,"Stasiun Meteorologi Fransiskus Xaverius Seda",-8.63577,122.23752,28,5307,1,1,18
+97310,"Stasiun Meteorologi Gewayantana",-8.2752,122.9986,9,5306,1,1,18
+97320,"Stasiun Meteorologi Mali",-8.13471,124.59,10,5305,1,2,18
+97340,"Stasiun Meteorologi Umbu Mehang Kunda",-9.66944,120.29972,10,5311,1,3,18
+97342,"Stasiun Geofisika Sumba Timur",-9.66917,120.29776,13,5311,1,4,18
+97370,"Stasiun Meteorologi Maritim Tenau",-10.229,123.519,23,5301,1,5,18
+97372,"Stasiun Meteorologi Eltari",-10.1678,123.67039,102,5301,1,1,18
+97374,"Stasiun Klimatologi Nusa Tenggara Timur",-10.13861,123.66722,19,5301,2,1,18
+97376,"Stasiun Geofisika Kupang",-10.16453,123.58933,56,5301,3,1,18
+97378,"Stasiun Meteorologi David Constatijn Saudale",-10.76662,123.07395,141,5314,1,1,18
+97380,"Stasiun Meteorologi Tardamu",-10.5,121.83,15,5301,1,1,18
+97406,"Stasiun Meteorologi Gamar Malamo",1.84092,127.7905,130,8203,1,1,18
+97430,"Stasiun Meteorologi Sultan Babullah",0.8333,127.38,33,8271,1,1,18
+97432,"Stasiun Geofisika Ternate",0.7719,127.3667,49,8271,3,1,18
+97460,"Stasiun Meteorologi Oesman Sadik",-0.63784,127.5,14,8204,1,1,18
+97500,"Stasiun Pemantau Atmosfer Global Puncak Vihara Klademak",-0.981,131.301,10,9201,,,18
+97502,"Stasiun Meteorologi Domine Eduard Osok",-0.89118,131.28575,0,9201,1,1,18
+97504,"Stasiun Geofisika Sorong",-0.86,131.26,64,9201,1,1,18
+97530,"Stasiun Meteorologi Rendani",-0.89227,134.05041,3,9202,1,1,18
+97560,"Stasiun Meteorologi Frans Kaisiepo",-1.19069,136.10361,3,9106,1,1,18
+97570,"Stasiun Meteorologi Sudjarwo Tjondro Negoro",-1.8754,136.23994,3,9105,1,1,18
+97580,"Stasiun Meteorologi Mararena",-1.85,138.75,3,9110,1,1,18
+97600,"Stasiun Meteorologi Emalamo",-2.05,126,2,8205,1,1,18
+97630,"Stasiun Meteorologi Torea",-2.91938,132.26496,126,9203,1,1,18
+97682,"Stasiun Meteorologi Nabire",-3.3521,135.52,3,9104,1,1,18
+97686,"Stasiun Meteorologi Wamena Jaya Wijaya",-4.08861,138.94639,1653,9102,1,1,18
+97690,"Stasiun Meteorologi Sentani",-2.57,140.48,96,9103,1,1,18
+97692,"Stasiun Klimatologi Jayapura",-2.59231,140.16792,70,9103,2,1,18
+97694,"Stasiun Klimatologi Papua Barat",-1.47,134.19,20,9202,2,1,18
+97696,"Stasiun Geofisika Jayapura",-2.51461,140.70431,400,9103,3,1,18
+97698,"Stasiun Meteorologi Dok II Jayapura",-2.53,140.72,3,9103,1,1,18
+97700,"Stasiun Meteorologi Namlea",-3.25,127.08,10,8104,1,1,18
+97722,"Stasiun Meteorologi Amahai",-3.3464,128.9284,10,8101,1,1,18
+97724,"Stasiun Meteorologi Pattimura",-3.7114,128.0957,14,8171,1,2,18
+97726,"Stasiun Klimatologi Maluku",-3.25,128.4,5,8106,2,3,18
+97728,"Stasiun Geofisika Ambon",-3.69,128.19,83,8171,3,4,18
+97730,"Stasiun Meteorologi Maritim Ambon",-3.79053,128.10075,3,8171,1,5,18
+97748,"Stasiun Meteorologi Kuffar",-3.8813,130.88,2,8105,1,1,18
+97760,"Stasiun Meteorologi Utarom",-3.67,133.75,5,9208,1,1,18
+97780,"Stasiun Meteorologi Enarotali",-3.92688,136.38,1650,9108,1,1,18
+97790,"Stasiun Meteorologi Bandaneira",-4.52338,129.9043,15,8101,1,1,18
+97796,"Stasiun Meteorologi Mozez Kilangin",-4.53006,136.89348,30,9109,1,1,18
+97810,"Stasiun Meteorologi Karel Sadsuitubun",-5.6637,132.7362,10,8102,1,1,18
+97812,"Stasiun Geofisika Nabire",-3.46,135.473,4,9104,3,1,18
+97876,"Stasiun Meteorologi Tanah Merah",-6.1,140.31,97,9116,1,1,18
+97900,"Stasiun Meteorologi Mathilda Batlayeri",-7.98,131.3,24,8103,1,1,18
+97902,"Stasiun Geofisika Maluku Tenggara Barat",-7.98,131.3,26,8103,3,1,18
+97978,"Stasiun Klimatologi Merauke",-8.387,140.517,5,9101,2,1,18
+97980,"Stasiun Meteorologi Mopah",-8.52019,140.41568,0,9101,1,1,18
+99201,"STMKG",-6.253,106.996,62,3603,1,1,18
+99932,"Stasiun Geofisika Mataram",-8.56419,116.09987,16,5271,3,1,18
+99941,"Stasiun Geofisika Kendari",-3.96,122.62,10,7471,3,1,18
+99992,"Balai Besar Meteorologi Klimatologi dan Geofisika Wilayah II",-6.30253,106.75636,41,3674,1,1,56
+99994,"Balai Besar Meteorologi Klimatologi dan Geofisika Wilayah IV",-5.14283,119.45227,72,7371,1,2,56
+99995,"Balai Besar Meteorologi Klimatologi dan Geofisika Wilayah V",-2.57522,140.68624,0,9103,2,3,56

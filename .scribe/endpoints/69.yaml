@@ -1,0 +1,31 @@
+name: 'Timezone List'
+description: |-
+
+  APIs for viewing timezones list
+endpoints:
+  -
+    httpMethods:
+      - GET
+    uri: api/lists/types/timezones
+    metadata:
+      title: 'Display a listing of the resource.'
+      description: ''
+      authenticated: false
+      custom: []
+    headers:
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters: []
+    queryParameters: []
+    bodyParameters: []
+    responses:
+      -
+        status: 200
+        content: '{"environment":{"application_name":"Sistem Metadata","laravel_version":"9.38.0","php_version":"8.1.11","composer_version":"2.4.3","environment":"local","debug_mode":"ENABLED","url":"localhost:${APP_PORT}","maintenance_mode":"OFF"},"cache":{"config":"CACHED","events":"NOT CACHED","routes":"CACHED","views":"NOT CACHED"},"drivers":{"broadcasting":"log","cache":"redis","database":"pgsql","logs":"stack \/ daily","mail":"smtp","octane":"swoole","queue":"redis","session":"redis"}}'
+        headers:
+          cache-control: 'no-cache, private'
+          content-type: application/json
+          vary: Origin
+          set-cookie: 'XSRF-TOKEN=eyJpdiI6ImppODZzNnhRR2ZyWkl3aG9KWlpuRlE9PSIsInZhbHVlIjoiVFZlbHBmYjFaNzkxOWYrekMzNTRGYmRTNllzbXRlbU1QRmVhTStSeE9ReEFqTTkrLzRxWkxHcncrTmJDQWo5K3pmOHI2MmdVQ01mMzIya29ncWxoQm5MbldOVktrZ3E2WS9MMXZvYTB1aks2eS82UG9RWnl4M1pqTSt6MXIxZSsiLCJtYWMiOiJmZjU4MTgwY2VhNjBjMTIzZThlZDk1YWE1ZDNmODM5NGQ1MGI5MTUyYmRiY2VmNWU5YTE4MmYzNTlkNjUxNmYzIiwidGFnIjoiIn0%3D; expires=Wed, 02 Nov 2022 12:26:22 GMT; Max-Age=7200; path=/; domain=localhost; samesite=lax; sistem_metadata_session=eyJpdiI6IkRZY1hETlNGQ0xod291MjNvNFZ5R2c9PSIsInZhbHVlIjoiN0VGRWlCNkVmUUxIYlY0TGxFempjUVB3SFJpbzdrcVlmYTlrcWJWM2Vtc2hHM0dEakQ1TWVtUktJSTc4Vmo5YzJsajg1ai9LcVhNK2diLzdFbjlHYUF1OVlvQnoxMStRTHg3UmtxYmFXSVNYaWdqNTJWdE5VWmJ2R1hiRGh2OVEiLCJtYWMiOiI0ZTNmYWVkMTNkODA4M2UzZTIyZmI4ZTc5NjNmYTI0NTA3OGZkNzczZjAzZTljMjE0YzczZGIzYTI0OWFmZTEwIiwidGFnIjoiIn0%3D; expires=Wed, 02 Nov 2022 12:26:22 GMT; Max-Age=7200; path=/; domain=localhost; httponly; samesite=lax'
+        description: null
+    responseFields: []

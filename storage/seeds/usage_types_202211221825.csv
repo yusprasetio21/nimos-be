@@ -1,0 +1,23 @@
+id,code,name.en,name.id,description.en,description.id
+1,1,Met-Clim-Geo,MKG,"Meterelogy, Climatology, and Geophysic","Meteorologi, Klimatologi dan Geofisika"
+2,10,Air Quality,Kualitas Udara,The quality or level of goodness of air according to the properties of its constituent elements.,Mutu atau tingkat kebaikan udara menurut sifat-sifat unsur pembentuknya.
+3,,Ground Acceleration,Percepatan Tanah,Ground acceleration is the change in velocity from the initial state to a certain state of an earthquake wave that reaches the earth's surface,Percepatan tanah adalah perubahan kecepatan dari keadaan mula-mula sampai ke keadaan tertentu suatu gelombang gempa bumi yang sampai di permukaan bumi
+4,,Earthquake,Gempa Bumi,Earth shaking events due to the sudden release of energy in the earth which is marked by the breaking of rock layers in the earth's crust,Peristiwa bergetarnya bumi akibat pelepasan energi di dalam bumi secara tiba-tiba yang ditandai dengan patahnya lapisan batuan pada kerak bumi
+5,2,Rain Observation Post,Pos Hujan,"An observation post that is used for observation/recording of rain parameters, either manually, digitally or graphically","Pos pengamatan yang difungsikan untuk pengamatan/pencatatan parameter hujan baik manual, digital maupun grafik"
+6,3,Radar,Radar,"Radar (Radio Detection and Ranging) is an electromagnetic wave system used to detect, measure distances and map objects such as airplanes, motor vehicles and weather information.","Radar (Radio Detection and Ranging) merupakan sistem gelombang elektromagnetik yang digunakan untuk mendeteksi, mengukur jarak dan membuat map benda-benda seperti pesawat terbang, kendaraan bermotor dan informasi cuaca."
+7,13,Earth's Magnetic Field,Medan Magnet Bumi,A magnetic field that extends from the inner of the Earth to the boundary where the magnetic field encounters solar radiation.,Medan magnet yang menjangkau dari bagian dalam Bumi hingga ke batas di mana medan magnet bertemu radiasi matahari.
+8,11,Lightning,Petir,Natural phenomena that occur because there is a potential difference between the cloud and the earth or with other clouds.,Gejala alam yang terjadi karena ada perbedaan potensial antara awan dan bumi atau dengan awan lainnya.
+9,,Air Quality Laboratory,Laboratorium Kualitas Udara,Laboratory to measure the quality or level of goodness of air according to the properties of its constituent elements.,Laboratorium untuk mengukur mutu atau tingkat kebaikan udara menurut sifat-sifat unsur pembentuknya.
+10,,Model Data,Data Model,The process used to determine and analyze the data requirements needed to support business processes within the appropriate scope of information systems within the organization,Proses yang digunakan untuk menentukan dan menganalisis kebutuhan data yang diperlukan untuk mendukung proses bisnis dalam lingkup yang sesuai sistem informasi dalam organisasi
+11,,Satellite,Satelit,Weather satellites are used to monitor the earth's weather and climate conditions.,Satelit cuaca yang digunakan untuk memonitor kondisi cuaca dan iklim bumi.
+12,,AWS Center,AWS Center,"Integrated system of components that are used to measure, record, and often transmit weather parameters automatically","Sistem komponen terintegrasi yang digunakan untuk mengukur, merekam, dan sering mengirimkan parameter cuaca secara otomatis"
+13,6,ARG,ARG,Automatic Rain Gauge,Alat pengukur data curah hujan otomatis
+14,8,Micro Climate,Iklim Mikro,Climatic conditions in a very limited space,Kondisi iklim pada suatu ruang yang sangat terbatas
+15,7,ASRS,ASRS,Automatic Solar Radiation System,Alat pengukur intensitas radiasi matahari otomatis
+16,4,AWS,AWS,Automatic Weather Station,Pos pemantau cuaca otomatis
+17,5,AAWS,AAWS,Automatic Agroclimate and Weather Station,Pos pemantau agroklimat dan cuaca otomatis
+18,,Magnet-Maqdas,Magnet-Maqdas,MAGnetic Data Acquisition System (MAGDAS),Sistem Akuisisi Data Magnetik
+19,,Earthquake Intensity,Intensitas Gempa,The amount of the damage caused by an earthquake at a specific location and its effects on people and infrastructure,Besaran kerusakan yang diakibatkan oleh gempa bumi di lokasi tertentu dan efeknya terhadap manusia dan infrastruktur
+20,,Seismogram Batavia,Seismogram Batavia,Recordings from seismographs during the Batavia era,Hasil rekaman dari seismograf pada jaman Batavia
+21,,Rukyat and Hilal,Rukyat dan Hilal,Rukyat is an activity to observe the visibility of the new moon with the eye or optical aids such as telescopes and is carried out after sunset,Rukyat merupakan aktivitas mengamati visibilitas hilal dengan mata telanjang atau alat bantu optik seperti teleskop dan dilakukan setelah matahari terbenam
+22,9,AWS Ship,Kapal AWS,,

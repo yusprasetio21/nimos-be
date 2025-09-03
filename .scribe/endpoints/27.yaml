@@ -1,0 +1,31 @@
+name: 'InstrumentControlResult List'
+description: |-
+
+  APIs for viewing instrument_control_results list
+endpoints:
+  -
+    httpMethods:
+      - GET
+    uri: api/lists/types/instrument-control-results
+    metadata:
+      title: 'Display a listing of the resource.'
+      description: ''
+      authenticated: false
+      custom: []
+    headers:
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters: []
+    queryParameters: []
+    bodyParameters: []
+    responses:
+      -
+        status: 200
+        content: '{"environment":{"application_name":"Sistem Metadata","laravel_version":"9.38.0","php_version":"8.1.11","composer_version":"2.4.3","environment":"local","debug_mode":"ENABLED","url":"localhost:${APP_PORT}","maintenance_mode":"OFF"},"cache":{"config":"CACHED","events":"NOT CACHED","routes":"CACHED","views":"NOT CACHED"},"drivers":{"broadcasting":"log","cache":"redis","database":"pgsql","logs":"stack \/ daily","mail":"smtp","octane":"swoole","queue":"redis","session":"redis"}}'
+        headers:
+          cache-control: 'no-cache, private'
+          content-type: application/json
+          vary: Origin
+          set-cookie: 'XSRF-TOKEN=eyJpdiI6IldIKzNPMkJLOHVMbkMyS1JKUVhxY2c9PSIsInZhbHVlIjoiQ3JsVjZGbW04VGR2c3dscHp6TWtyWnZjcC9hUEpoWTVHT09ORWJVQVNINWNSSkpmdDN0ZjdpUVNRemJYQ25QYXhqeEdkODkyRmdzTVNrS1RMOENLWFZDYnp6QUx1UjljV050NzZGWWpEL0hIcEhYUW1WTGlqWi9DZk50S3ZHUXkiLCJtYWMiOiIzZWI3NmRlYWZkM2IwN2RmZjdhNTZmYzY2ZDEwNTY1MzNlZTg3ZWE5N2VlMWNmYWNlMTE1YzBkNTEyZmQ3ZTU1IiwidGFnIjoiIn0%3D; expires=Wed, 02 Nov 2022 12:23:30 GMT; Max-Age=7200; path=/; domain=localhost; samesite=lax; sistem_metadata_session=eyJpdiI6ImtBdm1CUzNadnRTQWxsbitNMEJQTGc9PSIsInZhbHVlIjoiSjBUWjJvalBZUGsyTVlFeERlTmNQcGxEVHZKRThMMjgrbDh5NXBYdkZmWDk2aFJaK091SlJlcmRXb0VlaDlpc3lNczdwbDdPVUxwWnlNc284R0h3blNiU3BMWVl6dlhTc3hDOFBsbGtpQkRQcC81VU45b1M4T2x4bkE0MStTUjYiLCJtYWMiOiIzNzY4Y2EwZGQxZmY0ZjIxNWM5OWFlZWExMzM5NzU0NWZmMTNiYjllOTUyZmZiZDExN2E4YTE5MTJhNjI2YjRhIiwidGFnIjoiIn0%3D; expires=Wed, 02 Nov 2022 12:23:30 GMT; Max-Age=7200; path=/; domain=localhost; httponly; samesite=lax'
+        description: null
+    responseFields: []

@@ -1,0 +1,31 @@
+name: 'Polarization List'
+description: |-
+
+  APIs for viewing polarizations list
+endpoints:
+  -
+    httpMethods:
+      - GET
+    uri: api/lists/types/polarizations
+    metadata:
+      title: 'Display a listing of the resource.'
+      description: ''
+      authenticated: false
+      custom: []
+    headers:
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters: []
+    queryParameters: []
+    bodyParameters: []
+    responses:
+      -
+        status: 200
+        content: '{"environment":{"application_name":"Sistem Metadata","laravel_version":"9.38.0","php_version":"8.1.11","composer_version":"2.4.3","environment":"local","debug_mode":"ENABLED","url":"localhost:${APP_PORT}","maintenance_mode":"OFF"},"cache":{"config":"CACHED","events":"NOT CACHED","routes":"CACHED","views":"NOT CACHED"},"drivers":{"broadcasting":"log","cache":"redis","database":"pgsql","logs":"stack \/ daily","mail":"smtp","octane":"swoole","queue":"redis","session":"redis"}}'
+        headers:
+          cache-control: 'no-cache, private'
+          content-type: application/json
+          vary: Origin
+          set-cookie: 'XSRF-TOKEN=eyJpdiI6ImdHck5sS21GTHFZM0dNWVZJbkorS2c9PSIsInZhbHVlIjoiLzVNY0tJSEVLTlBUTXZ0cDdKeFBXN2JZVnY1MWVkaHROanhpS2xRdVNWcXF4ci8xdW9LM1NPa1hHcVc3dkFYMFREL0RqaytXM1FzN295c2wvM1BGcFVzZGpuclI4b2VWUjdObVNFYW0wYWxtdVNITk1CMFM2SHBSWlF6ajlja3ciLCJtYWMiOiJjM2Q0ZGRmMWRlNmZjY2Q5YjFkYTk4MWVhMTJkZGQwNTk1YjNlZjcyMDEyOTAwMGEwMjJiNDFhZmI3ZDQ3OTIxIiwidGFnIjoiIn0%3D; expires=Wed, 02 Nov 2022 12:24:26 GMT; Max-Age=7200; path=/; domain=localhost; samesite=lax; sistem_metadata_session=eyJpdiI6Im1PRG01WWs4dFAyTVpYdlpMbG1JVEE9PSIsInZhbHVlIjoibEFrc1c3N2tucS9qWkFjSWlBOVJMSHFnM0p4aHlBYUNoUzE0RmpqSUM0QVdXSzFzM0hXcFZJK052cGJNbFp1TXRVSUxVNkRUUmp5TDk0QlRLUTFJTm5URkdXUk1mUSt2L3h1dXJYdjlTeThnOTRJTUJqSGUybnoyYzRrVlBqVFkiLCJtYWMiOiIzNWUxYzk2MDZkZDgyYWZmOWZkY2NkNzYyMjhkMjBmZTAwNzY0ZWQxZDlhYzMxNmQyNDg1OWZjZWYzNWMyMGI0IiwidGFnIjoiIn0%3D; expires=Wed, 02 Nov 2022 12:24:26 GMT; Max-Age=7200; path=/; domain=localhost; httponly; samesite=lax'
+        description: null
+    responseFields: []

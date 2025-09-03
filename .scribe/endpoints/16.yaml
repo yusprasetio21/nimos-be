@@ -1,0 +1,163 @@
+name: 'District Management'
+description: |-
+
+  APIs for managing districts
+endpoints:
+  -
+    httpMethods:
+      - GET
+    uri: api/districts
+    metadata:
+      title: 'Display a listing of the resource.'
+      description: ''
+      authenticated: true
+      custom: []
+    headers:
+      Authorization: 'Bearer {YOUR_AUTH_KEY}'
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters: []
+    queryParameters: []
+    bodyParameters: []
+    responses:
+      -
+        status: 200
+        content: '{"environment":{"application_name":"Sistem Metadata","laravel_version":"9.38.0","php_version":"8.1.11","composer_version":"2.4.3","environment":"local","debug_mode":"ENABLED","url":"localhost:${APP_PORT}","maintenance_mode":"OFF"},"cache":{"config":"CACHED","events":"NOT CACHED","routes":"CACHED","views":"NOT CACHED"},"drivers":{"broadcasting":"log","cache":"redis","database":"pgsql","logs":"stack \/ daily","mail":"smtp","octane":"swoole","queue":"redis","session":"redis"}}'
+        headers:
+          cache-control: 'no-cache, private'
+          content-type: application/json
+          vary: Origin
+          set-cookie: 'XSRF-TOKEN=eyJpdiI6InlNeVBvbHZxdnNpVnlwaE54c3dsY0E9PSIsInZhbHVlIjoiNldkWERYVytlNjFtM3ppRUVxb2hnejZ4RjdWT1k3aWZOS1NGRDgyL1EvQ1F4ak1zc3dKc0J2K2hPTXV2S1hkVDc1OE9EdG8yN1FrRXg0YTIzc3hlRkpsZWViandZNjBGaFVTZGNaK3hvNERzYU1vNUw4R2RFZnRJN0ZUMzZpRVUiLCJtYWMiOiJjNmZjMTFiNDU2MzgyMThiYzIzZmM0MjViMjIzYTYyYjQyZDJhNTI4ZjRhNTE3YzE3ZDVjMWQxZTNlNzFhZDQ4IiwidGFnIjoiIn0%3D; expires=Wed, 02 Nov 2022 12:21:05 GMT; Max-Age=7200; path=/; domain=localhost; samesite=lax; sistem_metadata_session=eyJpdiI6Ik1aMzFVaDk3MHNxYkZrKzFuRnI4NkE9PSIsInZhbHVlIjoiK2syNUwvb2tmVTlUbVlCOGlPWk9SaGdDT1NZQndveHdFWjF6bXZOOFVhcW5RNjZJcDk2TmZkZkNoUUdDdEN5WkFRang3eHZkR0taZFgzeW5Ma1djSnMwZFI0SzhmdlQ5TEJDNDVhb1JRMC92YTJOTkZGWUdaaVVjVjhsTUIyRjMiLCJtYWMiOiI3NDFkYzkxZTdiZmFhOWU3ZGE3NTVkYzg1YWJhMzA2M2ViNTRmZmM3ZGRkZjhkNzgyNDZjNjA5MjI3NmQ3NmIyIiwidGFnIjoiIn0%3D; expires=Wed, 02 Nov 2022 12:21:05 GMT; Max-Age=7200; path=/; domain=localhost; httponly; samesite=lax'
+        description: null
+    responseFields: []
+  -
+    httpMethods:
+      - POST
+    uri: api/districts
+    metadata:
+      title: 'Store a newly created resource in storage.'
+      description: ''
+      authenticated: true
+      custom: []
+    headers:
+      Authorization: 'Bearer {YOUR_AUTH_KEY}'
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters: []
+    queryParameters: []
+    bodyParameters:
+      name:
+        name: name
+        description: 'Must not be greater than 255 characters.'
+        required: true
+        example: dbvzitlnzsnovkzaeqgpizqacmuohgyboktmdabwwwnjnxmvlfahttykfbxbfemkmthjtzcxvcpcwfkqxydrepvuohvrnacowbeuanbqhlksoveebugocrntjuunbwedtdwyvlsvnwdxdpejihuazlgfvbisvpdtfrgepugzywqozvearibtcvdgazclhsbifjo
+        type: string
+        custom: []
+      city_id:
+        name: city_id
+        description: ''
+        required: true
+        example: vel
+        type: string
+        custom: []
+    responses: []
+    responseFields: []
+  -
+    httpMethods:
+      - GET
+    uri: 'api/districts/{id}'
+    metadata:
+      title: 'Display the specified resource.'
+      description: ''
+      authenticated: true
+      custom: []
+    headers:
+      Authorization: 'Bearer {YOUR_AUTH_KEY}'
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters:
+      id:
+        name: id
+        description: 'The ID of the district.'
+        required: true
+        example: 130504
+        type: integer
+        custom: []
+    queryParameters: []
+    bodyParameters: []
+    responses:
+      -
+        status: 200
+        content: '{"environment":{"application_name":"Sistem Metadata","laravel_version":"9.38.0","php_version":"8.1.11","composer_version":"2.4.3","environment":"local","debug_mode":"ENABLED","url":"localhost:${APP_PORT}","maintenance_mode":"OFF"},"cache":{"config":"CACHED","events":"NOT CACHED","routes":"CACHED","views":"NOT CACHED"},"drivers":{"broadcasting":"log","cache":"redis","database":"pgsql","logs":"stack \/ daily","mail":"smtp","octane":"swoole","queue":"redis","session":"redis"}}'
+        headers:
+          cache-control: 'no-cache, private'
+          content-type: application/json
+          vary: Origin
+          set-cookie: 'XSRF-TOKEN=eyJpdiI6IjAxejdaS2NETnBZajY4ZngvRjRQSlE9PSIsInZhbHVlIjoiVmxYTS9udUZjN0JodWRjTTJkVm9UR0xVcS9WY3RtanFKUkZBQjRZbnp5RkQvcFByQmtpNUJCR3pMaFFPcWdsaUt6ekd1MlBXRzRpcmhqaFNxYVZPWTdNaW5VMXNGTHBDbW40dzI0UTlrVlovWnQ0TjVIRTZwVVlNQ2RqOVFWM1oiLCJtYWMiOiIwYTg4OWU5YjhjNTgyNzE0OGQ2YTkxOTNmZTliOWM2MzgwY2FkNjM1YzM4OWI3Yzc5MzM5M2UwNWI2NWJiZDVlIiwidGFnIjoiIn0%3D; expires=Wed, 02 Nov 2022 12:21:07 GMT; Max-Age=7200; path=/; domain=localhost; samesite=lax; sistem_metadata_session=eyJpdiI6IkluVFEySHYydE1iYkNualRhZWlQbGc9PSIsInZhbHVlIjoiQ1BGeDFacmVVWDJlMXU5SUxnQXczUmJjbWpNTWJPemk2eUx4NXhXVDdzclJybVJmTTV6UUdFK3h4NWdQa1VzUktkK2UyTklrK25xK002Wmo3UlJUOFQ5Um5zblZOSjJrUDBVb29rQTZTVFpkRG5CVFoyVHB6SkdYNGhLV3pabTQiLCJtYWMiOiIyZDkxYzUwNzQyZjA5NjY0YzUzNzZmYTZlNGMwMDJmYWVlNDJjMjE3MTY1N2VlNWFmMjdkNWM5N2ExZTVmMmVmIiwidGFnIjoiIn0%3D; expires=Wed, 02 Nov 2022 12:21:07 GMT; Max-Age=7200; path=/; domain=localhost; httponly; samesite=lax'
+        description: null
+    responseFields: []
+  -
+    httpMethods:
+      - PUT
+      - PATCH
+    uri: 'api/districts/{id}'
+    metadata:
+      title: 'Update the specified resource in storage.'
+      description: ''
+      authenticated: true
+      custom: []
+    headers:
+      Authorization: 'Bearer {YOUR_AUTH_KEY}'
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters:
+      id:
+        name: id
+        description: 'The ID of the district.'
+        required: true
+        example: 130504
+        type: integer
+        custom: []
+    queryParameters: []
+    bodyParameters:
+      name:
+        name: name
+        description: 'Must not be greater than 255 characters.'
+        required: false
+        example: knglnrtdvqhrtmbknewqieacnxtgwyovsoppbyhaphdbwttxptgldvhq
+        type: string
+        custom: []
+      city_id:
+        name: city_id
+        description: ''
+        required: false
+        example: null
+        type: string
+        custom: []
+    responses: []
+    responseFields: []
+  -
+    httpMethods:
+      - DELETE
+    uri: 'api/districts/{id}'
+    metadata:
+      title: 'Remove the specified resource from storage.'
+      description: ''
+      authenticated: true
+      custom: []
+    headers:
+      Authorization: 'Bearer {YOUR_AUTH_KEY}'
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters:
+      id:
+        name: id
+        description: 'The ID of the district.'
+        required: true
+        example: 130504
+        type: integer
+        custom: []
+    queryParameters: []
+    bodyParameters: []
+    responses: []
+    responseFields: []

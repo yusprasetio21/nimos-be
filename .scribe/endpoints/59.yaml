@@ -1,0 +1,181 @@
+name: 'StationType Management'
+description: |-
+
+  APIs for managing station_types
+endpoints:
+  -
+    httpMethods:
+      - POST
+    uri: api/station-types
+    metadata:
+      title: 'Store a newly created resource in storage.'
+      description: ''
+      authenticated: true
+      custom: []
+    headers:
+      Authorization: 'Bearer {YOUR_AUTH_KEY}'
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters: []
+    queryParameters: []
+    bodyParameters:
+      notation:
+        name: notation
+        description: ''
+        required: true
+        example: assumenda
+        type: string
+        custom: []
+      name:
+        name: name
+        description: ''
+        required: true
+        example:
+          - dignissimos
+        type: 'string[]'
+        custom: []
+      description:
+        name: description
+        description: ''
+        required: false
+        example:
+          - null
+        type: 'string[]'
+        custom: []
+    responses: []
+    responseFields: []
+  -
+    httpMethods:
+      - GET
+    uri: 'api/station-types/{id}'
+    metadata:
+      title: 'Display the specified resource.'
+      description: ''
+      authenticated: true
+      custom: []
+    headers:
+      Authorization: 'Bearer {YOUR_AUTH_KEY}'
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters:
+      id:
+        name: id
+        description: 'The ID of the station type.'
+        required: true
+        example: 1
+        type: integer
+        custom: []
+    queryParameters: []
+    bodyParameters: []
+    responses:
+      -
+        status: 200
+        content: '{"environment":{"application_name":"Sistem Metadata","laravel_version":"9.38.0","php_version":"8.1.11","composer_version":"2.4.3","environment":"local","debug_mode":"ENABLED","url":"localhost:${APP_PORT}","maintenance_mode":"OFF"},"cache":{"config":"CACHED","events":"NOT CACHED","routes":"CACHED","views":"NOT CACHED"},"drivers":{"broadcasting":"log","cache":"redis","database":"pgsql","logs":"stack \/ daily","mail":"smtp","octane":"swoole","queue":"redis","session":"redis"}}'
+        headers:
+          cache-control: 'no-cache, private'
+          content-type: application/json
+          vary: Origin
+          set-cookie: 'XSRF-TOKEN=eyJpdiI6InhVWXJpb29qMHQxVFYrSGhiSitwYVE9PSIsInZhbHVlIjoiR25PazJOeXFaMVcrTXVTTThSbVZnU2IxNy9HYUpoRFB6YzRPNjArYkFRVXo4bGgydHEzMWxjZDdJMzJOOElTM3poYnRUQjFteVczQUxEVjFaVGVwZGE5T2ZuQmM5ZlhwUG5PY2gxeXNxbWU1NENWUnY0aXQ4Y2VvVmM2QVZDeEIiLCJtYWMiOiIwMmMyMmZmZWFjYTI3MjYwZDQxZmUxMmE5ZDU1NDcwMjk1OWVmMDBhYmNlNzE5ZTg3ZDZkY2RiOTJjZjU2MGUwIiwidGFnIjoiIn0%3D; expires=Wed, 02 Nov 2022 12:20:50 GMT; Max-Age=7200; path=/; domain=localhost; samesite=lax; sistem_metadata_session=eyJpdiI6ImxBWVc4SysvVjFWQW9PSGdPaE1CUXc9PSIsInZhbHVlIjoiZ2llaUN4c2ZRRldoSWRMdDJxanRuclBpRU1hWDNZaUlEcTF4OWtBVnV4QyszN3VTUVdHNGtkQU1WSWVGWCtsVk5tSjk2TlJtbFdLWnlzaUxMZGJhRlV3TkZtd3hlS0hCVmI2OUwrWWMwYjdsWEJQVEVkZzZSV2R1VWtoRnVZcWIiLCJtYWMiOiIzODk3MmMwNDRkYzkwYjY3Y2Q0ZTVjNjliZmI5ZjcyZmI4YzY0Njk2YjNjMWNmM2JkZWRmZjU4YTM2MGExYmRjIiwidGFnIjoiIn0%3D; expires=Wed, 02 Nov 2022 12:20:50 GMT; Max-Age=7200; path=/; domain=localhost; httponly; samesite=lax'
+        description: null
+    responseFields: []
+  -
+    httpMethods:
+      - PUT
+      - PATCH
+    uri: 'api/station-types/{id}'
+    metadata:
+      title: 'Update the specified resource in storage.'
+      description: ''
+      authenticated: true
+      custom: []
+    headers:
+      Authorization: 'Bearer {YOUR_AUTH_KEY}'
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters:
+      id:
+        name: id
+        description: 'The ID of the station type.'
+        required: true
+        example: 1
+        type: integer
+        custom: []
+    queryParameters: []
+    bodyParameters:
+      notation:
+        name: notation
+        description: ''
+        required: true
+        example: voluptatem
+        type: string
+        custom: []
+      name:
+        name: name
+        description: ''
+        required: true
+        example:
+          - voluptatem
+        type: 'string[]'
+        custom: []
+      description:
+        name: description
+        description: ''
+        required: false
+        example:
+          - null
+        type: 'string[]'
+        custom: []
+    responses: []
+    responseFields: []
+  -
+    httpMethods:
+      - DELETE
+    uri: 'api/station-types/{id}'
+    metadata:
+      title: 'Remove the specified resource from storage.'
+      description: ''
+      authenticated: true
+      custom: []
+    headers:
+      Authorization: 'Bearer {YOUR_AUTH_KEY}'
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters:
+      id:
+        name: id
+        description: 'The ID of the station type.'
+        required: true
+        example: 1
+        type: integer
+        custom: []
+    queryParameters: []
+    bodyParameters: []
+    responses: []
+    responseFields: []
+  -
+    httpMethods:
+      - GET
+    uri: api/lists/types/station-types
+    metadata:
+      title: 'Display a listing of the resource.'
+      description: ''
+      authenticated: true
+      custom: []
+    headers:
+      Authorization: 'Bearer {YOUR_AUTH_KEY}'
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters: []
+    queryParameters: []
+    bodyParameters: []
+    responses:
+      -
+        status: 200
+        content: '{"environment":{"application_name":"Sistem Metadata","laravel_version":"9.38.0","php_version":"8.1.11","composer_version":"2.4.3","environment":"local","debug_mode":"ENABLED","url":"localhost:${APP_PORT}","maintenance_mode":"OFF"},"cache":{"config":"CACHED","events":"NOT CACHED","routes":"CACHED","views":"NOT CACHED"},"drivers":{"broadcasting":"log","cache":"redis","database":"pgsql","logs":"stack \/ daily","mail":"smtp","octane":"swoole","queue":"redis","session":"redis"}}'
+        headers:
+          cache-control: 'no-cache, private'
+          content-type: application/json
+          vary: Origin
+          set-cookie: 'XSRF-TOKEN=eyJpdiI6IkRXTU4vWGJnREhlcy9oTmFEZWowYnc9PSIsInZhbHVlIjoiYzgrMW5hZjRzUmo3Rk1qZXltSXBSS1JYcXFIcE9SendYTWwxSVl4eHNxbUNHQTJOL2hwK0JsNEExNmRRVnRhNk9YaDAybmRhcVpkS2JsWWJVOWJJNzVmOGV3RnVMQ0Y1N2xkbGlLeU5Rd2k2eHFVMGJjb21NcDZzTnR0MU5xQ2QiLCJtYWMiOiJkOTYwNmJlYWZjODI2OTdlN2IxYTgzMmJhNWQ4MjVjYzZmNzlkOGI1YjM4Njk3NzlkNTVkNDAxODQxZGNjZTU5IiwidGFnIjoiIn0%3D; expires=Wed, 02 Nov 2022 12:25:43 GMT; Max-Age=7200; path=/; domain=localhost; samesite=lax; sistem_metadata_session=eyJpdiI6Inpqc3lWWG5xOUF5Zjh2a2F3ZWk1V0E9PSIsInZhbHVlIjoiUExDeTVzbnhBZ0d5aHJwSzBDaHZuSmNWenRyYnN5b1haY0NXaGZSTU1PbENjOWI3YTZ2bkxKSlBOU3BJeFRZUU5Fa0pMSHFXakI2cGFtc0huOUYzaXJFVEU5ZThHbG9uN2tpOFo0ZFpWb1NjZGRSRGxoSVJCWGRXTTUvQnlnYzEiLCJtYWMiOiI0YTkyMDNkNWZiMmMzMGIwZWYxODc3MDY3OWJhMDhjZmRmMWY4NzNlZjExMmJkMWIzNmRlNzZmNjRlNzQ0OWU5IiwidGFnIjoiIn0%3D; expires=Wed, 02 Nov 2022 12:25:43 GMT; Max-Age=7200; path=/; domain=localhost; httponly; samesite=lax'
+        description: null
+    responseFields: []

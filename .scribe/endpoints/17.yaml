@@ -1,0 +1,23 @@
+name: 'Email Verification'
+description: |-
+
+  APIs for managing email verification
+endpoints:
+  -
+    httpMethods:
+      - POST
+    uri: api/email/verification-notification
+    metadata:
+      title: 'Send a new email verification notification.'
+      description: ''
+      authenticated: true
+      custom: []
+    headers:
+      Authorization: 'Bearer {YOUR_AUTH_KEY}'
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters: []
+    queryParameters: []
+    bodyParameters: []
+    responses: []
+    responseFields: []

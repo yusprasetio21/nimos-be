@@ -1,0 +1,7 @@
+notation,name,description.en,description.id
+lhcp,LHCP,left-hand circular polarization,polarisasi melingkar kiri
+rhcp,RHCP,right-hand circular polarization,polarisasi melingkar kanan
+linear,linear,linear polarization,polarisasi linier
+lrhcp,LHCP & RHCP,left- and right-hand circular polarization,polarisasi sirkular kiri dan kanan
+single,single,single polarization,polarisasi tunggal
+dual,dual,dual polarization,polarisasi ganda

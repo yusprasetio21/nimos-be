@@ -1,0 +1,345 @@
+{
+  "name": "",
+  "identifier": "",
+  "station_aliases": [
+    {
+        "name": ""
+    }
+  ],
+  "date_established": "",
+  "date_closed": "",
+  "station_type_id": "",
+  "station_local_type_id": "",
+  "usage_type_id": "",
+  "station_usage": [],
+  "station_coordinator": [],
+  "country_territories": [
+    {
+        "from": "",
+        "country_id": ""
+    }
+  ],
+  "wigos_id": "",
+  "wmo_region_id": "",
+  "coordinates": [
+    {
+        "latitude": "",
+        "longitude": "",
+        "station_elevation": "",
+        "geopositioning_method_id": "",
+        "from": ""
+    }
+  ],
+  "timezones": [
+    {
+        "timezone_id": "",
+        "from": ""
+    }
+  ],
+  "supervising_organizations": [
+    {
+        "organization_id": "",
+        "from": ""
+    }
+  ],
+  "station_url": "",
+  "other_url": "",
+  "site_descriptions": [
+    {
+        "value": "",
+        "from": ""
+    }
+  ],
+  "climate_zones": [
+    {
+      "climate_zone_id": "",
+      "from": ""
+    }
+  ],
+  "predominant_surface_covers": [
+    {
+        "surface_cover_classification_id": "",
+        "surface_cover_id": "",
+        "from": ""
+    }
+  ],
+  "surface_roughnesses": [
+    {
+      "surface_roughness_id": "",
+      "from": ""
+    }
+  ],
+  "topography_bathymetries": [
+    {
+        "local_topography_id": "",
+        "relative_elevation_id": "",
+        "topographic_context_id": "",
+        "altitude_depth_id": "",
+        "from": ""
+    }
+  ],
+  "populations": [
+    {
+      "population_in_10km": "",
+      "population_in_50km": "",
+      "from": ""
+    }
+  ],
+  "platform_event_logbooks": [
+    {
+      "from": "",
+      "platform_event_id": "",
+      "description": "",
+      "author": "",
+      "online_reference": ""
+    }
+  ],
+  "photo_gallery": [
+    {
+      "photo": "",
+      "caption": "",
+      "date_taken": "",
+      "direction_of_view_id": "",
+      "angle_of_view_id": "",
+      "owner": "",
+      "is_entitled": "",
+      "is_agreed": ""
+    }
+  ],
+  "address": "",
+  "postal_code_id": "",
+  "village_id": "",
+  "program_network_affiliations": [
+    {
+        "program_type_id": "",
+        "program_specific_identifier": "",
+        "declared_statuses": [
+            {
+                "declared_status_id": "",
+                "from": "",
+                "to": ""
+            }
+        ]
+    }
+  ],
+  "observations": [
+    {
+      "observed_variable_id": "",
+      "geometry_id": "",
+      "programs": [
+        {
+            "id": ""
+        }
+      ],
+      "observed_since": "",
+      "observing_method_id": "",
+      "deployments": [
+        {
+            "from": "",
+            "to": "",
+            "source_of_observation_id": "",
+            "distance_from_reference_surface": "",
+            "reference_surface_type_id": "",
+            "application_areas": [
+              {
+                "application_area_id": "",
+                "desc": ""
+              }
+            ],
+            "exposure_id": "",
+            "configuration": "",
+            "representativeness_id": "",
+            "measurement_leader": "",
+            "organization_id": "",
+            "is_near_real_time": "",
+            "near_real_time_url": "",
+            "data_urls": [
+              {
+                "url": ""
+              }
+            ],
+            "data_centre_id": "",
+            "data_communication_method_id": "",
+            "qaqc_schedule": "",
+            "maintenance_schedule": "",
+            "is_certified_observation": "",
+            "comments": "",
+            "photos": [
+                {
+                    "photo": "",
+                    "caption": "",
+                    "date_taken": "",
+                    "direction_of_view_id": "",
+                    "angle_of_view_id": "",
+                    "owner": ""
+                }
+            ],
+            "instrument": {
+                "manufacturer_id": "",
+                "instrument_model_id": "",
+                "serial_number": "",
+                "observing_method_id": "",
+                "method_details": "",
+                "method_comments": "",
+                "coordinates": [
+                    {
+                        "latitude": "",
+                        "longitude": "",
+                        "station_elevation": "",
+                        "geopositioning_method_id": "",
+                        "from": ""
+                    }
+                ],
+                "operating_statuses": [
+                    {
+                        "instrument_operating_status_id": "",
+                        "from": "",
+                        "to": ""
+                    }
+                ],
+                "firmware_version": "",
+                "instrument_specifications": {
+                    "observable_range": "",
+                    "relative_uncertainty": "",
+                    "absolute_uncertainty": "",
+                    "drift_per_unit_time": "",
+                    "specification_url": "",
+                    "uncertainty_evaluation_procedure": ""
+                },
+                "observation_frequency_and_polarization": [
+                    {
+                        "use_of_frequency": "",
+                        "frequency": "",
+                        "frequency_unit_id": "",
+                        "bandwidth": "",
+                        "bandwidth_unit_id": "",
+                        "transmission_mode_id": "",
+                        "polarization_id": ""
+                    }
+                ],
+                "telecommunication_frequencies": [
+                    {
+                        "use_of_frequency": "",
+                        "frequency": "",
+                        "frequency_unit_id": "",
+                        "bandwidth": "",
+                        "bandwidth_unit_id": ""
+                    }
+                ],
+                "comments": "",
+                "maintenance_logbooks": [
+                    {
+                        "maintenance_date": "",
+                        "maintenance_party": "",
+                        "individual": "",
+                        "description": "",
+                        "author": "",
+                        "documentation_url": ""
+                    }
+                ],
+                "quality_assurance_logbooks": [
+                    {
+                        "location_id": "",
+                        "activity_date": "",
+                        "standard_type_id": "",
+                        "standard_name": "",
+                        "standard_serial_number": "",
+                        "activity_result_id": "",
+                        "documentation_url": "",
+                        "author": ""
+                    }
+                ]
+            },
+            "data_generation": [
+              {
+                  "from": "",
+                  "to": "",
+                  "sampling": {
+                      "sampling_strategy_id": "",
+                      "sampling_interval": "",
+                      "sampling_interval_unit_id": "",
+                      "sampling_period": "",
+                      "sampling_period_unit": "",
+                      "spatial_sampling_resolution": "",
+                      "sampling_procedure_id": "",
+                      "sampling_procedure_description": "",
+                      "sample_treatment_id": ""
+                  },
+                  "processing": {
+                      "aggregation_period": "",
+                      "interval_unit_id": "",
+                      "data_processing_method": "",
+                      "software_version": "",
+                      "software_repository_url": "",
+                      "processing_centre": ""
+                  },
+                  "reporting": {
+                      "schedule": {
+                          "is_used_for_international_reporting": "",
+                          "reporting_interval": "",
+                          "period_of_reporting": {
+                              "time": {
+                                  "from": "",
+                                  "to": ""
+                              },
+                              "day": {
+                                  "from": "",
+                                  "to": ""
+                              },
+                              "month": {
+                                  "from": "",
+                                  "to": ""
+                              },
+                              "diurnal_base_time": ""
+                          }
+                      },
+                      "observation_count": "",
+                      "measurement_unit_id": "",
+                      "data_policy_id": "",
+                      "spatial_reporting_interval": "",
+                      "timeliness": "",
+                      "timeliness_unit": "",
+                      "numerical_resolution": "",
+                      "level_of_data_id": "",
+                      "data_format_id": "",
+                      "data_format_version": "",
+                      "reference_datum": "",
+                      "reference_time_id": "",
+                      "is_traceable": "",
+                      "quality_flag_system_id": "",
+                      "is_primary": "",
+                      "timestamp_meaning_id": "",
+                      "attribution": {
+                          "title_of_work": "",
+                          "attribution_url": "",
+                          "originator_of_work": "",
+                          "source_work_url": ""
+                      }
+                  }
+              }
+            ]
+        }
+      ]
+    }
+  ],
+  "contacts": [
+    {
+      "user_id": "",
+      "station_roles": ""
+    }
+  ],
+  "bibliographic_references": {
+      "bibtex": "",
+      "author": "",
+      "year": ""
+  },
+  "documents": [
+    {
+        "document": "",
+        "title": "",
+        "author": "",
+        "description": "",
+        "date": ""
+    }
+  ]
+}

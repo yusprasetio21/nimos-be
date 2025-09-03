@@ -1,0 +1,72 @@
+name: "Stations' Users management"
+description: |-
+
+  APIs for viewing stations' users and assigning them
+endpoints:
+  -
+    httpMethods:
+      - GET
+    uri: 'api/stations/{station_id}/users'
+    metadata:
+      title: 'Display a listing of the resource.'
+      description: ''
+      authenticated: true
+      custom: []
+    headers:
+      Authorization: 'Bearer {YOUR_AUTH_KEY}'
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters:
+      station_id:
+        name: station_id
+        description: 'The ID of the station.'
+        required: true
+        example: 1
+        type: integer
+        custom: []
+    queryParameters: []
+    bodyParameters: []
+    responses:
+      -
+        status: 200
+        content: '{"environment":{"application_name":"Sistem Metadata","laravel_version":"9.38.0","php_version":"8.1.11","composer_version":"2.4.3","environment":"local","debug_mode":"ENABLED","url":"localhost:${APP_PORT}","maintenance_mode":"OFF"},"cache":{"config":"CACHED","events":"NOT CACHED","routes":"CACHED","views":"NOT CACHED"},"drivers":{"broadcasting":"log","cache":"redis","database":"pgsql","logs":"stack \/ daily","mail":"smtp","octane":"swoole","queue":"redis","session":"redis"}}'
+        headers:
+          cache-control: 'no-cache, private'
+          content-type: application/json
+          vary: Origin
+          set-cookie: 'XSRF-TOKEN=eyJpdiI6IlVCVnZHK2lZQnNCd0I5cUJtUnFYelE9PSIsInZhbHVlIjoicXRnbXMrRnZoRmt6S0tlaHhCdXYybHJrSlphZ3hwNWdJWmtzaGhjQW5vT2k2VEFYU3BWQXZFNWZyQ256SnhmaGhTcW9uSHZyS1dNbExta1lKVUNRd1ZJWVlTWHM0Qy9aSS9JMVppVzVXb2FVM2w5d3oxbE1RaURPbmJBRFlvT0kiLCJtYWMiOiJhZDJlYjhiNjYxOTIyNzExYmE1ZmM5MWEzZDJjMDliMzk4ZmMyN2U3YWYwNWQzOTQwZjFiYTI4Mjg3NmMzOTE4IiwidGFnIjoiIn0%3D; expires=Wed, 02 Nov 2022 12:28:16 GMT; Max-Age=7200; path=/; domain=localhost; samesite=lax; sistem_metadata_session=eyJpdiI6InQ5djlTSlkvS0xNZXYvWkdzeWYra2c9PSIsInZhbHVlIjoiMCtqcWVrY2dOalJhZkVMWXp5ZTAvK3lqR2FOVmxBYnVBS3ZsNzJGZHFTd1hKWVQwdFJDbFdQZCt1cHMyVTdxYk9CS3N2VFpKUWwvRUZtZGZ6SStxb2s4dFhIYnBVRDFjYjNzcE5KSUc0NlhFbFBSNG9JeWJMRVF4ZEdyMlZSWm0iLCJtYWMiOiI4MTBlN2ZiNTg1MTkyYWZkMDUwNzg2NWVhNGY3YmY5ZGI1ZjY2NjcyOGQyYjkyYWEwNzhjOWQxM2M1NWY3MWY0IiwidGFnIjoiIn0%3D; expires=Wed, 02 Nov 2022 12:28:16 GMT; Max-Age=7200; path=/; domain=localhost; httponly; samesite=lax'
+        description: null
+    responseFields: []
+  -
+    httpMethods:
+      - POST
+    uri: 'api/stations/{station_id}/users'
+    metadata:
+      title: 'Store a newly created resource in storage.'
+      description: ''
+      authenticated: true
+      custom: []
+    headers:
+      Authorization: 'Bearer {YOUR_AUTH_KEY}'
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters:
+      station_id:
+        name: station_id
+        description: 'The ID of the station.'
+        required: true
+        example: 1
+        type: integer
+        custom: []
+    queryParameters: []
+    bodyParameters:
+      users:
+        name: users
+        description: ''
+        required: false
+        example:
+          - eligendi
+        type: 'string[]'
+        custom: []
+    responses: []
+    responseFields: []

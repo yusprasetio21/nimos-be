@@ -1,0 +1,13 @@
+notation,name.en,name.id,description.en,description.id
+inapplicable,inapplicable,tidak dapat diterapkan,None of the codes in the table are applicable in the context of this particular station/platform.,Tidak ada pilihan yang sesuai
+greatDepth,of great depth,sangat dalam,Between 1000 and 3000 m below mean sea level,Antara 1000 dan 3000 m di bawah permukaan laut
+highAltitude,of high altitude,ketinggian tinggi,Between 1000 and 3000 m above mean sea level,Antara 1000 dan 3000 m di atas permukaan laut
+lowAltitude,of low altitude,ketinggian rendah,Between 100 and 300 m above mean sea level,Antara 100 dan 300 m di atas permukaan laut
+middleAltitude,of middle altitude,ketinggian menengah,Between 300 and 1000 m above mean sea level,Antara 300 dan 1000 m di atas permukaan laut
+middleDepth,of middle depth,kedalaman menengah,Between 300 and 1000 m below mean sea level,Antara 300 dan 1000 m di bawah permukaan laut
+shallowDepth,of shallow depth,kedalaman rendah,Between 100 and 300 m below mean sea level,Antara 100 dan 300 m di bawah permukaan laut
+veryGreatDepth,of very great depth,kedalaman sangat dalam,Deeper than 3000 m below mean sea level,Lebih dalam dari 3000m dibawah permukaan laut
+veryHighAltitude,of very high altitude,ketinggian yang sangat tinggi,Higher than 3000 m above mean sea level,Lebih tinggi dari 3000m diatas permukaan laut
+veryLowAltitude,of very low altitude,ketinggian yang sangat rendah,Less than 100 m above mean sea level,Kurang dari 100m diatas permukaan laut
+veryShallowDepth,of very shallow depth,kedalaman yang sangat dangkal,Less than 100 m below mean sea level,Kurang dari 100m dibawah permukaan laut
+unknown,unknown,tidak diketahui,The elevation is unknown.,Elevasi tidak diketahui

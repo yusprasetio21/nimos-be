@@ -1,0 +1,165 @@
+name: 'OperatingStatus Management'
+description: |-
+
+  APIs for managing operating_statuses
+endpoints:
+  -
+    httpMethods:
+      - GET
+    uri: api/operating-statuses
+    metadata:
+      title: 'Display a listing of the resource.'
+      description: ''
+      authenticated: true
+      custom: []
+    headers:
+      Authorization: 'Bearer {YOUR_AUTH_KEY}'
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters: []
+    queryParameters: []
+    bodyParameters: []
+    responses:
+      -
+        status: 200
+        content: '{"environment":{"application_name":"Sistem Metadata","laravel_version":"9.38.0","php_version":"8.1.11","composer_version":"2.4.3","environment":"local","debug_mode":"ENABLED","url":"localhost:${APP_PORT}","maintenance_mode":"OFF"},"cache":{"config":"CACHED","events":"NOT CACHED","routes":"CACHED","views":"NOT CACHED"},"drivers":{"broadcasting":"log","cache":"redis","database":"pgsql","logs":"stack \/ daily","mail":"smtp","octane":"swoole","queue":"redis","session":"redis"}}'
+        headers:
+          cache-control: 'no-cache, private'
+          content-type: application/json
+          vary: Origin
+          set-cookie: 'XSRF-TOKEN=eyJpdiI6IldTZFVzMG9QcFc2TTg1cmZRMjVlMVE9PSIsInZhbHVlIjoiTHR5blN5cUxNT2hLa1pFeTZ1NVpQWWJXUkwydkZoblRsVzJqdzdjQzRpbXROdmZsOHRWR29RTUQ5cmlYUGErZmlyVzNCUWRsenkzYWFzeHY1Ukt5VUVZVXlIYjIwRTFCZDNXV2hBOE9saVFSS2xMamoyUUxMK09PTDFiWDluQlQiLCJtYWMiOiJlM2IxZjcxYjIwYjZkY2U3YzJmMWM4MTI1YWM1YThmM2MxNzAxZmQ1ODJlY2NkZTM2OWY3YTI0MjY3OWExMmQwIiwidGFnIjoiIn0%3D; expires=Wed, 02 Nov 2022 12:21:13 GMT; Max-Age=7200; path=/; domain=localhost; samesite=lax; sistem_metadata_session=eyJpdiI6Iml5WkI3RzQ2RUNzVzJSREF4VytKQlE9PSIsInZhbHVlIjoiaEpwOTVEVis1KzM2VnVXVjdENlVYVzYwYjcxeFd1aUhzYUgxMlpLclAvVUVpaFVwYTkxcFJMRHdUSFR0L2tlY3hvNDJRWE5Oa1RSNEFzV2c4a3QvNXlTcXg1Q1ZEVFpZZm1pN1Q0bHpVRWw4aUM5TDNiLy95QXpKSXpkS1VFYnoiLCJtYWMiOiI3ZjQ1ODY0ODE4N2U5ZGU1ODUwODM0MmZlY2FkOGM2MmNlMzRiODM2ODAyMDU0NjQ1ODdlNmYyOGUwNTY1NmIyIiwidGFnIjoiIn0%3D; expires=Wed, 02 Nov 2022 12:21:13 GMT; Max-Age=7200; path=/; domain=localhost; httponly; samesite=lax'
+        description: null
+    responseFields: []
+  -
+    httpMethods:
+      - POST
+    uri: api/operating-statuses
+    metadata:
+      title: 'Store a newly created resource in storage.'
+      description: ''
+      authenticated: true
+      custom: []
+    headers:
+      Authorization: 'Bearer {YOUR_AUTH_KEY}'
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters: []
+    queryParameters: []
+    bodyParameters:
+      value:
+        name: value
+        description: ''
+        required: true
+        example: aliquam
+        type: string
+        custom: []
+      description:
+        name: description
+        description: ''
+        required: false
+        example:
+          - null
+        type: 'string[]'
+        custom: []
+    responses: []
+    responseFields: []
+  -
+    httpMethods:
+      - GET
+    uri: 'api/operating-statuses/{id}'
+    metadata:
+      title: 'Display the specified resource.'
+      description: ''
+      authenticated: true
+      custom: []
+    headers:
+      Authorization: 'Bearer {YOUR_AUTH_KEY}'
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters:
+      id:
+        name: id
+        description: 'The ID of the operating status.'
+        required: true
+        example: 1
+        type: integer
+        custom: []
+    queryParameters: []
+    bodyParameters: []
+    responses:
+      -
+        status: 200
+        content: '{"environment":{"application_name":"Sistem Metadata","laravel_version":"9.38.0","php_version":"8.1.11","composer_version":"2.4.3","environment":"local","debug_mode":"ENABLED","url":"localhost:${APP_PORT}","maintenance_mode":"OFF"},"cache":{"config":"CACHED","events":"NOT CACHED","routes":"CACHED","views":"NOT CACHED"},"drivers":{"broadcasting":"log","cache":"redis","database":"pgsql","logs":"stack \/ daily","mail":"smtp","octane":"swoole","queue":"redis","session":"redis"}}'
+        headers:
+          cache-control: 'no-cache, private'
+          content-type: application/json
+          vary: Origin
+          set-cookie: 'XSRF-TOKEN=eyJpdiI6InZOMWptY0ZLUDZVS1ZEaTNxK0cxTkE9PSIsInZhbHVlIjoiL0pJeEhra3B5NTFsbnBFaFFpY3d2K0dvU2xsbXdpVHFrSjFYcVExbm85NUpMbnRsb0MyTWN6dU9YK3JrUlZpaXNPVWRicDNYWm4xVXJjQzdnTWRuYVFqa0dVZkJaSW5MMEJYZ0VlTVdNTzRJWWNxczBxamxCalk1ZjRZTmpYTFciLCJtYWMiOiIyNjkzZjQ2ZmNlZDZhNWY3OGVhYjZjMDQ1MTdjMmUzYWRiYTE0NzAwOGFiMGIwZjgzZTQzOGJmYWZlMDRkNTc3IiwidGFnIjoiIn0%3D; expires=Wed, 02 Nov 2022 12:21:15 GMT; Max-Age=7200; path=/; domain=localhost; samesite=lax; sistem_metadata_session=eyJpdiI6ImRlYSsxNWZUdDZBdjk3aHdkb0Z3blE9PSIsInZhbHVlIjoiTGh3d2RwVkx6V1FDNGo5WU5GdlVQbUFTRlQxZlZTMDkxcWtCTlowNG5Pa1FFc04xejd5Z1U2YjJEakhweGtLR0ZNZElselhFU0hWRzRNdmw3b2RKaHR5RWZuSnM5c2FZTEI5MSs3ejJQL3BVbFU4RG5XdWg4Y3QvWURvSWsvOGsiLCJtYWMiOiIwYjllZmRmNzE4YzE1MDU0OGI4ZGNlNmEyNjlhZWM0NGNkMDc3YTczYzYwOTgzOWZiNjM1NGIxY2NiMmJhYTMwIiwidGFnIjoiIn0%3D; expires=Wed, 02 Nov 2022 12:21:15 GMT; Max-Age=7200; path=/; domain=localhost; httponly; samesite=lax'
+        description: null
+    responseFields: []
+  -
+    httpMethods:
+      - PUT
+      - PATCH
+    uri: 'api/operating-statuses/{id}'
+    metadata:
+      title: 'Update the specified resource in storage.'
+      description: ''
+      authenticated: true
+      custom: []
+    headers:
+      Authorization: 'Bearer {YOUR_AUTH_KEY}'
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters:
+      id:
+        name: id
+        description: 'The ID of the operating status.'
+        required: true
+        example: 1
+        type: integer
+        custom: []
+    queryParameters: []
+    bodyParameters:
+      notation:
+        name: notation
+        description: ''
+        required: true
+        example: consequatur
+        type: string
+        custom: []
+      description:
+        name: description
+        description: ''
+        required: false
+        example:
+          - null
+        type: 'string[]'
+        custom: []
+    responses: []
+    responseFields: []
+  -
+    httpMethods:
+      - DELETE
+    uri: 'api/operating-statuses/{id}'
+    metadata:
+      title: 'Remove the specified resource from storage.'
+      description: ''
+      authenticated: true
+      custom: []
+    headers:
+      Authorization: 'Bearer {YOUR_AUTH_KEY}'
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters:
+      id:
+        name: id
+        description: 'The ID of the operating status.'
+        required: true
+        example: 1
+        type: integer
+        custom: []
+    queryParameters: []
+    bodyParameters: []
+    responses: []
+    responseFields: []

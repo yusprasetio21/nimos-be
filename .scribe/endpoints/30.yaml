@@ -1,0 +1,31 @@
+name: 'IntervalUnit List'
+description: |-
+
+  APIs for viewing interval_units list
+endpoints:
+  -
+    httpMethods:
+      - GET
+    uri: api/lists/types/interval-units
+    metadata:
+      title: 'Display a listing of the resource.'
+      description: ''
+      authenticated: false
+      custom: []
+    headers:
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters: []
+    queryParameters: []
+    bodyParameters: []
+    responses:
+      -
+        status: 200
+        content: '{"environment":{"application_name":"Sistem Metadata","laravel_version":"9.38.0","php_version":"8.1.11","composer_version":"2.4.3","environment":"local","debug_mode":"ENABLED","url":"localhost:${APP_PORT}","maintenance_mode":"OFF"},"cache":{"config":"CACHED","events":"NOT CACHED","routes":"CACHED","views":"NOT CACHED"},"drivers":{"broadcasting":"log","cache":"redis","database":"pgsql","logs":"stack \/ daily","mail":"smtp","octane":"swoole","queue":"redis","session":"redis"}}'
+        headers:
+          cache-control: 'no-cache, private'
+          content-type: application/json
+          vary: Origin
+          set-cookie: 'XSRF-TOKEN=eyJpdiI6IjJvRHN4Ynd3S3RNdG9YMDEveUZhd2c9PSIsInZhbHVlIjoiZG90Wkd5cFJBVDVOT21NSkF6R2RXU2Z1dDFzak9RS3FQNUE4WmZNWDJnK09haGdwOXdFY3J3Qk5Oakt0WkszV1ZOUFpka2NYT08wSHdSUUVOMzMrdW8rSEt4bmd0dGlyZ0Y5RDVlVDdvYmhwaVpITXlsTDdFc3YvS3FOdVZRQXQiLCJtYWMiOiJmNWUzY2UxZmQ0ZmQ5YTYyY2RiOGQzMDUzMDIwNzA4Mzk3MGMzODM1NmQ0NmE4YmU0NTdiYTJhODQxNTIzN2EwIiwidGFnIjoiIn0%3D; expires=Wed, 02 Nov 2022 12:23:48 GMT; Max-Age=7200; path=/; domain=localhost; samesite=lax; sistem_metadata_session=eyJpdiI6IjJsKzVpWHhqdE1LVXk4RTE4TDJkUlE9PSIsInZhbHVlIjoiSCtrVW9DdmphSkpKZWZkNmhVeTk0TzJnSW5oalZvL25lOGhJVE96b2FORDJkTk5DY1V4VzJMZHVPUVkyN1RyNlFBdzdxZDZrQm1rWVFnS0svQ2ZLcHVxUjg1WFR4SGVKeStRNURuUklxOUd5WVFTTXJTYnkyTGxiMkU4Ni9iZjciLCJtYWMiOiI0OWY0YTU1NjVhNzk2MzM0ZTYyNWQwNTA0ODg1MDUyMTU3MmVmOGRiZGI1YjY0MjAzMmIzZDY5MjIzYWQwNzAyIiwidGFnIjoiIn0%3D; expires=Wed, 02 Nov 2022 12:23:48 GMT; Max-Age=7200; path=/; domain=localhost; httponly; samesite=lax'
+        description: null
+    responseFields: []

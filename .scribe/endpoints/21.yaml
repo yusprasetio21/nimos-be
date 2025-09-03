@@ -1,0 +1,31 @@
+name: 'FrequencyUnit List'
+description: |-
+
+  APIs for viewing frequency_units list
+endpoints:
+  -
+    httpMethods:
+      - GET
+    uri: api/lists/types/frequency-units
+    metadata:
+      title: 'Display a listing of the resource.'
+      description: ''
+      authenticated: false
+      custom: []
+    headers:
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters: []
+    queryParameters: []
+    bodyParameters: []
+    responses:
+      -
+        status: 200
+        content: '{"environment":{"application_name":"Sistem Metadata","laravel_version":"9.38.0","php_version":"8.1.11","composer_version":"2.4.3","environment":"local","debug_mode":"ENABLED","url":"localhost:${APP_PORT}","maintenance_mode":"OFF"},"cache":{"config":"CACHED","events":"NOT CACHED","routes":"CACHED","views":"NOT CACHED"},"drivers":{"broadcasting":"log","cache":"redis","database":"pgsql","logs":"stack \/ daily","mail":"smtp","octane":"swoole","queue":"redis","session":"redis"}}'
+        headers:
+          cache-control: 'no-cache, private'
+          content-type: application/json
+          vary: Origin
+          set-cookie: 'XSRF-TOKEN=eyJpdiI6IlZWM3lqbm1FWDRsaCtvVW5nd3FUekE9PSIsInZhbHVlIjoiM2xIa25vdm9SWStwOVYzWDJXRUVLdWwxcVlGM2hiK09lWEMyalJrWW1zZFovQ09DdmNQbVF3Wk1SUWRQZy9Zcmx2VXhMNCtaRC9JdGJGSTcrbWxSeHB4ZEhCM3U3UE1INEduMWVhaTdUT1NJYnN3c2JqeXJpMCtVUU5xSVEyY1ciLCJtYWMiOiI1ZWVhNTI5MjMyMTY1Njk1YTc3ZGE0Y2U1M2M5YzNhZjdhM2YyMzUwYjY3ZmM1NjZmMGZhYmJmNzU3Mzc5MDdmIiwidGFnIjoiIn0%3D; expires=Wed, 02 Nov 2022 12:23:14 GMT; Max-Age=7200; path=/; domain=localhost; samesite=lax; sistem_metadata_session=eyJpdiI6IlR2WWFVRERLYVV4NjN5K3daQ3FtS0E9PSIsInZhbHVlIjoic3A4OFJMMkthZnJwelBmVk5zTXNMMjk0a1BydktONm9vRFlRb1BiVFZhVFBPOGVRa0l2VWNWakdTMDRIU090L0h1SGE0c2lGZ1pqYkt1THNpRjdDd3pIbXdtWVNXcXhiNFlwUzlTa05DZmxYT21qSGYwKzlwUGdqekh2cTZWMWIiLCJtYWMiOiJkOTE3MjY0MzdhNTA5YjNkNzgwOTQ2MTM1MTk4MzA1NTNhZWNhZWZhMDUyZmM2YjIxNzU0ZTA2MWQ2MWFkNDFiIiwidGFnIjoiIn0%3D; expires=Wed, 02 Nov 2022 12:23:14 GMT; Max-Age=7200; path=/; domain=localhost; httponly; samesite=lax'
+        description: null
+    responseFields: []

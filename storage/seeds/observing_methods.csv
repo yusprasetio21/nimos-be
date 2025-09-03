@@ -1,0 +1,340 @@
+id,text,parent_id,path
+61,(inapplicable),,inapplicable
+1,(unknown),,unknown
+2,Atmosphere,,
+4,Aerosol,2,
+25,In situ,4,
+92,Composition,25,
+217,Aerodyne mass spectrometer (AMS),92,\Atmosphere\Aerosol\In situ\Composition\Aerodyne mass spectrometer (AMS)
+218,EUSAAR protocol,92,\Atmosphere\Aerosol\In situ\Composition\EUSAAR protocol
+219,"Filter + beta attenuation (betameter, beta gauge)",92,"\Atmosphere\Aerosol\In situ\Composition\Filter + beta attenuation (betameter, beta gauge)"
+221,Mass Spectrometry (MS) [general],92,\Atmosphere\Aerosol\In situ\Composition\Mass Spectrometry (MS) [general]
+222,Monitor for AeRosols and GAses (MARGA),92,\Atmosphere\Aerosol\In situ\Composition\Monitor for AeRosols and GAses (MARGA)
+223,Particle induced x-ray emission (PIXE),92,\Atmosphere\Aerosol\In situ\Composition\Particle induced x-ray emission (PIXE)
+225,Thermo-optical analyzer (Sunset Labs),92,\Atmosphere\Aerosol\In situ\Composition\Thermo-optical analyzer (Sunset Labs)
+226,X-ray fluorescence (XRF),92,\Atmosphere\Aerosol\In situ\Composition\X-ray fluorescence (XRF)
+160,Optical properties,25,
+220,Filter + light attenuation (aethalometer),160,\Atmosphere\Aerosol\In situ\Optical properties\Filter + light attenuation (aethalometer)
+224,Particle soot absorption photometry (PSAP),160,\Atmosphere\Aerosol\In situ\Optical properties\Particle soot absorption photometry (PSAP)
+227,Aerodynamic particle sizing spectrometer (APS),160,\Atmosphere\Aerosol\In situ\Optical properties\Aerodynamic particle sizing spectrometer (APS)
+228,Aerosol backscatter sonde,160,\Atmosphere\Aerosol\In situ\Optical properties\Aerosol backscatter sonde
+229,Light scattering,160,\Atmosphere\Aerosol\In situ\Optical properties\Light scattering
+230,"Nephelometry, integrating",160,"\Atmosphere\Aerosol\In situ\Optical properties\Nephelometry, integrating"
+169,Physical properties,25,
+231,Cloud condensation nuclei (CCN) counter,169,\Atmosphere\Aerosol\In situ\Physical properties\Cloud condensation nuclei (CCN) counter
+232,Condensation particle counter (CPC),169,\Atmosphere\Aerosol\In situ\Physical properties\Condensation particle counter (CPC)
+233,Continuous gravimetry,169,\Atmosphere\Aerosol\In situ\Physical properties\Continuous gravimetry
+234,"Differential mobility particle sizer (DMA, DMPS)",169,"\Atmosphere\Aerosol\In situ\Physical properties\Differential mobility particle sizer (DMA, DMPS)"
+235,Diffusion battery,169,\Atmosphere\Aerosol\In situ\Physical properties\Diffusion battery
+236,Electric mobility [general],169,\Atmosphere\Aerosol\In situ\Physical properties\Electric mobility [general]
+237,Electrostatic classifier,169,\Atmosphere\Aerosol\In situ\Physical properties\Electrostatic classifier
+238,Multiangle absorption photometry (MAAP),169,\Atmosphere\Aerosol\In situ\Physical properties\Multiangle absorption photometry (MAAP)
+239,Multistage impactor,169,\Atmosphere\Aerosol\In situ\Physical properties\Multistage impactor
+240,Optical particle counter (OPC),169,\Atmosphere\Aerosol\In situ\Physical properties\Optical particle counter (OPC)
+241,Scanning mobility particle sizer (SMPS),169,\Atmosphere\Aerosol\In situ\Physical properties\Scanning mobility particle sizer (SMPS)
+242,Twomey static thermal diffusion chamber,169,\Atmosphere\Aerosol\In situ\Physical properties\Twomey static thermal diffusion chamber
+42,"Remote-sensing, active",4,
+161,Optical properties,42,
+243,Light detection and ranging (Lidar) profiler,161,
+50,"Remote-sensing, passive",4,
+162,Optical properties,50,
+244,Sun-tracking photometry,162,"\Atmosphere\Aerosol\Remote-sensing, passive\Optical properties\Sun-tracking photometry"
+5,Clouds,2,
+24,Human observation,5,\Atmosphere\Clouds\Human observation
+43,"Remote-sensing, active",5,
+140,Laser-based methods,43,
+245,Ceilometer,140,"\Atmosphere\Clouds\Remote-sensing, active\Laser-based methods\Ceilometer"
+6,Dynamics,2,
+41,Numerical model,6,
+104,Dispersion,41,
+246,Flexpart (dispersion modeling),104,\Atmosphere\Dynamics\Numerical model\Dispersion\Flexpart (dispersion modeling)
+206,Trajectories,41,
+247,Flextra (trajectory modeling),206,\Atmosphere\Dynamics\Numerical model\Trajectories\Flextra (trajectory modeling)
+248,Hysplit (trajectory modeling),206,\Atmosphere\Dynamics\Numerical model\Trajectories\Hysplit (trajectory modeling)
+249,Lagranto (trajectory modeling),206,\Atmosphere\Dynamics\Numerical model\Trajectories\Lagranto (trajectory modeling)
+208,Transport modeling (model unspecified),41,\Atmosphere\Dynamics\Numerical model\Transport modeling (model unspecified)
+7,Evaporation,2,
+26,In situ,7,
+68,Atmometer,26,\Atmosphere\Evaporation\In situ\Atmometer
+113,Evaporation pan and-or tank,26,\Atmosphere\Evaporation\In situ\Evaporation pan and-or tank
+146,Lysimeter,26,\Atmosphere\Evaporation\In situ\Lysimeter
+8,Humidity,2,
+27,In situ,8,
+81,Capacitive method,27,
+250,Thin film capacitance,81,\Atmosphere\Humidity\In situ\Capacitive method\Thin film capacitance
+100,Dewpoint determination,27,
+251,Chilled mirror,100,\Atmosphere\Humidity\In situ\Dewpoint determination\Chilled mirror
+252,Lithium chloride (LiCl),100,\Atmosphere\Humidity\In situ\Dewpoint determination\Lithium chloride (LiCl)
+131,Hygrometer,27,
+253,Hair hygrometer-hygrograph,131,\Atmosphere\Humidity\In situ\Hygrometer\Hair hygrometer-hygrograph
+254,Hygrometer [general],131,\Atmosphere\Humidity\In situ\Hygrometer\Hygrometer [general]
+255,IR absorption hygrometer,131,\Atmosphere\Humidity\In situ\Hygrometer\IR absorption hygrometer
+256,Optical hygrometer,131,\Atmosphere\Humidity\In situ\Hygrometer\Optical hygrometer
+257,UV absorption hygrometer (Lyman-á),131,\Atmosphere\Humidity\In situ\Hygrometer\UV fluorescence-based hygrometer (Lyman-α)
+178,Psychrometer,27,
+258,Electrical aspiration (Frankenberger type),178,\Atmosphere\Humidity\In situ\Psychrometer\Electrical aspiration (Frankenberger type)
+259,Mechanical aspiration,178,\Atmosphere\Humidity\In situ\Psychrometer\Mechanical aspiration
+340,Wet-bulb thermometer,178,\Atmosphere\Humidity\In situ\Psychrometer\Wet-bulb thermometer
+337,Laser-based,27,
+338,Tunable diode lase spectroscopy (TDLS),337,\Atmosphere\Humidity\In situ\Laser-based\Tunable diode lase spectroscopy (TDLS)
+44,"Remote-sensing, active",8,
+143,Light detection and ranging (Lidar),44,"Atmosphere, 'Remote-sensing, active', water vapor, aerosol, particle phase"
+181,Radio acoustic sounding system (RASS),44,"\Atmosphere\Humidity\Remote-sensing, active\Radio acoustic sounding system (RASS)"
+51,"Remote-sensing, passive",8,
+152,Microtops,51,"\Atmosphere\Humidity\Remote-sensing, passive\Microtops"
+155,Microwave radiometry,51,"\Atmosphere\Humidity\Remote-sensing, passive\Microwave radiometry"
+9,Lightning,2,
+52,"Remote-sensing, passive",9,
+69,Atmospherics ("sferics") detection,52,"\Atmosphere\Lightning\Remote-sensing, passive\Atmospherics (""sferics"") detection"
+10,Micrometeorology,2,
+28,In situ,10,
+77,Bowen-ratio method,28,\Atmosphere\Micrometeorology\In situ\Bowen-ratio method
+97,Cuvette,28,\Atmosphere\Micrometeorology\In situ\Cuvette
+103,Disjunct eddy covariance method,28,\Atmosphere\Micrometeorology\In situ\Disjunct eddy covariance method
+105,Dissipation method,28,\Atmosphere\Micrometeorology\In situ\Dissipation method
+108,Eddy accumulation method,28,\Atmosphere\Micrometeorology\In situ\Eddy accumulation method
+109,Eddy covariance method,28,\Atmosphere\Micrometeorology\In situ\Eddy covariance method
+123,Flux variance method,28,\Atmosphere\Micrometeorology\In situ\Flux variance method
+125,Gradient method,28,\Atmosphere\Micrometeorology\In situ\Gradient method
+136,Interferential method,28,\Atmosphere\Micrometeorology\In situ\Interferential method
+147,Mass balance method,28,\Atmosphere\Micrometeorology\In situ\Mass balance method
+199,Surface chamber,28,\Atmosphere\Micrometeorology\In situ\Surface chamber
+11,Ozone,2,
+29,In situ,11,
+79,Brewer-GDR,29,\Atmosphere\Ozone\In situ\Brewer-GDR
+80,Brewer-Mast Sonde,29,\Atmosphere\Ozone\In situ\Brewer-Mast Sonde
+84,Carbon-Iodine Sonde (KC Sonde),29,\Atmosphere\Ozone\In situ\Carbon-Iodine Sonde (KC Sonde)
+107,ECC Sonde,29,\Atmosphere\Ozone\In situ\ECC Sonde
+135,Indian Sonde,29,\Atmosphere\Ozone\In situ\Indian Sonde
+166,Ozone sonde (unspecified),29,\Atmosphere\Ozone\In situ\Ozone sonde (unspecified)
+171,Potassium iodide (KI) method,29,\Atmosphere\Ozone\In situ\Potassium iodide (KI) method
+186,Regener Sonde (chemiluminescence),29,\Atmosphere\Ozone\In situ\Regener Sonde (chemiluminescence)
+53,"Remote-sensing, passive",11,
+58,(Optical) filter Instrument,53,"\Atmosphere\Ozone\Remote-sensing, passive\(Optical) filter Instrument"
+78,Brewer,53,"\Atmosphere\Ozone\Remote-sensing, passive\Brewer"
+106,Dobson,53,"\Atmosphere\Ozone\Remote-sensing, passive\Dobson"
+153,Microtops,53,"\Atmosphere\Ozone\Remote-sensing, passive\Microtops"
+156,Microwave radiometry,53,"\Atmosphere\Ozone\Remote-sensing, passive\Microwave radiometry"
+189,SAOZ (UV-vis diode array spectrometer),53,"\Atmosphere\Ozone\Remote-sensing, passive\SAOZ (UV-vis diode array spectrometer)"
+210,Umkehr method,53,"\Atmosphere\Ozone\Remote-sensing, passive\Umkehr method"
+339,UV spectroradiometry,53,"\Atmosphere\Ozone\Remote-sensing, passive\UV spectroradiometry"
+333,"Remote-sensing, active",11,
+334,Laser-based methods,333,
+335,Differential absorption Lidar (DIAL),334,"Atmosphere, 'Remote-sensing, active', ozone, water vapor"
+12,Precipitation,2,
+30,In situ,12,
+59,(Ruler for) rain gauge,30,\Atmosphere\Precipitation\In situ\(Ruler for) rain gauge
+82,Capacitive rain sensor,30,\Atmosphere\Precipitation\In situ\Capacitive rain sensor
+102,Disdrometer (drop spectrographs),30,\Atmosphere\Precipitation\In situ\Disdrometer (drop spectrographs)
+127,Gravimetry [general],30,\Atmosphere\Precipitation\In situ\Gravimetry [general]
+170,Pluviograph,30,\Atmosphere\Precipitation\In situ\Pluviograph
+204,Tipping bucket rain gauge (totalizer),30,\Atmosphere\Precipitation\In situ\Tipping bucket rain gauge (totalizer)
+211,Volumetric measurement,30,\Atmosphere\Precipitation\In situ\Volumetric measurement
+212,Weighing type rain gauge (totalizer),30,\Atmosphere\Precipitation\In situ\Weighing type rain gauge (totalizer)
+45,"Remote-sensing, active",12,
+183,Radio detection and ranging (Radar),45,"\Atmosphere\Precipitation\Remote-sensing, active\Radio detection and ranging (Radar)"
+13,Pressure,2,
+31,In situ,13,
+66,Aneroid barometer (evacuated capsule),31,\Atmosphere\Pressure\In situ\Aneroid barometer (evacuated capsule)
+73,"Barometer, mercury column",31,"\Atmosphere\Pressure\In situ\Barometer, mercury column"
+74,"Barometer, mercury-free column",31,"\Atmosphere\Pressure\In situ\Barometer, mercury-free column"
+111,Electronic pressure transducer (silicon diaphragm),31,\Atmosphere\Pressure\In situ\Electronic pressure transducer (silicon diaphragm)
+132,Hypsometer (water boiling point),31,\Atmosphere\Pressure\In situ\Hypsometer (water boiling point)
+150,Microbarometer (dewar),31,\Atmosphere\Pressure\In situ\Microbarometer (dewar)
+174,Pressure balance (piston),31,\Atmosphere\Pressure\In situ\Pressure balance (piston)
+14,Radiation,2,
+32,In situ,14,
+72,BSRN compliant instrument,32,\Atmosphere\Radiation\In situ\BSRN compliant instrument
+101,Direct solar,32,
+263,Bimetallic actinograph,101,\Atmosphere\Radiation\In situ\Direct solar\Bimetallic actinograph
+264,"Pyrheliometer (direct solar, broadband)",101,"\Atmosphere\Radiation\In situ\Direct solar\Pyrheliometer (direct solar, broadband)"
+145,Longwave,32,
+265,"Pyrgeometer (global, infrared)",145,"\Atmosphere\Radiation\In situ\Longwave\Pyrgeometer (global, infrared)"
+180,"Pyrradiometer (total global, UV+IR)",32,"\Atmosphere\Radiation\In situ\Pyrradiometer (total global, UV+IR)"
+192,Shortwave,32,
+266,"Pyranometer (global solar, broadband)",192,"\Atmosphere\Radiation\In situ\Shortwave\Pyranometer (global solar, broadband)"
+267,Spectral pyranometer,192,\Atmosphere\Radiation\In situ\Shortwave\Spectral pyranometer
+268,UV-vis spectrometry-radiometry,192,\Atmosphere\Radiation\In situ\Shortwave\UV-vis spectrometry-radiometry
+197,Sunphotometry-Filter Radiometry,32,\Atmosphere\Radiation\In situ\Sunphotometry-Filter Radiometry
+198,Sunshine duration,32,\Atmosphere\Radiation\In situ\Sunshine duration
+54,"Remote-sensing, passive",14,
+151,Microtops,54,"\Atmosphere\Radiation\Remote-sensing, passive\Microtops"
+15,Radioactivity,2,
+33,In situ,15,
+62,Adsorption - scintillation counting,33,\Atmosphere\Radioactivity\In situ\Adsorption - scintillation counting
+64,Alpha counting,33,\Atmosphere\Radioactivity\In situ\Alpha counting
+75,Beta counting,33,\Atmosphere\Radioactivity\In situ\Beta counting
+115,Filter sampling + alpha counting,33,\Atmosphere\Radioactivity\In situ\Filter sampling + alpha counting
+116,Filter sampling + gamma spectrometry,33,\Atmosphere\Radioactivity\In situ\Filter sampling + gamma spectrometry
+185,Radiochemical Methods [general],33,\Atmosphere\Radioactivity\In situ\Radiochemical Methods [general]
+19,Temperature,2,
+37,In situ,19,
+76,Bimetal thermometer,37,\Atmosphere\Temperature\In situ\Bimetal thermometer
+144,Liquid-in-glass thermometer (mercury-free),37,\Atmosphere\Temperature\In situ\Liquid-in-glass thermometer (mercury-free)
+149,Mercury-in-glass thermometer,37,\Atmosphere\Temperature\In situ\Mercury-in-glass thermometer
+179,Pyranometer (measurement of IR radiation),37,\Atmosphere\Temperature\In situ\Pyranometer (measurement of IR radiation)
+188,"Resistance thermometer, thermistor",37,"\Atmosphere\Temperature\In situ\Resistance thermometer, thermistor"
+195,Sonic thermometer,37,\Atmosphere\Temperature\In situ\Sonic thermometer
+201,"Thermocouple, thermopile",37,"\Atmosphere\Temperature\In situ\Thermocouple, thermopile"
+202,Thermometer-Thermoelement,37,
+46,"Remote-sensing, active",19,
+182,Radio acoustic sounding system (RASS),46,"\Atmosphere\Temperature\Remote-sensing, active\Radio acoustic sounding system (RASS)"
+269,Light detection and ranging (Lidar) profiler,46,
+55,"Remote-sensing, passive",19,
+154,Microwave profiler,55,"\Atmosphere\Temperature\Remote-sensing, passive\Microwave profiler"
+20,Total atmospheric deposition,2,
+38,In situ,20,
+67,Anion exchange membrane (AEM),38,\Atmosphere\Total atmospheric deposition\In situ\Anion exchange membrane (AEM)
+70,Atomic absorption spectrophotometry (AAS),38,\Atmosphere\Total atmospheric deposition\In situ\Atomic absorption spectrophotometry (AAS)
+71,Atomic emission spectrophotometry (AES),38,\Atmosphere\Total atmospheric deposition\In situ\Atomic emission spectrophotometry (AES)
+83,Capillary electrophoresis (CE),38,\Atmosphere\Total atmospheric deposition\In situ\Capillary electrophoresis (CE)
+85,Chemiluminescence,38,
+270,Tetrachloromercurate (TCM) absorption - CL,85,\Atmosphere\Total atmospheric deposition\In situ\Chemiluminescence\Tetrachloromercurate (TCM) absorption - CL
+87,Colorimetric titration (Gran method),38,\Atmosphere\Total atmospheric deposition\In situ\Colorimetric titration (Gran method)
+88,Colorimetric titration [general],38,\Atmosphere\Total atmospheric deposition\In situ\Colorimetric titration [general]
+89,Colorimetry,38,
+90,Colorimetry (Saltzman),89,\Atmosphere\Total atmospheric deposition\In situ\Colorimetry\Colorimetry (Saltzman)
+91,Colorimetry (thorin),89,\Atmosphere\Total atmospheric deposition\In situ\Colorimetry\Colorimetry (thorin)
+271,Colorimetry (ANSA),89,\Atmosphere\Total atmospheric deposition\In situ\Colorimetry\Colorimetry (ANSA)
+272,Colorimetry (Griess),89,\Atmosphere\Total atmospheric deposition\In situ\Colorimetry\Colorimetry (Griess)
+273,"Colorimetry (indophenol, Bertholet)",89,"\Atmosphere\Total atmospheric deposition\In situ\Colorimetry\Colorimetry (indophenol, Bertholet)"
+274,Colorimetry (mercury thiocyanate+iron alum),89,\Atmosphere\Total atmospheric deposition\In situ\Colorimetry\Colorimetry (mercury thiocyanate+iron alum)
+275,Colorimetry (NEDA),89,\Atmosphere\Total atmospheric deposition\In situ\Colorimetry\Colorimetry (NEDA)
+276,"Colorimetry (Nessler, K2HgI4)",89,"\Atmosphere\Total atmospheric deposition\In situ\Colorimetry\Colorimetry (Nessler, K2HgI4)"
+277,Colorimetry (sodium salicylate method for nitrate),89,\Atmosphere\Total atmospheric deposition\In situ\Colorimetry\Colorimetry (sodium salicylate method for nitrate)
+278,Colorimetry [general],89,\Atmosphere\Total atmospheric deposition\In situ\Colorimetry\Colorimetry [general]
+98,Denuder,38,\Atmosphere\Total atmospheric deposition\In situ\Denuder
+110,Electric conductivity (EC meter),38,\Atmosphere\Total atmospheric deposition\In situ\Electric conductivity (EC meter)
+117,Filter-based methods,38,
+279,Filter sampling (analytical method unspecified),117,\Atmosphere\Total atmospheric deposition\In situ\Filter-based methods\Filter sampling (analytical method unspecified)
+280,Adsorption tube (charcoal) + elution + GC,117,\Atmosphere\Total atmospheric deposition\In situ\Filter-based methods\Adsorption tube (charcoal) + elution + GC
+281,Filter sampling + combustion + IC,117,\Atmosphere\Total atmospheric deposition\In situ\Filter-based methods\Filter sampling + combustion + IC
+282,Filter sampling + combustion + other,117,\Atmosphere\Total atmospheric deposition\In situ\Filter-based methods\Filter sampling + combustion + other
+283,Filter sampling + extraction + IC,117,\Atmosphere\Total atmospheric deposition\In situ\Filter-based methods\Filter sampling + extraction + IC
+284,Filter sampling + extraction + other,117,\Atmosphere\Total atmospheric deposition\In situ\Filter-based methods\Filter sampling + extraction + other
+285,Filter sampling + gravimetry,117,\Atmosphere\Total atmospheric deposition\In situ\Filter-based methods\Filter sampling + gravimetry
+286,Impregnated filter,117,\Atmosphere\Total atmospheric deposition\In situ\Filter-based methods\Impregnated filter
+121,Flow injection analyzer (FIA),38,\Atmosphere\Total atmospheric deposition\In situ\Flow injection analyzer (FIA)
+129,High Performance Liquid Chromatography (HPLC),38,\Atmosphere\Total atmospheric deposition\In situ\High Performance Liquid Chromatography (HPLC)
+133,ICP-AES,38,\Atmosphere\Total atmospheric deposition\In situ\ICP-AES
+134,ICP-MS,38,\Atmosphere\Total atmospheric deposition\In situ\ICP-MS
+137,Ion Chromatography (IC) [general],38,\Atmosphere\Total atmospheric deposition\In situ\Ion Chromatography (IC) [general]
+157,NILU_O_2,38,\Atmosphere\Total atmospheric deposition\In situ\NILU_O_2
+158,NILU_O_3,38,\Atmosphere\Total atmospheric deposition\In situ\NILU_O_3
+168,Photoacoustic detection,38,\Atmosphere\Total atmospheric deposition\In situ\Photoacoustic detection
+172,Potentiometry (ion-selective electrode),38,\Atmosphere\Total atmospheric deposition\In situ\Potentiometry (ion-selective electrode)
+173,Potentiometry (pH meter),38,\Atmosphere\Total atmospheric deposition\In situ\Potentiometry (pH meter)
+209,Turbidity measurement,38,\Atmosphere\Total atmospheric deposition\In situ\Turbidity measurement
+213,Wet Chemical Methods [general],38,\Atmosphere\Total atmospheric deposition\In situ\Wet Chemical Methods [general]
+21,Trace gas,2,
+39,In situ,21,
+86,Chemiluminescence,39,
+287,Catalytic conversion 'Au' - CL,86,\Atmosphere\Trace gas\In situ\Chemiluminescence\Catalytic conversion 'Au' - CL
+288,Catalytic conversion 'Fe' - CL,86,\Atmosphere\Trace gas\In situ\Chemiluminescence\Catalytic conversion 'Fe' - CL
+289,Catalytic conversion 'Mb' - CL,86,\Atmosphere\Trace gas\In situ\Chemiluminescence\Catalytic conversion 'Mb' - CL
+290,Chemiluminescence (CL) [general],86,\Atmosphere\Trace gas\In situ\Chemiluminescence\Chemiluminescence (CL) [general]
+291,Photolytic conversion - CL,86,\Atmosphere\Trace gas\In situ\Chemiluminescence\Photolytic conversion - CL
+94,Conductometry,39,\Atmosphere\Trace gas\In situ\Conductometry
+99,Denuder,39,\Atmosphere\Trace gas\In situ\Denuder
+114,Faraday cup photochemistry,39,\Atmosphere\Trace gas\In situ\Faraday cup photochemistry
+118,Filter-based methods,39,
+293,Filter sampling + photo multiplier tube (PMT),118,\Atmosphere\Trace gas\In situ\Filter-based methods\Filter sampling + photo multiplier tube (PMT)
+119,Flame-ionization detector (FID),39,\Atmosphere\Trace gas\In situ\Flame-ionization detector (FID)
+120,Flask sampling (analytical method unspecified),39,\Atmosphere\Trace gas\In situ\Flask sampling (analytical method unspecified)
+122,Fluorescence,39,
+294,Fluorescence [general],122,\Atmosphere\Trace gas\In situ\Fluorescence\Fluorescence [general]
+295,UV fluorescence,122,\Atmosphere\Trace gas\In situ\Fluorescence\UV fluorescence
+296,Vacuum UV fluorescence,122,\Atmosphere\Trace gas\In situ\Fluorescence\Vacuum UV fluorescence
+124,Gas chromatography,39,
+297,Gas Chromatography (GC) [general],124,\Atmosphere\Trace gas\In situ\Gas chromatography\Gas Chromatography (GC) [general]
+298,GC-ECD,124,\Atmosphere\Trace gas\In situ\Gas chromatography\GC-ECD
+299,GC-ECD-FID,124,\Atmosphere\Trace gas\In situ\Gas chromatography\GC-ECD-FID
+300,GC-ECD-MS,124,\Atmosphere\Trace gas\In situ\Gas chromatography\GC-ECD-MS
+301,GC-FID,124,\Atmosphere\Trace gas\In situ\Gas chromatography\GC-FID
+302,GC-HgO reduction-UV absorption,124,\Atmosphere\Trace gas\In situ\Gas chromatography\GC-HgO reduction-UV absorption
+303,GC-MS,124,\Atmosphere\Trace gas\In situ\Gas chromatography\GC-MS
+139,Laser-based methods,39,
+305,Cavity ring-down spectroscopy (CRDS),139,\Atmosphere\Trace gas\In situ\Laser-based methods\Cavity ring-down spectroscopy (CRDS)
+306,Cavity-enhanced absorption spectroscopy (CEAS),139,\Atmosphere\Trace gas\In situ\Laser-based methods\Cavity-enhanced absorption spectroscopy (CEAS)
+307,Integrated cavity output spectroscopy (ICOS),139,\Atmosphere\Trace gas\In situ\Laser-based methods\Integrated cavity output spectroscopy (ICOS)
+308,Laser induced fluorescence (LIF),139,\Atmosphere\Trace gas\In situ\Laser-based methods\Laser induced fluorescence (LIF)
+309,Laser photoacoustic spectroscopy (LPAS),139,\Atmosphere\Trace gas\In situ\Laser-based methods\Laser photoacoustic spectroscopy (LPAS)
+310,Laser spectroscopy [general],139,\Atmosphere\Trace gas\In situ\Laser-based methods\Laser spectroscopy [general]
+311,Quantum cascade laser (QCL) spectroscopy,139,\Atmosphere\Trace gas\In situ\Laser-based methods\Quantum cascade laser (QCL) spectroscopy
+148,Mass spectrometry,39,
+312,Chemical ionization MS (CIMS) with matrix isolation,148,\Atmosphere\Trace gas\In situ\Mass spectrometry\Chemical ionization MS (CIMS) with matrix isolation
+313,Proton transfer reaction mass spectrometry (PTR-MS),148,\Atmosphere\Trace gas\In situ\Mass spectrometry\Proton transfer reaction mass spectrometry (PTR-MS)
+164,Optical spectrometry,39,
+314,IR spectrometry-radiometry [general],164,\Atmosphere\Trace gas\In situ\Optical spectrometry\IR spectrometry-radiometry [general]
+315,Light absorption photometry,164,\Atmosphere\Trace gas\In situ\Optical spectrometry\Light absorption photometry
+316,Long path absorption photometry (LOPAP),164,\Atmosphere\Trace gas\In situ\Optical spectrometry\Long path absorption photometry (LOPAP)
+317,Non-dispersive IR (NDIR) absorption,164,\Atmosphere\Trace gas\In situ\Optical spectrometry\Non-dispersive IR (NDIR) absorption
+318,Non-dispersive UV (NDUV),164,\Atmosphere\Trace gas\In situ\Optical spectrometry\Non-dispersive UV (NDUV)
+319,UV absorption spectrometry-radiometry,164,\Atmosphere\Trace gas\In situ\Optical spectrometry\UV absorption spectrometry-radiometry
+167,Passive Samplers [general],39,\Atmosphere\Trace gas\In situ\Passive Samplers [general]
+191,Separation + manometric determination,39,\Atmosphere\Trace gas\In situ\Separation + manometric determination
+205,Titration,39,\Atmosphere\Trace gas\In situ\Titration
+216,Ion Chromatography (IC),39,
+292,Monitor for AeRosols and GAses (MARGA) Metrohm,216,\Atmosphere\Trace gas\In situ\Ion Chromatography (IC)\Monitor for AeRosols and GAses (MARGA) Metrohm
+304,H2O2 conversion - IC,216,\Atmosphere\Trace gas\In situ\Ion Chromatography (IC)\H2O2 conversion - IC
+47,"Remote-sensing, active",21,
+141,Laser-based methods,47,
+320,Differential absorption Lidar (DIAL),141,"Atmosphere, 'Remote-sensing, active', greenhouse gas"
+165,Optical spectrometry,47,
+321,Differential optical absorption (DOAS),165,"\Atmosphere\Trace gas\Remote-sensing, active\Optical spectrometry\Differential optical absorption (DOAS)"
+56,"Remote-sensing, passive",21,
+163,Optical spectrometry,56,
+322,Fourier-transform IR spectroscopy (FTIR),163,"\Atmosphere\Trace gas\Remote-sensing, passive\Optical spectrometry\Fourier-transform IR spectroscopy (FTIR)"
+323,TCCON Fourier-transform IR spectroscopy (TCCON-FTIR),163,"\Atmosphere\Trace gas\Remote-sensing, passive\Optical spectrometry\TCCON Fourier-transform IR spectroscopy (TCCON-FTIR)"
+336,Microwave radiometry,56,"\Atmosphere\Trace gas\Remote-sensing, passive\Microwave radiometry"
+22,Visual range,2,
+48,"Remote-sensing, active",22,
+138,Laser-based methods,48,
+324,Light detection and ranging (Lidar),138,
+190,Scatterometer,48,"\Atmosphere\Visual range\Remote-sensing, active\Scatterometer"
+207,Transmissometer,48,"\Atmosphere\Visual range\Remote-sensing, active\Transmissometer"
+23,Wind,2,
+40,In situ,23,
+60,(Ultra)sonic anemometer,40,\Atmosphere\Wind\In situ\(Ultra)sonic anemometer
+63,Aerovane (wind vane with propeller),40,\Atmosphere\Wind\In situ\Aerovane (wind vane with propeller)
+65,Anemometer [general],40,\Atmosphere\Wind\In situ\Anemometer [general]
+95,Cup anemometer,40,\Atmosphere\Wind\In situ\Cup anemometer
+96,Cup anemometer (3 or 4 cups),40,\Atmosphere\Wind\In situ\Cup anemometer (3 or 4 cups)
+112,Estimation from visual observation,40,\Atmosphere\Wind\In situ\Estimation from visual observation
+130,Hot wire anemometer,40,\Atmosphere\Wind\In situ\Hot wire anemometer
+175,Pressure plate (solid blade),40,\Atmosphere\Wind\In situ\Pressure plate (solid blade)
+176,Pressure tube,40,\Atmosphere\Wind\In situ\Pressure tube
+177,Propeller anemometer,40,\Atmosphere\Wind\In situ\Propeller anemometer
+214,Wind sock (textile tube),40,\Atmosphere\Wind\In situ\Wind sock (textile tube)
+215,Wind vane (solid blade),40,\Atmosphere\Wind\In situ\Wind vane (solid blade)
+49,"Remote-sensing, active",23,
+184,Radio detection and ranging (Radar) profiler,49,"\Atmosphere\Wind\Remote-sensing, active\Radio detection and ranging (Radar) profiler"
+196,Sound detection and ranging (Sodar) profiler,49,"\Atmosphere\Wind\Remote-sensing, active\Sound detection and ranging (Sodar) profiler"
+57,"Remote-sensing, passive",23,
+142,Light detection and ranging (LIDAR) profiler,57,"Atmosphere, 'Remote-sensing, active', wind"
+331,Radiosonde (tracking unspecified),23,\Atmosphere\Wind\Radiosonde (tracking unspecified)
+332,Pilot balloon with optical tracking),23,\Atmosphere\Wind\Pilot balloon with optical tracking)
+327,Radiosonde with NAVAID,2,\Atmosphere\Radiosonde with NAVAID
+328,Radiosonde with radar tracking,2,\Atmosphere\Radiosonde with radar tracking
+329,Radiosonde with radiotheodolite tracking,2,\Atmosphere\Radiosonde with radiotheodolite tracking
+330,Radiosonde with composite method tracking,2,\Atmosphere\Radiosonde with composite method tracking
+3,Terrestrial,,
+193,Water equivalent of snow cover,3,
+262,Snow pillows and snow scales,193,\Terrestrial\Water equivalent of snow cover\Snow pillows and snow scales
+16,Soil heat flux,3,
+34,In situ,16,
+128,Heat flux plate,34,\Terrestrial\Soil heat flux\In situ\Heat flux plate
+17,Soil moisture,3,
+35,In situ,17,
+126,Gravimetric method,35,"hydrological, soil moisture, in situ"
+159,Neutron probe,35,"hydrological, soil moisture, in situ"
+187,Resistance block tensiometer,35,"hydrological, soil moisture, in situ"
+200,Tensiometer,35,"hydrological, soil moisture, in situ"
+203,Time domain reflectometry (TDR),35,"hydrological, soil moisture, in situ"
+18,Soil temperature,3,
+36,In situ,18,
+194,Soil thermometer,36,\Terrestrial\Soil temperature\In situ\Soil thermometer
+342,Snow depth,3,"Atmosphere, 'Remote-sensing, active', cloud, aerosol, particle phase, mixed-layer height, Ocean"
+260,Ultrasonic ranging,342,\Terrestrial\Snow depth\Ultrasonic ranging
+261,Graduated device,342,\Terrestrial\Snow depth\Graduated device
+344,Laser ranging,342,\Terrestrial\Snow depth\Laser ranging

@@ -1,0 +1,17 @@
+notation,name.en,name.id,description.en,description.id
+inapplicable,inapplicable,tidak dapat diterapkan,Inapplicable or no sample treatment,Tidak dapat diterapkan atau tidak ada perlakuan sampel
+drying,Drying,Pengeringan,Sample is dried before analysis,Sampel dikeringkan sebelum dianalisis
+evaporation,Evaporation,Penguapan,Sample is evaporated before analysis,Sampel diuapkan sebelum dianalisis
+freezing,Freezing,Pembekuan,Sample is frozen before analysis,Sampel dibekukan sebelum dianalisis
+heating,Heating,Pemanasan,Sample is heated before analysis,Sampel dipanaskan sebelum analisis
+homogenization,Homogenization,Homogenisasi,Sample is homogenized before analysis,Sampel dihomogenkan sebelum dianalisis
+melting,Melting,Meleleh,Sample is melted before analysis,Sampel dicairkan sebelum dianalisis
+milling,Milling,Penggilingan,Sample is milled before analysis,Sampel digiling sebelum dianalisis
+mixing,Mixing,Percampuran,Sample is mixed before analysis,Sampel dicampur sebelum dianalisis
+sieving,Sieving,Pengayakan,Sample is sieved before analysis,Sampel disaring sebelum dianalisis
+other,other,lainnya,Other sample treatment,Perlakuan sampel lainnya
+unknown,unknown,tidak diketahui,unknown,tidak diketahui
+denuding,Chemical denuding,Penggundulan kimia,Process to remove certain gas phase species from sample before analysis,Proses untuk menghilangkan spesies fase gas tertentu dari sampel sebelum analisis
+conversion,Chemical conversion,Konversi kimia,Sample is chemically converted before analysis,Sampel diubah secara kimia sebelum dianalisis
+decomposition,Thermal decomposition,Dekomposisi termal,Sample is thermally decomposed before analysis,Sampel didekomposisi secara termal sebelum dianalisis
+particleRemoval,Particle removal,Penghapusan partikel,"Particles are removed from the sample before analysis by a filtering, cyclones, impactors, and electrostatic or diffusional removal","Partikel dihilangkan dari sampel sebelum dianalisis dengan penyaringan, siklon, penabrak, dan penghilangan elektrostatik atau difusi"

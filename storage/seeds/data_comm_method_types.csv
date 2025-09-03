@@ -1,0 +1,17 @@
+notation,name,description.en,description.id
+dataCellular,Data/cellular,Data communications (digital or modem) using a cellular or similar terrestrial telecommunications network,Komunikasi data (digital atau modem) menggunakan seluler atau jaringan telekomunikasi terestrial serupa
+dataLandline,Data/landline,Data communications (digital or modem) using a fixed terrestrial telecommunications network (copper or fibre),Komunikasi data (digital atau modem) menggunakan jaringan telekomunikasi tetap terestrial (tembaga atau fiber)
+dataRadio,Data/radio,"Data communications (digital or modem) using a direct radio system (such as VHF, HF SSB, microwave)","Komunikasi data (digital atau modem) menggunakan sistem radio langsung (seperti VHF, HF SSB, microwave)"
+dataSatConstellation,Data/satellite/constellation,Data communications (digital or modem) using a satellite constellation service (such as IRIDIUM),Komunikasi data (digital atau modem) menggunakan layanan konstelasi satelit (seperti IRIDIUM)
+dataSatGeostationary,Data/satellite/geostationary,Data communications (digital or modem) using a geostationary satellite service (such as METEOSAT),Komunikasi data (digital atau modem) menggunakan layanan satelit geostasioner (seperti METEOSAT)
+dataSatIntermittent,Data/satellite/intermittent,Data communications (digital or modem) using a satellite service with intermittent cover (such as ARGOS),Komunikasi data (digital atau modem) menggunakan layanan satelit dengan penutup intermiten (seperti ARGOS)
+faxCellular,Fax/cellular,Facsimile using a cellular or similar terrestrial telecommunications  network,Faksimili menggunakan seluler atau jaringan telekomunikasi terestrial serupa
+faxLandline,Fax/landline,Facsimile using fixed terrestrial telecommunications network,Faksimili menggunakan jaringan telekomunikasi tetap terestrial
+faxRadio,Fax/radio,"Facsimile using a direct radio system (such as VHF, HF SSB)","Faksimili menggunakan sistem radio langsung (seperti VHF, HF SSB)"
+inapplicable,inapplicable,None of the codes in the table are applicable in the context of this particular observation.,Tak satu pun dari kode dalam tabel yang berlaku dalam konteks pengamatan khusus ini.
+post,Post,"Physical transfer of information by postal, delivery service, courier service or similar","Transfer fisik informasi melalui pos, jasa pengiriman, jasa kurir atau sejenisnya"
+unknown,unknown,The data communication method is unknown for this particular observation.,Metode komunikasi data tidak diketahui untuk pengamatan khusus ini.
+voiceCellular,Voice/cellular,Voice communications using a cellular or similar terrestrial telecommunications network,Komunikasi suara menggunakan seluler atau jaringan telekomunikasi terestrial serupa
+voiceLandline,Voice/landline,Voice communications using a fixed terrestrial telecommunications network,Komunikasi suara menggunakan jaringan telekomunikasi tetap terestrial
+voiceRadio,Voice/radio,"Voice communications using a direct radio system (such as VHF, HF SSB)","Komunikasi suara menggunakan sistem radio langsung (seperti VHF, HF SSB)"
+voiceSatellite,Voice/satellite,Voice communications using a satellite telecommunications network,Komunikasi suara menggunakan jaringan telekomunikasi satelit

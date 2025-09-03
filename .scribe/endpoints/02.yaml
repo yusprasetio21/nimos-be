@@ -1,0 +1,31 @@
+name: 'AngleOfView List'
+description: |-
+
+  APIs for viewing angle_of_views list
+endpoints:
+  -
+    httpMethods:
+      - GET
+    uri: api/lists/types/angle-of-views
+    metadata:
+      title: 'Display a listing of the resource.'
+      description: ''
+      authenticated: false
+      custom: []
+    headers:
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters: []
+    queryParameters: []
+    bodyParameters: []
+    responses:
+      -
+        status: 200
+        content: '{"environment":{"application_name":"Sistem Metadata","laravel_version":"9.38.0","php_version":"8.1.11","composer_version":"2.4.3","environment":"local","debug_mode":"ENABLED","url":"localhost:${APP_PORT}","maintenance_mode":"OFF"},"cache":{"config":"CACHED","events":"NOT CACHED","routes":"CACHED","views":"NOT CACHED"},"drivers":{"broadcasting":"log","cache":"redis","database":"pgsql","logs":"stack \/ daily","mail":"smtp","octane":"swoole","queue":"redis","session":"redis"}}'
+        headers:
+          cache-control: 'no-cache, private'
+          content-type: application/json
+          vary: Origin
+          set-cookie: 'XSRF-TOKEN=eyJpdiI6IjlsMlQzL0VFZjYrVGdPMFRRRDZnbkE9PSIsInZhbHVlIjoiNmNPT1djV08xaDJmUU9FM016c1JLS3F6N3hVdkRqRTA3L01vQ3JBeitjQTRDY29XNGdHL0wwa1o5ZjdxcmN1TTllTEQ5bWtUdmVUQXpCQUYxVmtCOG0zK1doMEE4Q2E1bGRjd3V3cEJJa3J5K2VkZ0xRTEVBRW9IbW1tLzlUK0giLCJtYWMiOiJkYzNkMjVjNWI2MDUxNGI0MmQzZWZhZDU1MGJmNWYyODkzOTcwY2U3NDMzMDRhZTFlODczM2QxZTUwZDgxOTI2IiwidGFnIjoiIn0%3D; expires=Wed, 02 Nov 2022 12:22:15 GMT; Max-Age=7200; path=/; domain=localhost; samesite=lax; sistem_metadata_session=eyJpdiI6InRBdzZxK1hXc1hwRGdqL0JUMWg3dmc9PSIsInZhbHVlIjoiUTlaWXdjVWhxRW9OUUErSXdFdlZiTThFS1NBNUJnd0l5WC9WVC83b3htRmQ1RnRZV3N2MXYxcmd1Ry9qTFRmZVhURVphMEZPSU8ySzB2aEFWSlNiNUk1Wk1ZSnBzQ0gxdjBjQzIwMTc5SUlnSk9OcmprVTAwOTcwbm0zMnZ1N2IiLCJtYWMiOiI1NzQ0MTAzYTNmZGU3MGZkZjRhNTJkNmIwODRlZDI0ODA2NzU3NzgwNDcyM2Y1ZmRjMTcwYmU0OGU5Yzk1ODRhIiwidGFnIjoiIn0%3D; expires=Wed, 02 Nov 2022 12:22:15 GMT; Max-Age=7200; path=/; domain=localhost; httponly; samesite=lax'
+        description: null
+    responseFields: []

@@ -1,0 +1,1020 @@
+id,text,parent_id,path
+10000,Atmosphere,,
+37,Aerological soundings,10000,\Atmosphere\Aerological soundings
+12298,Aerosol,10000,
+12440,Aerosol layer height,12298,
+39,Atmospheric density,10000,\Atmosphere\Atmospheric density
+12257,Bioaerosol,10000,"hydrological, aquifer, groundwater"
+12295,Fungi,12257,
+12297,Capnodiales,12295,
+12363,Cladosporium,12297,
+12296,Pleosporales,12295,
+12362,Alternaria,12296,
+12258,Pollen,12257,"hydrological, aquifer, groundwater"
+12276,Adoxaceae,12258,"hydrological, liquidPhase, surface water, watershed"
+12339,Sambucus,12276,
+12292,Altingiaceae,12258,
+12359,Liquidambar,12292,
+12266,Amaranthaceae,12258,"hydrological, liquidPhase, groundwater"
+12320,Chenopodium,12266,
+12319,Total Amaranthaceae,12266,
+12282,Aquifoliaceae,12258,
+12345,Ilex,12282,
+12261,Arecaceae,12258,"hydrological, groundWater, groundwater, soil"
+12307,Total Arecaceae,12261,
+12269,Asteraceae,12258,
+12327,Ambrosia,12269,
+12328,Artemisia,12269,
+12329,Solidago,12269,
+12326,Total Asteraceae,12269,
+12265,Betulaceae,12258,"hydrological, Groundwater, Groundwater"
+12315,Alnus,12265,
+12316,Betula,12265,
+12317,Carpinus,12265,
+12318,Corylus,12265,
+12355,Ostrya,12265,
+12314,Total Betulaceae,12265,
+12274,Brassicaceae,12258,"hydrological, liquidPhase, surface water"
+12337,Brassica,12274,
+12354,Total Brassicaceae,12274,
+12290,Buxaceae,12258,
+12357,Buxus,12290,
+12279,Cannabaceae,12258,"hydrological, liquidPhase, surface water, reservoir"
+12342,Humulus,12279,
+12287,Caryophyllaceae,12258,
+12351,Silene,12287,
+12260,Cupressaceae,12258,"hydrological, aquifer, groundwater"
+12306,Total Cupressaceae,12260,
+12284,Cyperaceae,12258,
+12348,Total Cyperaceae,12284,
+12281,Elaeagnaceae,12258,
+12344,Hippophae,12281,
+12285,Ericaceae,12258,
+12349,Total Ericaceae,12285,
+12293,Euphorbiaceae,12258,
+12360,Mercurialis,12293,
+12264,Fagaceae,12258,"hydrological, aquifer, groundwater"
+12311,Castanea,12264,
+12312,Fagus,12264,
+12313,Quercus,12264,
+12291,Ginkgoaceae,12258,
+12358,Ginkgo,12291,
+12271,Juglandaceae,12258,"hydrological, liquidPhase, surface water"
+12333,Juglans,12271,
+12283,Juncaceae,12258,
+12347,Total Juncaceae,12283,
+12278,Malvaceae,12258,"hydrological, liquidPhase, surface water, reservoir"
+12341,Tilia,12278,
+12294,Moraceae,12258,
+12361,Total Moraceae,12294,
+12268,Oleaceae,12258,"hydrological, liquidPhase, surface water"
+12325,Fraxinus,12268,
+12346,Ligustrum,12268,
+12324,Olea,12268,
+12323,Total Oleaceae,12268,
+12259,Pinaceae,12258,"hydrological, aquifer, groundwater"
+12302,Abies,12259,
+12356,Cedrus,12259,
+12304,Larix,12259,
+12303,Picea,12259,
+12305,Pinus,12259,
+12301,Total Pinaceae,12259,
+12275,Plantaginaceae,12258,"hydrological, liquidPhase, surface water"
+12338,Plantago,12275,
+12262,Platanaceae,12258,"hydrological, aquifer, groundwater"
+12308,Platanus,12262,
+12270,Poaceae,12258,"hydrological, liquidPhase, surface water"
+12331,Secale,12270,
+12330,Total Poaceae,12270,
+12332,Zea mays,12270,
+12277,Polygonaceae,12258,"hydrological, liquidPhase, soil, humidity"
+12340,Rumex,12277,
+12288,Ranunculaceae,12258,
+12352,Total Ranunculaceae,12288,
+12286,Rosaceae,12258,
+12350,Total Rosaceae,12286,
+12267,Salicaceae,12258,"hydrological, liquidPhase, surface water"
+12321,Populus,12267,
+12322,Salix,12267,
+12273,Sapindaceae,12258,"hydrological, liquidPhase, surface water"
+12335,Acer,12273,
+12336,Aesculus,12273,
+12280,Taxaceae,12258,"hydrological, liquidPhase, surface water, lake"
+12343,Taxus,12280,
+12272,Ulmaceae,12258,"hydrological, liquidPhase, surface water"
+12334,Ulmus,12272,
+12289,Umbelliferae,12258,
+12353,Total Umbelliferae,12289,
+12263,Urticaceae,12258,"hydrological, aquifer, groundwater, well"
+12309,Parietaria,12263,
+12310,Urtica,12263,
+12300,Total pollen,12257,
+10016,Clouds,10000,
+179,Cloud amount,10016,\Atmosphere\Clouds\Cloud amount
+180,Cloud cover,10016,\Atmosphere\Clouds\Cloud cover
+181,Cloud drop effective radius,10016,\Atmosphere\Clouds\Cloud drop effective radius
+182,Cloud hydrometeor concentration,10016,\Atmosphere\Clouds\Cloud hydrometeor concentration
+12442,Cloud phase,10016,
+183,Effective radius of cloud hydrometeors,10016,\Atmosphere\Clouds\Effective radius of cloud hydrometeors
+10017,Ice,10016,
+327,Cloud ice,10017,\Atmosphere\Clouds\Ice\Cloud ice
+329,Cloud ice effective radius,10017,\Atmosphere\Clouds\Ice\Cloud ice effective radius
+330,Freezing level height in clouds,10017,\Atmosphere\Clouds\Ice\Freezing level height in clouds
+331,Icing potential,10017,\Atmosphere\Clouds\Ice\Icing potential
+10018,Liquid water,10016,
+373,Cloud liquid water (CLW),10018,\Atmosphere\Clouds\Liquid water\Cloud liquid water (CLW)
+186,Melting layer depth in clouds,10016,\Atmosphere\Clouds\Melting layer depth in clouds
+10019,Optical properties,10016,
+506,Cloud optical depth,10019,\Atmosphere\Clouds\Optical properties\Cloud optical depth
+507,Optical depth of fog,10019,\Atmosphere\Clouds\Optical properties\Optical depth of fog
+508,Optical depth within each layer,10019,\Atmosphere\Clouds\Optical properties\Optical depth within each cloud layer
+509,Short-wave cloud reflectance,10019,\Atmosphere\Clouds\Optical properties\Short-wave cloud reflectance
+188,PSC occurrence,10016,\Atmosphere\Clouds\PSC occurrence
+10020,Position,10016,
+531,Height of cloud base,10020,\Atmosphere\Clouds\Position\Cloud base height
+532,Height of cloud top,10020,\Atmosphere\Clouds\Position\Cloud Top Height
+533,Height of inversion,10020,\Atmosphere\Clouds\Position\Height of inversion
+10021,Type,10016,
+550,Type of cloud,10021,\Atmosphere\Clouds\Type\Type of cloud
+551,Type of high clouds,10021,\Atmosphere\Clouds\Type\Type of high clouds
+552,Type of low clouds,10021,\Atmosphere\Clouds\Type\Type of low clouds
+553,Type of middle clouds,10021,\Atmosphere\Clouds\Type\Type of middle clouds
+10022,Dynamics,10000,
+12441,Mixed layer height,10022,
+248,"Transport calculations (e.g., trajectories)",10022,"\Atmosphere\Dynamics\Transport calculations (e.g., trajectories)"
+249,Turbulence,10022,\Atmosphere\Dynamics\Turbulence
+250,Turbulence type (low levels and wake vortex),10022,\Atmosphere\Dynamics\Turbulence type (low levels and wake vortex)
+12003,Gas phase,10000,
+12412,C10H16 (3-carene),12003,
+12411,C10H16 (D-limonene),12003,
+12407,C10H16 (alpha-pinene),12003,
+12408,C10H16 (beta-pinene),12003,
+12410,C10H16 (camphene),12003,
+12409,C10H16 (myrcene),12003,
+12406,C10H16 (tricyclene),12003,
+12393,"C2H2Cl2 ((E)-1,2-dichloroethene, trans-1,2-dichloroethene)",12003,
+12392,"C2H2Cl2 ((Z)-1,2-dichloroethene, cis-1,2-dichloroethene)",12003,
+12391,"C2H2Cl2 (1,1-dichloroethene)",12003,
+12394,"C2H2Cl2 (1,2-dichloroethene)",12003,
+12413,C2H2O2 (glyoxal),12003,
+12395,"C2H4Cl2 (1,1-dichloroethane)",12003,
+12396,"C2H4Cl2 (1,2-dichloroethane)",12003,
+12415,C2H4O2 (glycolaldehyde),12003,
+12414,C2H4O2 (methyl formate),12003,
+12379,C2H5NO3 (ethyl nitrate),12003,
+12375,"C3H3N (2-propenenitrile, acrylonitrile)",12003,
+12376,C3H5N (propanenitrile),12003,
+12419,"C3H6O2 (1,3-dioxolane)",12003,
+12417,C3H6O2 (ethyl formate),12003,
+12418,C3H6O2 (hydroxyacetone),12003,
+12416,C3H6O2 (methyl acetate),12003,
+12380,C3H7NO3 (isopropyl nitrate),12003,
+12370,C3H8O (1-propanol),12003,
+12371,C3H8O (2-propanol),12003,
+12372,C4H4O (furan),12003,
+12377,"C4H5N (2-methyl-2-propenenitrile, methylacrylonitrile)",12003,
+12388,"C4H6O ((E)-crotonaldehyde, trans-2-butenal)",12003,
+12389,"C4H6O ((Z)-crotonaldehyde, cis-2-butenal)",12003,
+12390,"C4H6O (crotonaldehyde, 2-butenal)",12003,
+12420,C4H8O2 (ethyl acetate),12003,
+12421,C4H8O2 (methyl propionate),12003,
+12384,"C4H9NO3 (2-butyl nitrate, sec-butyl nitrate)",12003,
+12382,C4H9NO3 (isobutyl nitrate),12003,
+12381,C4H9NO3 (n-butyl nitrate),12003,
+12383,C4H9NO3 (t-butyl nitrate),12003,
+12385,C5H10O (2-methyl-3-buten-2-ol),12003,
+12402,C5H4O2 (3-furaldehyde),12003,
+12401,C5H4O2 (furfural),12003,
+12373,C5H6O (2-methylfuran),12003,
+12374,C5H6O (3-methylfuran),12003,
+12405,C6H5Cl (chlorobenzene),12003,
+12422,C8H10 (p-xylene),12003,
+12387,"C8H18 (2,2,4-trimethylpentane)",12003,
+12386,C8H18 (n-octane),12003,
+12404,C8H6 (ethynylbenzene),12003,
+12403,C8H8 (styrene),12003,
+12399,CH2ClI (chloroiodomethane),12003,
+12400,CH2I2 (diiodomethane),12003,
+12378,CH3NO3 (methyl nitrate),12003,
+12397,CHBr2Cl (dibromochloromethane),12003,
+12398,CHBrCl2 (bromodichloromethane),12003,
+10023,Greenhouse Gas,12003,
+10024,CFCs,10023,
+589,"C2Cl2F4 (1,2-dichlorotetrafluoroethane, CFC-114)",10024,"\Atmosphere\Gas\Greenhouse Gas\CFCs\C2Cl2F4 (1,2-dichlorotetrafluoroethane, CFC-114)"
+590,"C2Cl3F3 (1,1,2-trichloro-1,2,2-trifluoroethane, CFC-113)",10024,"\Atmosphere\Gas\Greenhouse Gas\CFCs\C2Cl3F3 (1,1,2-trichloro-1,2,2-trifluoroethane, CFC-113)"
+591,"C2ClF5 (1-chloro-1,1,2,2,2-pentafluoroethane, CFC-115)",10024,"\Atmosphere\Gas\Greenhouse Gas\CFCs\C2ClF5 (1-chloro-1,1,2,2,2-pentafluoroethane, CFC-115)"
+592,"CCl2F2 (dichlorodifluoromethane, CFC-12)",10024,"\Atmosphere\Gas\Greenhouse Gas\CFCs\CCl2F2 (dichlorodifluoromethane, CFC-12)"
+593,"CCl3F (trichlorofluoromethane, CFC-11)",10024,"\Atmosphere\Gas\Greenhouse Gas\CFCs\CCl3F (trichlorofluoromethane, CFC-11)"
+12366,"CClF3 (chlorotrifluoromethane, CFC-13)",10024,
+12016,"Cl3CCF3 (1,1,1-trichloro-2,2,2-trifluoroethane, CFC-113a)",10024,"Atmosphere\Gas\Greenhouse Gas\CFCs\Cl3CCF3 (1,1,1-trichloro-2,2,2-trifluoroethane, CFC-113a)"
+12365,"CH3D (monodeuterated methane, methane-d1)",10023,
+192,CH4,10023,\Atmosphere\Gas\Greenhouse Gas\CH4 (methane)
+193,CH4 [C-13],10023,"\Atmosphere\Gas\Greenhouse Gas\CH4 (methane, C-13)"
+194,CO2,10023,\Atmosphere\Gas\Greenhouse Gas\CO2 (carbon dioxide)
+195,CO2 [C-13],10023,"\Atmosphere\Gas\Greenhouse Gas\CO2 (carbon dioxide, C-13)"
+196,CO2 [O-18],10023,\Atmosphere\Gas\Greenhouse Gas\CO2 [O-18]
+10027,HCFCs,10023,
+12518,"C2H2Cl2F2 (1,2-dichloro-1,1-difluoroethane, HCFC-132b)",10027,
+12519,"C2H2ClF3 (2-chloro-1,1,1-trifluoroethane, HCFC-133a)",10027,
+534,"C2H3Cl2F (1,1-dichloro-1-fluoroethane, HCFC-141b)",10027,"\Atmosphere\Gas\Greenhouse Gas\HCFCs\C2H3Cl2F (1,1-dichloro-1-fluoroethane, HCFC-141b)"
+12019,"C2H3Cl2F (1,1-dichloro-2-fluoroethane, HCFC-141a)",10027,"Atmosphere\Gas\Greenhouse Gas\HCFCs\C2H3Cl2F (1,1-dichloro-2-fluoroethane, HCFC-141a)"
+535,"C2H3ClF2 (1-chloro-1,1-difluoroethane, HCFC-142b)",10027,"\Atmosphere\Gas\Greenhouse Gas\HCFCs\C2H3ClF2 (1-chloro-1,1-difluoroethane, HCFC-142b)"
+536,"C2H3F3 (1,1,1-trifluoroethane, HCFC-143a)",10027,"\Atmosphere\Gas\Greenhouse Gas\HFCs\C2H3F3 (1,1,1-trifluoroethane, HFC-143a)"
+12367,"C2HClF4 (1-chloro-1,2,2,2-tetrafluoroethane, HCFC-124)",10027,
+537,"CHClF2 (chlorodifluoromethane, HCFC-22)",10027,"\Atmosphere\Gas\Greenhouse Gas\HCFCs\CHClF2 (chlorodifluoromethane, HCFC-22)"
+10028,HFCs,10023,
+554,"C2H2F4 (1,1,1,2-tetrafluoroethane, HFC-134a)",10028,"\Atmosphere\Gas\Greenhouse Gas\HFCs\C2H2F4 (1,1,1,2-tetrafluoroethane, HFC-134a)"
+555,"C2H4F2 (1,1-difluoroethane, HFC-152a)",10028,"\Atmosphere\Gas\Greenhouse Gas\HFCs\C2H4F2 (1,1-difluoroethane, HFC-152a)"
+556,"C2HF5 (pentafluoroethane, HFC-125)",10028,"\Atmosphere\Gas\Greenhouse Gas\HFCs\C2HF5 (pentafluoroethane, HFC-125)"
+557,"C3H2F6 (1,1,1,2,3,3-hexafluoropropane, HFC-236fa)",10028,"gas phase, greenhouse gas, HFC"
+12520,"C3H2F6 (1,1,1,3,3,3-hexafluoropropane, HFC-236fa)",10028,
+558,"C3H3F5 (1,1,1,3,3-Pentafluoropropane, HFC-245fa)",10028,"\Atmosphere\Gas\Greenhouse Gas\HFCs\C3H3F5 (1,1,1,3,3-Pentafluoropropane, HFC-245fa)"
+559,"C3HF7 (1,1,1,2,3,3,3-Heptafluoropropane, HFC-227ea)",10028,"\Atmosphere\Gas\Greenhouse Gas\HFCs\C3HF7 (1,1,1,2,3,3,3-Heptafluoropropane, HFC-227ea)"
+560,"C4H5F5 (1,1,1,3,3-pentafluorobutane, HFC-365mfc)",10028,"\Atmosphere\Gas\Greenhouse Gas\HFCs\C4H5F5 (1,1,1,3,3-pentafluorobutane, HFC-365mfc)"
+12368,"C5H2F10 (1,1,1,2,2,3,4,5,5,5-decafluoropentane, HFC-43-10-mee)",10028,
+561,"CH2F2 (difluoromethane, HFC-32)",10028,"\Atmosphere\Gas\Greenhouse Gas\HFCs\CH2F2 (difluoromethane, HFC-32)"
+562,"CHF3 (trifluoromethane, HFC-23)",10028,"\Atmosphere\Gas\Greenhouse Gas\HFCs\CHF3 (trifluoromethane, HFC-23)"
+10025,Halocarbons,10023,
+594,CCl4 (carbon tetrachloride),10025,"\Atmosphere\Gas\Greenhouse Gas\Halocarbons\CCl4 (tetrachloromethane, carbon tetrachloride)"
+595,"CH3CCl3 (1,1,1-trichloroethane)",10025,"\Atmosphere\Gas\Greenhouse Gas\Halocarbons\CH3CCl3 (1,1,1-trichloroethane, methyl chloroform)"
+10026,Halon,10023,
+12018,"C2Br2F4 (1,2-dibromo-1,1,2,2-tetrafluoroethane, Halon 2402)",10026,"Atmosphere\Gas\Greenhouse Gas\Halon\C2Br2F4 (1,2-dibromo-1,1,2,2-tetrafluoroethane, Halon 2402)"
+12017,"CBr2F2 (dibromodifluoromethane, Halon 1202)",10026,"Atmosphere\Gas\Greenhouse Gas\Halon\CBr2F2 (dibromodifluoromethane, Halon 1202)"
+332,CBrClF2 (Halon 1211),10026,\Atmosphere\Gas\Greenhouse Gas\Halon\CBrClF2 (Halon 1211)
+333,"CBrF3 (bromotrifluoromethane, Halon 1301)",10026,"\Atmosphere\Gas\Greenhouse Gas\Halon\CBrF3 (bromotrifluoromethane, Halon 1301)"
+201,N2O,10023,\Atmosphere\Gas\Greenhouse Gas\N2O (nitrous oxide)
+12364,NF3 (nitrogen trifluoride),10023,
+10029,PFCs,10023,
+419,"C2F6 (hexafluoroethane, PFC-116)",10029,"\Atmosphere\Gas\Greenhouse Gas\PFCs\C2F6 (hexafluoroethane, PFC-116)"
+420,"C3F8 (octafluoropropane, PFC-218)",10029,"\Atmosphere\Gas\Greenhouse Gas\PFCs\C3F8 (octafluoropropane, PFC-218)"
+12369,"C4F8 (octafluorocyclobutane, PFC-318)",10029,
+421,"CF4 (tetrafluoromethane, carbon tetrafluoride, perfluoromethane, PFC-14)",10029,"\Atmosphere\Gas\Greenhouse Gas\PFCs\CF4 (tetrafluoromethane, carbon tetrafluoride, perfluoromethane, PFC-14)"
+203,SF6,10023,\Atmosphere\Gas\Greenhouse Gas\SF6 (sulfur hexafluoride)
+204,SO2F2 (sulphuryl fluoride),10023,\Atmosphere\Gas\Greenhouse Gas\SO2F2 (sulfuryl fluoride)
+12299,O2/N2 ratio,12003,
+10033,Other Gas,12003,
+205,H2,10033,\Atmosphere\Gas\Other Gas\H2 (hydrogen molecule)
+206,H2O (as a chemical species),10033,\Atmosphere\Gas\Other Gas\H2O (as a chemical species)
+207,HDO (as a chemical species),10033,\Atmosphere\Gas\Other Gas\HDO (as a chemical species)
+10034,Ozone,12003,
+262,Surface ozone,10034,
+263,Total column ozone,10034,
+264,Vertical ozone profile,10034,
+10047,Reactive Gas,12003,
+274,BrO (bromine monoxide),10047,\Atmosphere\Gas\Reactive Gas\BrO (bromine monoxide)
+275,C2Cl4 (tetrachloroethene),10047,\Atmosphere\Gas\Reactive Gas\C2Cl4 (tetrachloroethene)
+276,C2HCl3 (trichloroethene),10047,\Atmosphere\Gas\Reactive Gas\C2HCl3 (trichloroethene)
+277,CH2Br2 (dibromomethane),10047,\Atmosphere\Gas\Reactive Gas\CH2Br2 (dibromomethane)
+278,CH2Cl2 (dichloromethane),10047,\Atmosphere\Gas\Reactive Gas\CH2Cl2 (dichloromethane)
+279,CH3Br (methylbromide),10047,\Atmosphere\Gas\Reactive Gas\CH3Br (bromomethane)
+280,CH3Cl (methylchloride),10047,\Atmosphere\Gas\Reactive Gas\CH3Cl (chloromethane)
+281,CH3I (methyliodide),10047,\Atmosphere\Gas\Reactive Gas\CH3I (iodomethane)
+282,CHBr3 (bromoform),10047,\Atmosphere\Gas\Reactive Gas\CHBr3 (bromoform)
+283,CHCl3 (chloroform),10047,"\Atmosphere\Gas\Reactive Gas\CHCl3 (trichloromethane, chloroform)"
+284,CO,10047,\Atmosphere\Gas\Reactive Gas\CO
+285,"COF2 (difluoromethanal, carbonyl fluoride)",10047,"\Atmosphere\Gas\Reactive Gas\COF2 (difluoromethanal, carbonyl fluoride)"
+286,ClO (chlorine monoxide),10047,\Atmosphere\Gas\Reactive Gas\ClO (chlorine monoxide)
+287,H2O2 (hydrogen peroxide),10047,\Atmosphere\Gas\Reactive Gas\H2O2 (hydrogen peroxide)
+288,HCl (hydrochloric acid),10047,\Atmosphere\Gas\Reactive Gas\HCl (hydrochloric acid)
+289,HF (hydrofluoric acid),10047,\Atmosphere\Gas\Reactive Gas\HF (hydrofluoric acid)
+10048,Nitrogen containing compounds,10047,
+390,Ammonia (NH3),10048,\Atmosphere\Gas\Reactive Gas\Nitrogen containing compounds\Ammonia (NH3)
+391,"C2H3O5N (peroxyacetylnitrate, PAN)",10048,"\Atmosphere\Gas\Reactive Gas\Nitrogen containing compounds\C2H3O5N (peroxyacetylnitrate, PAN)"
+392,ClONO2 (chlorine nitrate),10048,\Atmosphere\Gas\Reactive Gas\Nitrogen containing compounds\ClONO2 (chlorine nitrate)
+393,"HCN (formonitrile, hydrogen cyanide)",10048,"\Atmosphere\Gas\Reactive Gas\Nitrogen containing compounds\HCN (formonitrile, hydrogen cyanide)"
+394,HNO3 (nitric acid),10048,\Atmosphere\Gas\Reactive Gas\Nitrogen containing compounds\HNO3 (nitric acid)
+395,NO,10048,\Atmosphere\Gas\Reactive Gas\Nitrogen containing compounds\NO (nitrogen monoxide)
+396,NO2,10048,\Atmosphere\Gas\Reactive Gas\Nitrogen containing compounds\NO2 (nitrogen dioxide)
+397,NOx,10048,\Atmosphere\Gas\Reactive Gas\Nitrogen containing compounds\NOx
+398,NOy,10048,\Atmosphere\Gas\Reactive Gas\Nitrogen containing compounds\NOy
+291,ROOH,10047,\Atmosphere\Gas\Reactive Gas\ROOH
+10049,Sulfur containing compounds,10047,
+428,"COS (OCS, carbon oxide sulfide, carbonyl sulfide)",10049,"\Atmosphere\Gas\Reactive Gas\Sulfur containing compounds\COS (OCS, carbon oxide sulfide, carbonyl sulfide)"
+429,CS2 (Carbon disulfide),10049,\Atmosphere\Gas\Reactive Gas\Sulfur containing compounds\CS2 (Carbon disulfide)
+430,SO2,10049,\Atmosphere\Gas\Reactive Gas\Sulfur containing compounds\SO2
+10050,VOC,10047,
+434,"C2H2 (ethyne, acetylene)",10050,"\Atmosphere\Gas\Reactive Gas\VOC\C2H2 (ethyne, acetylene)"
+435,"C2H2O2 (oxaldehyde, ethanedial)",10050,"\Atmosphere\Gas\Reactive Gas\VOC\C2H2O2 (oxaldehyde, ethanedial)"
+436,C2H4 (ethene),10050,\Atmosphere\Gas\Reactive Gas\VOC\C2H4 (ethene)
+437,C2H6 (ethane),10050,\Atmosphere\Gas\Reactive Gas\VOC\C2H6 (ethane)
+438,"C2H6S (dimethylsulfide, DMS)",10050,"\Atmosphere\Gas\Reactive Gas\VOC\C2H6S (dimethylsulfide, DMS)"
+439,C3H4 (propyne),10050,\Atmosphere\Gas\Reactive Gas\VOC\C3H4 (propyne)
+440,"C3H4O (prop-2-enal, acrolein)",10050,"\Atmosphere\Gas\Reactive Gas\VOC\C3H4O (prop-2-enal, acrolein)"
+441,"C3H4O2 (2-oxopropanal, methylglyoxal)",10050,"\Atmosphere\Gas\Reactive Gas\VOC\C3H4O2 (2-oxopropanal, methylglyoxal)"
+442,C3H6 (propene),10050,\Atmosphere\Gas\Reactive Gas\VOC\C3H6 (propene)
+443,"C3H6O (acetone, propanone)",10050,"\Atmosphere\Gas\Reactive Gas\VOC\C3H6O (acetone, propanone)"
+444,C3H6O (propanal),10050,\Atmosphere\Gas\Reactive Gas\VOC\C3H6O (propanal)
+445,C3H8 (propane),10050,\Atmosphere\Gas\Reactive Gas\VOC\C3H8 (propane)
+446,"C4H6 (1,3-butadiene, butadiene)",10050,"\Atmosphere\Gas\Reactive Gas\VOC\C4H6 (1,3-butadiene, butadiene)"
+447,"C4H6O (2-methylprop-2-enal, methacrolein)",10050,"\Atmosphere\Gas\Reactive Gas\VOC\C4H6O (2-methylprop-2-enal, methacrolein)"
+448,"C4H6O (but-3-en-2-one, methylvinylketone)",10050,"\Atmosphere\Gas\Reactive Gas\VOC\C4H6O (but-3-en-2-one, methylvinylketone)"
+449,C4H8 (1-butene),10050,\Atmosphere\Gas\Reactive Gas\VOC\C4H8 (1-butene)
+450,C4H8 (sum of butenes),10050,\Atmosphere\Gas\Reactive Gas\VOC\C4H8 (sum of butenes)
+451,"C4H8O (butan-2-one, methylethylketone)",10050,"\Atmosphere\Gas\Reactive Gas\VOC\C4H8O (butan-2-one, methylethylketone)"
+452,C4H8O (butanal isomers),10050,\Atmosphere\Gas\Reactive Gas\VOC\C4H8O (butanal isomers)
+453,C5H10 (1-pentene),10050,\Atmosphere\Gas\Reactive Gas\VOC\C5H10 (1-pentene)
+454,C5H10 (2-methyl-1-butene),10050,\Atmosphere\Gas\Reactive Gas\VOC\C5H10 (2-methyl-1-butene)
+455,C5H10 (2-methyl-2-butene),10050,\Atmosphere\Gas\Reactive Gas\VOC\C5H10 (2-methyl-2-butene)
+456,C5H10 (3-methyl-1-butene),10050,\Atmosphere\Gas\Reactive Gas\VOC\C5H10 (3-methyl-1-butene)
+457,C5H10 (cyclopentane),10050,\Atmosphere\Gas\Reactive Gas\VOC\C5H10 (cyclopentane)
+458,C5H10 (sum of 1-pentene & 2-methyl-2-butene),10050,\Atmosphere\Gas\Reactive Gas\VOC\C5H10 (sum of 1-pentene and 2-methyl-2-butene)
+459,C5H10 (sum of pentenes),10050,\Atmosphere\Gas\Reactive Gas\VOC\C5H10 (sum of pentenes)
+460,"C5H10O (pentanal, valeraldehyde)",10050,"\Atmosphere\Gas\Reactive Gas\VOC\C5H10O (pentanal, valeraldehyde)"
+461,"C5H12 & C4H8 (sum of 2,2-dimethylpropane & c-2-butene)",10050,"\Atmosphere\Gas\Reactive Gas\VOC\C5H12 & C4H8 (sum of 2,2-dimethylpropane & c-2-butene)"
+462,"C5H12 (2,2-dimethylpropane)",10050,"\Atmosphere\Gas\Reactive Gas\VOC\C5H12 (2,2-dimethylpropane)"
+463,"C5H14 (2,3-dimethylbutane)",10050,"\Atmosphere\Gas\Reactive Gas\VOC\C5H14 (2,3-dimethylbutane)"
+464,"C5H8 (2-methyl-1,3-butadiene, isoprene)",10050,"\Atmosphere\Gas\Reactive Gas\VOC\C5H8 (2-methyl-1,3-butadiene, isoprene)"
+465,C5H8 (cyclopentene),10050,\Atmosphere\Gas\Reactive Gas\VOC\C5H8 (cyclopentene)
+466,"C5Hn (n={10, 8}; sum of 3-methyl-1-butene & cyclopentene)",10050,"\Atmosphere\Gas\Reactive Gas\VOC\C5Hn, n=10 (sum of 3-methyl-1-butene and cyclopentene)"
+467,"C5Hn (n={12, 10}; sum of n-pentane & cyclopentane)",10050,"\Atmosphere\Gas\Reactive Gas\VOC\C5Hn (n={12, 10}; sum of n-pentane and cyclopentane)"
+468,C6H12 (cyclohexane),10050,\Atmosphere\Gas\Reactive Gas\VOC\C6H12 (cyclohexane)
+469,C6H12 (methylcyclopentane),10050,\Atmosphere\Gas\Reactive Gas\VOC\C6H12 (methylcyclopentane)
+470,C6H12O (hexanal isomers),10050,\Atmosphere\Gas\Reactive Gas\VOC\C6H12O (hexanal isomers)
+471,"C6H14 (2,2-dimethylbutane)",10050,"\Atmosphere\Gas\Reactive Gas\VOC\C6H14 (2,2-dimethylbutane)"
+472,C6H14 (2-methylpentane),10050,\Atmosphere\Gas\Reactive Gas\VOC\C6H14 (2-methylpentane)
+473,C6H14 (3-methylpentane),10050,\Atmosphere\Gas\Reactive Gas\VOC\C6H14 (3-methylpentane)
+474,C6H14 (n-hexane),10050,\Atmosphere\Gas\Reactive Gas\VOC\C6H14 (n-hexane)
+475,C6H14 (sum of methylpentanes),10050,\Atmosphere\Gas\Reactive Gas\VOC\C6H14 (sum of methylpentanes)
+476,C6H6 (benzene),10050,\Atmosphere\Gas\Reactive Gas\VOC\C6H6 (benzene)
+478,"C6Hn (n={14, 12}; sum of 2,2-dimethylbutane & methylcyclopentane",10050,"\Atmosphere\Gas\Reactive Gas\VOC\C6Hn (n={14, 12}; sum of 2,2-dimethylbutane and methylcyclopentane"
+479,"C6Hn (n={14, 12}; sum of 2,3-dimethylbutane & methylcyclopentane",10050,"\Atmosphere\Gas\Reactive Gas\VOC\C6Hn (n={14, 12}; sum of 2,3-dimethylbutane and methylcyclopentane"
+477,"C6Hn (n={14, 12}; sum of 3-methylpentane & cyclohexane)",10050,"\Atmosphere\Gas\Reactive Gas\VOC\C6Hn (n={14, 12}; sum of 3-methylpentane and cyclohexane)"
+480,C7H16 (sum of methylhexanes),10050,\Atmosphere\Gas\Reactive Gas\VOC\C7H16 (sum of methylhexanes)
+481,C7H6O (benzene carbaldehyde),10050,\Atmosphere\Gas\Reactive Gas\VOC\C7H6O (benzene carbaldehyde)
+482,C7H8 (toluene),10050,\Atmosphere\Gas\Reactive Gas\VOC\C7H8 (toluene)
+483,C8H10 (ethylbenzene),10050,\Atmosphere\Gas\Reactive Gas\VOC\C8H10 (ethylbenzene)
+484,C8H10 (m-xylene),10050,\Atmosphere\Gas\Reactive Gas\VOC\C8H10 (m-xylene)
+485,C8H10 (o-xylene),10050,\Atmosphere\Gas\Reactive Gas\VOC\C8H10 (o-xylene)
+486,"C8H10 (p,m-xylene)",10050,"\Atmosphere\Gas\Reactive Gas\VOC\C8H10 (Sum of p-xylene and m-xylene, 1,3- and 1,4-dimethylbenzene)"
+487,"C9H12 (1,2,4-trimethylbenzene)",10050,"\Atmosphere\Gas\Reactive Gas\VOC\C9H12 (1,2,4-trimethylbenzene)"
+488,"C9H12 (1,3,5-trimethylbenzene)",10050,"\Atmosphere\Gas\Reactive Gas\VOC\C9H12 (1,3,5-trimethylbenzene)"
+489,CH2O (formaldehyde),10050,"\Atmosphere\Gas\Reactive Gas\VOC\CH2O (methanal, formaldehyde)"
+490,CH3CH2OH (ethanol),10050,\Atmosphere\Gas\Reactive Gas\VOC\CH3CH2OH (ethanol)
+491,"CH3CHO (acetaldehyde, ethanal)",10050,"\Atmosphere\Gas\Reactive Gas\VOC\CH3CHO (acetaldehyde, ethanal)"
+492,CH3CN (acetonitrile),10050,\Atmosphere\Gas\Reactive Gas\VOC\CH3CN (acetonitrile)
+493,CH3OH (methanol),10050,\Atmosphere\Gas\Reactive Gas\VOC\CH3OH (methanol)
+494,NMHC,10050,\Atmosphere\Gas\Reactive Gas\VOC\NMHC
+495,c-C4H8 (cis-2-butene),10050,\Atmosphere\Gas\Reactive Gas\VOC\c-C4H8 (cis-2-butene)
+496,c-C5H10 (cis-2-pentene),10050,\Atmosphere\Gas\Reactive Gas\VOC\c-C5H10 (cis-2-pentene)
+497,"i-C4H10 (2-methylpropane, iso-butane)",10050,"\Atmosphere\Gas\Reactive Gas\VOC\i-C4H10 (2-methylpropane, iso-butane)"
+498,"i-C4H8 (2-methylpropene, iso-butene)",10050,"\Atmosphere\Gas\Reactive Gas\VOC\i-C4H8 (2-methylpropene, iso-butene)"
+499,"i-C5H12 (2-methylbutane, iso-pentane)",10050,"\Atmosphere\Gas\Reactive Gas\VOC\i-C5H12 (2-methylbutane, iso-pentane)"
+500,"i-C7H16 (2-methylhexane, isoheptane)",10050,"\Atmosphere\Gas\Reactive Gas\VOC\i-C7H16 (2-methylhexane, isoheptane)"
+501,n-C4H10 (n-butane),10050,\Atmosphere\Gas\Reactive Gas\VOC\n-C4H10 (n-butane)
+502,n-C5H12 (n-pentane),10050,\Atmosphere\Gas\Reactive Gas\VOC\n-C5H12 (n-pentane)
+503,n-C7H16 (n-heptane),10050,\Atmosphere\Gas\Reactive Gas\VOC\n-C7H16 (n-heptane)
+504,t-C4H8 (trans-2-butene),10050,\Atmosphere\Gas\Reactive Gas\VOC\t-C4H8 (trans-2-butene)
+505,t-C5H10 (trans-2-pentene),10050,\Atmosphere\Gas\Reactive Gas\VOC\t-C5H10 (trans-2-pentene)
+12443,Height of the top of the PBL,10000,
+10030,Humidity,10000,
+251,Humidity  (at specified distance from reference surface),10030,
+252,Integrated water vapour,10030,\Atmosphere\Humidity\Integrated water vapour
+253,Mass mixing ratio,10030,\Atmosphere\Humidity\Mass mixing ratio
+254,Object wetness duration,10030,\Atmosphere\Humidity\Object wetness duration
+255,Water vapour pressure,10030,\Atmosphere\Humidity\Water vapour pressure
+256,Watervapor profile,10030,
+44,Integrated air samples,10000,\Atmosphere\Integrated air samples
+10031,Lightning,10000,
+12002,Lightning density cloud-to-ground,10031,\Atmosphere\Lightning\Lightning density cloud-to-ground
+257,Lightning discharge energy,10031,\Atmosphere\Lightning\Lightning discharge energy
+258,Lightning discharge polarity,10031,\Atmosphere\Lightning\Lightning discharge polarity
+259,Lightning discharge rates,10031,\Atmosphere\Lightning\Lightning discharge rates
+260,"Lightning discharge type (cloud to cloud, cloud to surface)",10031,"\Atmosphere\Lightning\Lightning discharge type (cloud to cloud, cloud to surface)"
+10032,Position,10031,
+431,Lightning detection (time and location),10032,\Atmosphere\Lightning\Position\Lightning detection (time and location)
+432,Lightning direction from station,10032,\Atmosphere\Lightning\Position\Lightning direction from station
+433,Lightning distance from station,10032,\Atmosphere\Lightning\Position\Lightning distance from station
+12001,Total lightning density,10031,\Atmosphere\Lightning\Total lightning density
+10036,POPs,10000,
+10037,PAH,10036,
+334,"C13H10 (9H-fluorene, fluorene), in air",10037,"\Atmosphere\POPs\PAH\C13H10 (9H-fluorene, fluorene), in air"
+335,"C14H10 (anthracene), PM10",10037,"\Atmosphere\POPs\PAH\C14H10 (anthracene), PM10"
+336,"C14H10 (anthracene), in aerosol",10037,"\Atmosphere\POPs\PAH\C14H10 (anthracene), in aerosol"
+338,"C14H10 (anthracene), in air",10037,"\Atmosphere\POPs\PAH\C14H10 (anthracene), in air"
+337,"C14H10 (anthracene), in air and aerosol",10037,"\Atmosphere\POPs\PAH\C14H10 (anthracene), in air and aerosol"
+339,"C14H10 (phenanthrene), PM10",10037,"\Atmosphere\POPs\PAH\C14H10 (phenanthrene), PM10"
+340,"C14H10 (phenanthrene), in aerosol",10037,"\Atmosphere\POPs\PAH\C14H10 (phenanthrene), in aerosol"
+341,"C14H10 (phenanthrene), in air",10037,"\Atmosphere\POPs\PAH\C14H10 (phenanthrene), in air"
+342,"C14H10 (phenanthrene), in air and aerosol",10037,"\Atmosphere\POPs\PAH\C14H10 (phenanthrene), in air and aerosol"
+344,"C14H10 (phenanthrene), in total precipitation",10037,"\Atmosphere\POPs\PAH\C14H10 (phenanthrene), in total precipitation"
+343,"C14H10 (phenanthrene), in wet deposition",10037,"\Atmosphere\POPs\PAH\C14H10 (phenanthrene), in wet deposition"
+345,"C16H10 (pyrene), in air and aerosol",10037,"\Atmosphere\POPs\PAH\C16H10 (pyrene), in air and aerosol"
+346,"C18H12 (Benz(a)anthracene), PM10",10037,"\Atmosphere\POPs\PAH\C18H12 (Benz(a)anthracene), PM10"
+347,"C18H12 (Benz(a)anthracene), in aerosol",10037,"\Atmosphere\POPs\PAH\C18H12 (Benz(a)anthracene), in aerosol"
+348,"C18H12 (Benz(a)anthracene), in air",10037,"\Atmosphere\POPs\PAH\C18H12 (Benz(a)anthracene), in air"
+349,"C18H12 (Benz(a)anthracene), in air and aerosol",10037,"\Atmosphere\POPs\PAH\C18H12 (Benz(a)anthracene), in air and aerosol"
+350,"C18H12 (Benz(a)anthracene), in precipitation",10037,"\Atmosphere\POPs\PAH\C18H12 (Benz(a)anthracene), in precipitation"
+351,"C18H12 (Benz(a)anthracene), in total precipitation",10037,"\Atmosphere\POPs\PAH\C18H12 (Benz(a)anthracene), in total precipitation"
+10038,POP,10036,
+375,"C12H8Cl6 (aldrin), in aerosol",10038,"\Atmosphere\POPs\POP\C12H8Cl6 (aldrin), in aerosol"
+376,"C12H8Cl6 (aldrin), in air",10038,"\Atmosphere\POPs\POP\C12H8Cl6 (aldrin), in air"
+377,"C12H8Cl6 (aldrin), in air and aerosol",10038,"\Atmosphere\POPs\POP\C12H8Cl6 (aldrin), in air and aerosol"
+378,"C12H8Cl6 (aldrin), in total precipitation",10038,"\Atmosphere\POPs\POP\C12H8Cl6 (aldrin), in total precipitation"
+379,"C12H8Cl6 (aldrin), in wet precipitation",10038,"\Atmosphere\POPs\POP\C12H8Cl6 (aldrin), in wet precipitation"
+380,"C6Cl6 (hexachlorobenzene, HCB), in air",10038,"\Atmosphere\POPs\POP\C6Cl6 (hexachlorobenzene, HCB), in air"
+381,"C6H6Cl6 (1,2,3,4,5,6-hexachlorocyclohexane, alpha-lindane, alpha-HCH), in aerosol",10038,"\Atmosphere\POPs\POP\C6H6Cl6 (1,2,3,4,5,6-hexachlorocyclohexane, alpha-lindane, alpha-HCH), in aerosol"
+382,"C6H6Cl6 (1,2,3,4,5,6-hexachlorocyclohexane, alpha-lindane, alpha-HCH), in air",10038,"\Atmosphere\POPs\POP\C6H6Cl6 (1,2,3,4,5,6-hexachlorocyclohexane, alpha-lindane, alpha-HCH), in air"
+383,"C6H6Cl6 (1,2,3,4,5,6-hexachlorocyclohexane, alpha-lindane, alpha-HCH), in wet precipitation",10038,"\Atmosphere\POPs\POP\C6H6Cl6 (1,2,3,4,5,6-hexachlorocyclohexane, alpha-lindane, alpha-HCH), in wet precipitation"
+384,"C6H6Cl6 (1,2,3,4,5,6-hexachlorocyclohexane, gamma-lindane, gamma-HCH), in air",10038,"\Atmosphere\POPs\POP\C6H6Cl6 (1,2,3,4,5,6-hexachlorocyclohexane, gamma-lindane, gamma-HCH), in air"
+385,"C6H6Cl6 (1,2,3,4,5,6-hexachlorocyclohexane, gamma-lindane, gamma-HCH), in wet precipitation",10038,"\Atmosphere\POPs\POP\C6H6Cl6 (1,2,3,4,5,6-hexachlorocyclohexane, gamma-lindane, gamma-HCH), in wet precipitation"
+10001,Particle phase,10000,
+12444,Aerosol type,10001,
+10002,Composition,10001,
+579,"Acidity-Alkalinity, total aerosol",10002,"\Atmosphere\Aerosol\Composition\Acidity-Alkalinity, total aerosol"
+10003,Inorganic anions,10002,
+614,"Chloride (Cl-), PM1",10003,"\Atmosphere\Aerosol\Composition\Inorganic anions\Chloride (Cl-), PM1"
+615,"Chloride (Cl-), PM10",10003,"\Atmosphere\Aerosol\Composition\Inorganic anions\Chloride (Cl-), PM10"
+616,"Chloride (Cl-), PM2.5",10003,"\Atmosphere\Aerosol\Composition\Inorganic anions\Chloride (Cl-), PM2.5"
+617,"Chloride (Cl-), total aerosol",10003,"\Atmosphere\Aerosol\Composition\Inorganic anions\Chloride (Cl-), total aerosol"
+618,"Fluoride (F-), total aerosol",10003,"\Atmosphere\Aerosol\Composition\Inorganic anions\Fluoride (F-), total aerosol"
+619,"Sulphate (SO4=), corrected",10003,"\Atmosphere\Aerosol\Composition\Inorganic anions\SO4= (sulfate), corrected"
+620,"Sulphate (SO4=), total",10003,"\Atmosphere\Aerosol\Composition\Inorganic anions\Sulfate (SO4=), total"
+621,"Sulphate (SO4=), total, PM10",10003,"\Atmosphere\Aerosol\Composition\Inorganic anions\Sulfate (SO4=), total, PM10"
+622,"Sulphate (SO4=), total, PM2.5",10003,"\Atmosphere\Aerosol\Composition\Inorganic anions\Sulfate (SO4=), total, PM2.5"
+10004,Inorganic carbonaceous,10002,
+623,"Elemental carbon (coarse), PM10",10004,"\Atmosphere\Aerosol\Composition\Inorganic carbonaceous\Elemental carbon, PM10"
+624,"Elemental carbon, PM1",10004,"\Atmosphere\Aerosol\Composition\Inorganic carbonaceous\Elemental carbon, PM1"
+625,"Elemental carbon, PM2.5",10004,"\Atmosphere\Aerosol\Composition\Inorganic carbonaceous\Elemental carbon, PM2.5"
+626,"Total carbon (coarse), PM10",10004,"\Atmosphere\Aerosol\Composition\Inorganic carbonaceous\Total carbon, PM10"
+10005,Inorganic cations,10002,
+632,"Calcium (Ca++), PM10",10005,"\Atmosphere\Aerosol\Composition\Inorganic cations\Calcium (Ca++), PM10"
+633,"Calcium (Ca++), PM2.5",10005,"\Atmosphere\Aerosol\Composition\Inorganic cations\Calcium (Ca++), PM2.5"
+634,"Calcium (Ca++), total aerosol",10005,"\Atmosphere\Aerosol\Composition\Inorganic cations\Calcium (Ca++), total aerosol"
+635,"Magnesium (Mg++), PM10",10005,"\Atmosphere\Aerosol\Composition\Inorganic cations\Magnesium (Mg++), PM10"
+636,"Magnesium (Mg++), PM2.5",10005,"\Atmosphere\Aerosol\Composition\Inorganic cations\Magnesium (Mg++), PM2.5"
+637,"Magnesium (Mg++), total aerosol",10005,"\Atmosphere\Aerosol\Composition\Inorganic cations\Magnesium (Mg++), total aerosol"
+638,"Potassium (K+), PM10",10005,"\Atmosphere\Aerosol\Composition\Inorganic cations\Potassium (K+), PM10"
+639,"Potassium (K+), PM2.5",10005,"\Atmosphere\Aerosol\Composition\Inorganic cations\Potassium (K+), PM2.5"
+640,"Potassium (K+), total aerosol",10005,"\Atmosphere\Aerosol\Composition\Inorganic cations\Potassium (K+), total aerosol"
+641,"Sodium (Na+), PM10",10005,"\Atmosphere\Aerosol\Composition\Inorganic cations\Sodium (Na+), PM10"
+642,"Sodium (Na+), PM2.5",10005,"\Atmosphere\Aerosol\Composition\Inorganic cations\Sodium (Na+), PM2.5"
+643,"Sodium (Na+), total aerosol",10005,"\Atmosphere\Aerosol\Composition\Inorganic cations\Sodium (Na+), total aerosol"
+10006,Inorganic nitrogen species,10002,
+644,"Ammonia (NH3), PM2.5",10006,"\Atmosphere\Aerosol\Composition\Inorganic nitrogen species\Ammonia (NH3), PM2.5"
+645,"Ammonium (NH4+), PM10",10006,"\Atmosphere\Aerosol\Composition\Inorganic nitrogen species\Ammonium (NH4+), PM10"
+646,"Ammonium (NH4+), PM2.5",10006,"\Atmosphere\Aerosol\Composition\Inorganic nitrogen species\Ammonium (NH4+), PM2.5"
+647,"Ammonium (NH4+), total aerosol",10006,"\Atmosphere\Aerosol\Composition\Inorganic nitrogen species\Ammonium (NH4+), total aerosol"
+649,"Ammonium nitrate (NH4NO3), PM1",10006,"\Atmosphere\Aerosol\Composition\Inorganic nitrogen species\Ammonium nitrate (NH4NO3), PM1"
+648,"Ammonium nitrate (NH4NO3), total aerosol",10006,"\Atmosphere\Aerosol\Composition\Inorganic nitrogen species\Ammonium nitrate (NH4NO3), total aerosol"
+650,"Nitrate (NO3-), PM10",10006,"\Atmosphere\Aerosol\Composition\Inorganic nitrogen species\Nitrate (NO3-), PM10"
+651,"Nitrate (NO3-), PM2.5",10006,"\Atmosphere\Aerosol\Composition\Inorganic nitrogen species\Nitrate (NO3-), PM2.5"
+652,"Nitrate (NO3-), total aerosol",10006,"\Atmosphere\Aerosol\Composition\Inorganic nitrogen species\Nitrate (NO3-), total aerosol"
+653,"Nitrite (NO2-), total aerosol",10006,"\Atmosphere\Aerosol\Composition\Inorganic nitrogen species\Nitrite (NO2-), total aerosol"
+654,"Sum of ammonia (NH3) and ammonium (NH4+), in air and aerosol",10006,"\Atmosphere\Aerosol\Composition\Inorganic nitrogen species\Sum of ammonia (NH3) and ammonium (NH4+), in air and aerosol"
+655,"Sum of nitric acid (HNO3) and nitrate (NO3-), in air and aerosol",10006,"\Atmosphere\Aerosol\Composition\Inorganic nitrogen species\Sum of nitric acid (HNO3) and nitrate (NO3-), in air and aerosol"
+10007,Major inorganic components,10002,
+656,Major chemical components (size fractionated),10007,\Atmosphere\Aerosol\Composition\Major inorganic components\Major chemical components (size fractionated)
+657,Major inorganic components (TSP),10007,\Atmosphere\Aerosol\Composition\Major inorganic components\Major inorganic components (TSP)
+658,Major inorganic components (coarse),10007,\Atmosphere\Aerosol\Composition\Major inorganic components\Major inorganic components (coarse)
+659,Major inorganic components (fine),10007,\Atmosphere\Aerosol\Composition\Major inorganic components\Major inorganic components (fine)
+660,Other chemical components (coarse),10007,\Atmosphere\Aerosol\Composition\Major inorganic components\Other chemical components (coarse)
+661,Other chemical components (fine),10007,\Atmosphere\Aerosol\Composition\Major inorganic components\Other chemical components (fine)
+10008,Organic anions,10002,
+662,"C2H3O2- (CH3COO-, acetate), PM1",10008,"\Atmosphere\Aerosol\Composition\Organic anions\C2H3O2- (CH3COO-, acetate), PM1"
+663,"C2H3O2- (CH3COO-, acetate), in aerosol",10008,"\Atmosphere\Aerosol\Composition\Organic anions\C2H3O2- (CH3COO-, acetate), in aerosol"
+664,"C2O4= (oxalate, ethanedioate), PM1",10008,"\Atmosphere\Aerosol\Composition\Organic anions\C2O4= (oxalate, ethanedioate), PM1"
+665,"C2O4= (oxalate, ethanedioate), PM10",10008,"\Atmosphere\Aerosol\Composition\Organic anions\C2O4= (oxalate, ethanedioate), PM10"
+666,"C2O4= (oxalate, ethanedioate), total aerosol",10008,"\Atmosphere\Aerosol\Composition\Organic anions\C2O4= (oxalate, ethanedioate), total aerosol"
+667,"CH3O3S- (methanesulphonate), PM1",10008,"\Atmosphere\Aerosol\Composition\Organic anions\CH3O3S- (methanesulfonate), PM1"
+668,"CH3O3S- (methanesulphonate), total aerosol",10008,"\Atmosphere\Aerosol\Composition\Organic anions\CH3O3S- (methanesulfonate), total aerosol"
+669,"CHO2- (HCOO-, formate), in aerosol",10008,"\Atmosphere\Aerosol\Composition\Organic anions\CHO2- (HCOO-, formate), in aerosol"
+10009,Organic carbonaceous,10002,
+670,"Carbonaceous-organic material (coarse), PM10",10009,"\Atmosphere\Aerosol\Composition\Organic carbonaceous\Carbonaceous-organic material (coarse), PM10"
+671,Carbonaceous-organic material (fine),10009,\Atmosphere\Aerosol\Composition\Organic carbonaceous-Carbonaceous-organic material (fine)
+10010,Trace elements,10002,
+673,"Aluminium (Al), PM2.5",10010,"\Atmosphere\Aerosol\Composition\Trace elements\Aluminium (Al), PM2.5"
+674,"Aluminium (Al), total aerosol",10010,"\Atmosphere\Aerosol\Composition\Trace elements\Aluminium (Al), total aerosol"
+675,"Antimony (Sb), PM2.5",10010,"\Atmosphere\Aerosol\Composition\Trace elements\Antimony (Sb), PM2.5"
+676,"Antimony (Sb), total aerosol",10010,"\Atmosphere\Aerosol\Composition\Trace elements\Antimony (Sb), total aerosol"
+677,"Arsenic (As), PM10",10010,"\Atmosphere\Aerosol\Composition\Trace elements\Arsenic (As), PM10"
+678,"Arsenic (As), total aerosol",10010,"\Atmosphere\Aerosol\Composition\Trace elements\Arsenic (As), total aerosol"
+679,"Barium (Ba), PM2.5",10010,"\Atmosphere\Aerosol\Composition\Trace elements\Barium (Ba), PM2.5"
+680,"Barium (Ba), total aerosol",10010,"\Atmosphere\Aerosol\Composition\Trace elements\Barium (Ba), total aerosol"
+681,"Bismuth (Bi), PM2.5",10010,"\Atmosphere\Aerosol\Composition\Trace elements\Bismuth (Bi), PM2.5"
+682,"Bismuth (Bi), total aerosol",10010,"\Atmosphere\Aerosol\Composition\Trace elements\Bismuth (Bi), total aerosol"
+683,"Cadmium (Cd), PM1",10010,"\Atmosphere\Aerosol\Composition\Trace elements\Cadmium (Cd), PM1"
+684,"Cadmium (Cd), PM10",10010,"\Atmosphere\Aerosol\Composition\Trace elements\Cadmium (Cd), PM10"
+685,"Cadmium (Cd), PM2.5",10010,"\Atmosphere\Aerosol\Composition\Trace elements\Cadmium (Cd), PM2.5"
+686,"Cadmium (Cd), PM2.5 thru PM10",10010,"\Atmosphere\Aerosol\Composition\Trace elements\Cadmium (Cd), PM2.5 thru PM10"
+687,"Cadmium (Cd), total aerosol",10010,"\Atmosphere\Aerosol\Composition\Trace elements\Cadmium (Cd), total aerosol"
+688,"Cerium (Ce), PM2.5",10010,"\Atmosphere\Aerosol\Composition\Trace elements\Cerium (Ce), PM2.5"
+689,"Cerium (Ce), total aerosol",10010,"\Atmosphere\Aerosol\Composition\Trace elements\Cerium (Ce), total aerosol"
+690,"Chromium (Cr), total aerosol",10010,"\Atmosphere\Aerosol\Composition\Trace elements\Chromium (Cr), total aerosol"
+691,"Cobalt (Co), total aerosol",10010,"\Atmosphere\Aerosol\Composition\Trace elements\Cobalt (Co), total aerosol"
+692,"Copper (Cu), PM10",10010,"\Atmosphere\Aerosol\Composition\Trace elements\Copper (Cu), PM10"
+693,"Copper (Cu), total aerosol",10010,"\Atmosphere\Aerosol\Composition\Trace elements\Copper (Cu), total aerosol"
+694,"Iron (Fe), total aerosol",10010,"\Atmosphere\Aerosol\Composition\Trace elements\Iron (Fe), total aerosol"
+695,"Lanthanum (La), PM2.5",10010,"\Atmosphere\Aerosol\Composition\Trace elements\Lanthanum (La), PM2.5"
+696,"Lanthanum (La), total aerosol",10010,"\Atmosphere\Aerosol\Composition\Trace elements\Lanthanum (La), total aerosol"
+697,"Lead (Pb), PM10",10010,"\Atmosphere\Aerosol\Composition\Trace elements\Lead (Pb), PM10"
+698,"Lead (Pb), total aerosol",10010,"\Atmosphere\Aerosol\Composition\Trace elements\Lead (Pb), total aerosol"
+699,"Lithium (Li), PM2.5",10010,"\Atmosphere\Aerosol\Composition\Trace elements\Lithium (Li), PM2.5"
+700,"Lithium (Li), total aerosol",10010,"\Atmosphere\Aerosol\Composition\Trace elements\Lithium (Li), total aerosol"
+701,"Manganese (Mn), PM10",10010,"\Atmosphere\Aerosol\Composition\Trace elements\Manganese (Mn), PM10"
+702,"Manganese (Mn), total aerosol",10010,"\Atmosphere\Aerosol\Composition\Trace elements\Manganese (Mn), total aerosol"
+703,"Mercury (Hg), total aerosol",10010,"\Atmosphere\Aerosol\Composition\Trace elements\Mercury (Hg), total aerosol"
+704,"Nickel (Ni), PM10",10010,"\Atmosphere\Aerosol\Composition\Trace elements\Nickel (Ni), PM10"
+705,"Nickel (Ni), total aerosol",10010,"\Atmosphere\Aerosol\Composition\Trace elements\Nickel (Ni), total aerosol"
+706,"Phosphorous (P), PM2.5",10010,"\Atmosphere\Aerosol\Composition\Trace elements\Phosphorous (P), PM2.5"
+707,"Phosphorous (P), total aerosol",10010,"\Atmosphere\Aerosol\Composition\Trace elements\Phosphorous (P), total aerosol"
+708,"Rubidium (Rb), PM2.5",10010,"\Atmosphere\Aerosol\Composition\Trace elements\Rubidium (Rb), PM2.5"
+709,"Rubidium (Rb), total aerosol",10010,"\Atmosphere\Aerosol\Composition\Trace elements\Rubidium (Rb), total aerosol"
+710,"Selenium (Se), total aerosol",10010,"\Atmosphere\Aerosol\Composition\Trace elements\Selenium (Se), total aerosol"
+711,"Strontium (Sr), PM2.5",10010,"\Atmosphere\Aerosol\Composition\Trace elements\Strontium (Sr), PM2.5"
+712,"Strontium (Sr), total aerosol",10010,"\Atmosphere\Aerosol\Composition\Trace elements\Strontium (Sr), total aerosol"
+713,"Thallium (Tl), PM2.5",10010,"\Atmosphere\Aerosol\Composition\Trace elements\Thallium (Tl), PM2.5"
+714,"Thallium (Tl), total aerosol",10010,"\Atmosphere\Aerosol\Composition\Trace elements\Thallium (Tl), total aerosol"
+715,"Thorium (Th), PM2.5",10010,"\Atmosphere\Aerosol\Composition\Trace elements\Thorium (Th), PM2.5"
+716,"Thorium (Th), total aerosol",10010,"\Atmosphere\Aerosol\Composition\Trace elements\Thorium (Th), total aerosol"
+717,"Tin (Sn), PM2.5",10010,"\Atmosphere\Aerosol\Composition\Trace elements\Tin (Sn), PM2.5"
+718,"Tin (Sn), total aerosol",10010,"\Atmosphere\Aerosol\Composition\Trace elements\Tin (Sn), total aerosol"
+672,"Titanium (Ti), total aerosol",10010,"\Atmosphere\Aerosol\Composition\Trace elements\Titanium (Ti), total aerosol"
+719,"Uranium (U), PM2.5",10010,"\Atmosphere\Aerosol\Composition\Trace elements\Uranium (U), PM2.5"
+720,"Uranium (U), total aerosol",10010,"\Atmosphere\Aerosol\Composition\Trace elements\Uranium (U), total aerosol"
+721,"Vanadium (V), PM2.5",10010,"\Atmosphere\Aerosol\Composition\Trace elements\Vanadium (V), PM2.5"
+722,"Vanadium (V), total aerosol",10010,"\Atmosphere\Aerosol\Composition\Trace elements\Vanadium (V), total aerosol"
+723,"Zinc (Zn), PM2.5",10010,"\Atmosphere\Aerosol\Composition\Trace elements\Zinc (Zn), PM2.5"
+724,"Zinc (Zn), total aerosol",10010,"\Atmosphere\Aerosol\Composition\Trace elements\Zinc (Zn), total aerosol"
+10011,Optical properties,10001,
+314,Aerosol Absorption Optical Depth,10011,"particle phase, optical properties"
+315,Aerosol Extinction Coefficient,10011,"particle phase, optical properties"
+12523,Attenuated backscatter,10011,
+316,"Light absorption coefficient, PM1",10011,"particle phase, optical properties"
+317,"Light absorption coefficient, PM10",10011,"particle phase, optical properties"
+318,"Light absorption coefficient, total aerosol",10011,"particle phase, optical properties"
+319,"Light backscattering coefficient, PM1",10011,
+320,"Light backscattering coefficient, PM10",10011,
+321,"Light backscattering coefficient, total aerosol",10011,
+322,"Light scattering coefficient, PM1",10011,"particle phase, optical properties"
+323,"Light scattering coefficient, PM10",10011,"particle phase, optical properties"
+324,"Light scattering coefficient, total aerosol",10011,"particle phase, optical properties"
+325,"Multiwavelength optical depth, total aerosol",10011,"particle phase, optical properties"
+12437,Particle light backscatter coefficient,10011,
+12423,Particle light extinction coefficient,10011,
+12436,Particle light hemispheric backscatter coefficient,10011,
+12438,Particle light hemispheric forward scattering coefficient,10011,
+12424,Particle single scattering albedo,10011,
+326,Vertical distribution of properties,10011,
+12429,脜ngstr枚m exponent  for aerosol absorption optical depth,10011,
+12428,脜ngstr枚m exponent for aerosol optical depth,10011,
+12427,脜ngstr枚m exponent for particle light absorption,10011,
+12425,脜ngstr枚m exponent for particle light extinction,10011,
+12426,脜ngstr枚m exponent for particle light scattering,10011,
+10012,Physical properties,10001,
+361,Aerosol column burden (mass density),10012,\Atmosphere\Aerosol\Physical properties - primary\Aerosol column burden (mass density)
+362,Aerosol effective radius,10012,"particle phase, physical properties"
+411,CCN concentration at single supersaturation,10012,"particle phase, physical properties"
+412,CCN concentration spectra,10012,"particle phase, physical properties"
+10013,Dust,10012,
+727,Aerosol dust concentration (mass),10013,"particle phase, physical properties"
+413,"Hygroscopic growth factor, 110 渭m equivalent",10012,"particle phase, physical properties"
+414,"Hygroscopic growth factor, 165 渭m equivalent",10012,"particle phase, physical properties"
+415,"Hygroscopic growth factor, 35 渭m equivalent",10012,"particle phase, physical properties"
+416,"Hygroscopic growth factor, 50 渭m equivalent",10012,"particle phase, physical properties"
+417,"Hygroscopic growth factor, 75 渭m equivalent",10012,"particle phase, physical properties"
+418,"Hygroscopic growth factor, total aerosol",10012,"particle phase, physical properties"
+12435,Hygroscopic particle light extinction growth factor,10012,
+12434,Hygroscopic particle light scattering growth factor,10012,
+12433,Hygroscopic particle size growth factor,10012,
+364,Mass concentration (coarse) or Mass PM10,10012,"particle phase, physical properties"
+365,Mass concentration (fine) or Mass PM1,10012,"particle phase, physical properties"
+366,"Mass concentration (medium), PM2.5",10012,"particle phase, physical properties"
+367,Mass concentration (size fractionated),10012,"particle phase, physical properties"
+368,Mass concentration (total aerosol) or Mass TSP,10012,"particle phase, physical properties"
+369,Number concentration,10012,"particle phase, physical properties"
+370,"Number size distribution, PM10",10012,"particle phase, physical properties"
+371,"Number size distribution, total aerosol",10012,"particle phase, physical properties"
+12439,Particle effective diameter,10012,
+12432,Particle mass size distribution,10012,
+12430,Particle surface area size distribution,10012,
+12431,Particle volume size distribution,10012,
+10014,Volcanic ash,10012,
+729,Aerosol volcanic ash (Total column),10014,"particle phase, physical properties"
+728,Aerosol volcanic ash (mass concentration),10014,"particle phase, physical properties"
+10035,Past weather,10000,
+265,Past weather,10035,atmosphere
+10039,Precipitation,10000,
+210,Amount of precipitation,10039,\Atmosphere\Precipitation\Amount of precipitation
+211,Duration of precipitation,10039,\Atmosphere\Precipitation\Duration of precipitation
+212,Intensity of precipitation,10039,\Atmosphere\Precipitation\Intensity of precipitation
+213,Occurrence of precipitation during last period (yes-no),10039,\Atmosphere\Precipitation\Occurrence of precipitation during last period (yes-no)
+214,Rate of ice accretion,10039,\Atmosphere\Precipitation\Rate of ice accretion
+215,Type of precipitation,10039,\Atmosphere\Precipitation\Type of precipitation
+10040,Present weather,10000,
+266,Present weather,10040,atmosphere
+10041,Pressure,10000,
+216,Atmospheric pressure,10041,\Atmosphere\Pressure\Atmospheric pressure
+12000,Atmospheric pressure profile,10041,
+217,Characteristic of pressure tendency,10041,\Atmosphere\Pressure\Characteristic of pressure tendency
+218,Pressure tendency,10041,\Atmosphere\Pressure\Pressure tendency
+10042,Radiation,10000,
+267,Background luminance,10042,\Atmosphere\Radiation\Background luminance
+10043,IR,10042,
+565,Long-wave radiation (direction unspecified),10043,\Atmosphere\Radiation\IR\Long-wave radiation (direction unspecified)
+566,Long-wave radiation (downwelling),10043,\Atmosphere\Radiation\IR\Long-wave radiation (downwelling)
+567,Long-wave radiation (upwelling),10043,\Atmosphere\Radiation\IR\Long-wave radiation (upwelling)
+10044,Solar,10042,
+571,Diffuse solar radiation,10044,\Atmosphere\Radiation\Solar\Diffuse solar radiation
+572,Direct solar radiation,10044,\Atmosphere\Radiation\Solar\Direct solar radiation
+573,Global solar radiation (downwelling),10044,\Atmosphere\Radiation\Solar\Global solar radiation (downwelling)
+574,Global solar radiation (upwelling),10044,\Atmosphere\Radiation\Solar\Global solar radiation (upwelling)
+575,Reflected solar radiation (deprecated),10044,
+270,Sunshine duration,10042,\Atmosphere\Radiation\Sunshine duration
+271,Surface albedo,10042,\Atmosphere\Radiation\Surface albedo
+10045,UV,10042,
+356,UV Broadband,10045,\Atmosphere\Radiation\UV\UV Broadband
+357,UV Erythemally weighted,10045,\Atmosphere\Radiation\UV\UV Erythemally weighted
+358,UV Multiband,10045,\Atmosphere\Radiation\UV\UV Multiband
+359,UV Spectral,10045,\Atmosphere\Radiation\UV\UV Spectral
+273,UV-B radiation,10045,\Atmosphere\Radiation\UV\UV-B radiation
+10046,Radionuclide,10000,
+12508,Actinium [Ac-228],10046,
+12515,Americium [Am-241],10046,
+12480,Antimony [Sb-122],10046,
+12481,Antimony [Sb-124],10046,
+12482,Antimony [Sb-125],10046,
+12492,Barium [Ba-133],10046,
+12493,Barium [Ba-140],10046,
+219,Beryllium [Be-7],10046,\Atmosphere\Radionuclide\Beryllium [Be-7]
+12503,Bismuth [Bi-212],10046,
+12504,Bismuth [Bi-213],10046,
+220,CO2 [C-14],10046,\Atmosphere\Radionuclide\CO2 [C-14]
+12489,Caesium [Cs-134],10046,
+12490,Caesium [Cs-136],10046,
+12491,Caesium [Cs-137],10046,
+12446,Carbon [C-14],10046,
+12494,Cerium [Ce-139],10046,
+12495,Cerium [Ce-141],10046,
+12496,Cerium [Ce-144],10046,
+12449,Chlorine [Cl-38],10046,
+12453,Chromium [Cr-51],10046,
+12457,Cobalt [Co-56],10046,
+12458,Cobalt [Co-57],10046,
+12459,Cobalt [Co-58],10046,
+12460,Cobalt [Co-60],10046,
+12499,Europium [Eu-152],10046,
+12462,Gallium [Ga-67],10046,
+12517,Gold [Au-198],10046,
+12478,Indium [In-111],10046,
+12484,"Iodine [I-126], elementary",10046,
+12485,"Iodine [I-131], elementary",10046,
+12486,"Iodine [I-132], elementary",10046,
+12487,"Iodine [I-133], elementary",10046,
+12501,Iridium [Ir-192],10046,
+12456,Iron [Fe-59],10046,
+221,Krypton [Kr-85],10046,\Atmosphere\Radionuclide\Krypton [Kr-85]
+12497,Lanthanum [La-140],10046,
+222,Lead [Pb-210],10046,\Atmosphere\Radionuclide\Lead [Pb-210]
+12505,Lead [Pb-212],10046,
+12506,Lead [Pb-214],10046,
+12454,Manganese [Mn-53],10046,
+12455,Manganese [Mn-56],10046,
+12502,Mercury [Hg-203],10046,
+12472,Molybdenum [Mo-99],10046,
+12522,Neodymium [Nd-137],10046,
+12498,Neodymium [Nd-147],10046,
+12514,Neptunium [Np-239],10046,
+12471,Niobium [Nb-95],10046,
+12513,Plutonium [Pu-238],10046,
+12450,Potassium [K-40],10046,
+12451,Potassium [K-42],10046,
+12507,Radium [Ra-226],10046,
+223,Radon [Rn-222],10046,\Atmosphere\Radionuclide\Radon [Rn-222]
+12474,Ruthenium [Ru-103],10046,
+12475,Ruthenium [Ru-106],10046,
+12452,Scandium [Sc-46],10046,
+12463,Selenium [Se-75],10046,
+12476,Silver [Ag-108m],10046,
+12477,Silver [Ag-110m],10046,
+12447,Sodium [Na-22],10046,
+12448,Sodium [Na-24],10046,
+12464,Strontium [Sr-85],10046,
+12465,Strontium [Sr-89],10046,
+12466,Strontium [Sr-90],10046,
+12467,Strontium [Sr-91],10046,
+12516,Sum of Plutonium [Pu-239] and [Pu-240],10046,
+12500,Tantalum [Ta-182],10046,
+12473,Technetium  [Tc-99m],10046,
+12521,Tellurium [Te-131],10046,
+12483,Tellurium [Te-132],10046,
+12509,Thorium [Th-232],10046,
+12479,Tin [Sn-113],10046,
+12445,Tritium [H-3],10046,
+12510,Uranium [U-234],10046,
+12511,Uranium [U-235],10046,
+12512,Uranium [U-238],10046,
+12488,Xenon [Xe-133],10046,
+12468,Yttrium [Y-88],10046,
+12469,Yttrium [Y-90m],10046,
+12461,Zinc [Zn-65],10046,
+12470,Zirconium [Zr-95],10046,
+56,Special phenomena,10000,\Atmosphere\Special phenomena
+57,State of ground,10000,\Atmosphere\State of ground
+10051,Temperature,10000,
+224,Air temperature (at specified distance from reference surface),10051,\Atmosphere\Temperature\Air temperature (at specified distance from reference surface)
+225,Dew-point temperature (at specified distance from reference surface),10051,\Atmosphere\Temperature\Dew-point temperature (at specified distance from reference surface)
+226,"Extreme temperature (min, max) (at specified distance from reference surface)",10051,"\Atmosphere\Temperature\Extreme temperature (min, max) (at specified distance from reference surface)"
+227,Temperature profile,10051,
+10052,Total Atmospheric Deposition,10000,
+294,Acidity-Alkalinity,10052,\Atmosphere\Total Atmospheric Deposition\Acidity-Alkalinity
+295,Electric conductivity,10052,\Atmosphere\Total Atmospheric Deposition\Electric conductivity
+296,Hydrogen ion (H+) or pH,10052,\Atmosphere\Total Atmospheric Deposition\Hydrogen ion (H+) or pH
+10053,Inorganic acid,10052,
+529,Strong acids,10053,\Atmosphere\Total Atmospheric Deposition\Inorganic acid\Strong acids
+10054,Inorganic anions,10052,
+538,Bromide (Br-),10054,\Atmosphere\Total Atmospheric Deposition\Inorganic anions\Bromide (Br-)
+539,Chloride (Cl-),10054,\Atmosphere\Total Atmospheric Deposition\Inorganic anions\Chloride (Cl-)
+540,Fluoride (F-),10054,\Atmosphere\Total Atmospheric Deposition\Inorganic anions\Fluoride (F-)
+541,Iodide (I-),10054,\Atmosphere\Total Atmospheric Deposition\Inorganic anions\Iodide (I-)
+542,Phosphate (PO4---),10054,\Atmosphere\Total Atmospheric Deposition\Inorganic anions\Phosphate (PO4---)
+543,"Sulphate (SO4=), corrected",10054,"\Atmosphere\Total Atmospheric Deposition\Inorganic anions\Sulfate (SO4=), corrected"
+544,"Sulphate (SO4=), total",10054,"\Atmosphere\Total Atmospheric Deposition\Inorganic anions\Sulfate (SO4=), total"
+10055,Inorganic cations,10052,
+545,Calcium (Ca++),10055,\Atmosphere\Total Atmospheric Deposition\Inorganic cations\Calcium (Ca++)
+546,Magnesium (Mg++),10055,\Atmosphere\Total Atmospheric Deposition\Inorganic cations\Magnesium (Mg++)
+547,Potassium (K+),10055,\Atmosphere\Total Atmospheric Deposition\Inorganic cations\Potassium (K+)
+548,Sodium (Na+),10055,\Atmosphere\Total Atmospheric Deposition\Inorganic cations\Sodium (Na+)
+10056,Inorganic nitrogen species,10052,
+568,Ammonium (NH4+),10056,\Atmosphere\Total Atmospheric Deposition\Inorganic nitrogen species\Ammonium (NH4+)
+569,Nitrate (NO3-),10056,\Atmosphere\Total Atmospheric Deposition\Inorganic nitrogen species\Nitrate (NO3-)
+570,Nitrite (NO2-),10056,\Atmosphere\Total Atmospheric Deposition\Inorganic nitrogen species\Nitrite (NO2-)
+10057,Organic acid,10052,
+576,Acetate (CH3COO-),10057,\Atmosphere\Total Atmospheric Deposition\Organic acid\Acetate (CH3COO-)
+577,Formate (HCOO-),10057,\Atmosphere\Total Atmospheric Deposition\Organic acid\Formate (HCOO-)
+578,Propionate (C2H5COO-),10057,\Atmosphere\Total Atmospheric Deposition\Organic acid\Propionate (C2H5COO-)
+302,Sulphur (S),10052,\Atmosphere\Total Atmospheric Deposition\Sulfur (S)
+10058,Trace elements,10052,
+597,Aluminium (Al),10058,\Atmosphere\Total Atmospheric Deposition\Trace elements\Aluminium (Al)
+598,Arsenic (As),10058,\Atmosphere\Total Atmospheric Deposition\Trace elements\Arsenic (As)
+599,Cadmium (Cd),10058,\Atmosphere\Total Atmospheric Deposition\Trace elements\Cadmium (Cd)
+600,Chromium (Cr),10058,\Atmosphere\Total Atmospheric Deposition\Trace elements\Chromium (Cr)
+601,Cobalt (Co),10058,\Atmosphere\Total Atmospheric Deposition\Trace elements\Cobalt (Co)
+602,Copper (Cu),10058,\Atmosphere\Total Atmospheric Deposition\Trace elements\Copper (Cu)
+603,Iron (Fe),10058,\Atmosphere\Total Atmospheric Deposition\Trace elements\Iron (Fe)
+604,Lead (Pb),10058,\Atmosphere\Total Atmospheric Deposition\Trace elements\Lead (Pb)
+605,Manganese (Mn),10058,\Atmosphere\Total Atmospheric Deposition\Trace elements\Manganese (Mn)
+606,Mercury (Hg),10058,\Atmosphere\Total Atmospheric Deposition\Trace elements\Mercury (Hg)
+607,Nickel (Ni),10058,\Atmosphere\Total Atmospheric Deposition\Trace elements\Nickel (Ni)
+608,Vanadium (V),10058,\Atmosphere\Total Atmospheric Deposition\Trace elements\Vanadium (V)
+609,Zinc (Zn),10058,\Atmosphere\Total Atmospheric Deposition\Trace elements\Zinc (Zn)
+10059,Visibility,10000,
+10060,Obscurations,10059,
+521,Extinction coefficient,10060,\Atmosphere\Visibility\Obscurations\Extinction coefficient
+522,Hydrometeor radius,10060,\Atmosphere\Visibility\Obscurations\Hydrometeor radius
+523,Hydrometeor type,10060,\Atmosphere\Visibility\Obscurations\Hydrometeor type
+524,Lithometeor type,10060,\Atmosphere\Visibility\Obscurations\Lithometeor type
+525,Meteorological Optical Range,10060,\Atmosphere\Visibility\Obscurations\Meteorological Optical Range
+526,Obscuration type,10060,\Atmosphere\Visibility\Obscurations\Obscuration type
+229,Runway visual range,10059,\Atmosphere\Visibility\Runway visual range
+230,Visibility,10059,\Atmosphere\Visibility\Visibility
+10061,Wind,10000,
+304,Direction of cloud movement,10061,\Atmosphere\Wind\Direction of cloud movement
+305,Gust Speed,10061,\Atmosphere\Wind\Gust Speed
+12005,Horizontal wind direction at specified distance from reference surface,10061,\Atmosphere\Wind\Horizontal wind direction at specified distance from reference surface
+12006,Horizontal wind speed at specified distance from reference surface,10061,\Atmosphere\Wind\Horizontal wind speed at specified distance from reference surface
+310,"Upper wind (X, Y components, horizontal)",10061,"\Atmosphere\Wind\Upper wind (X, Y components, horizontal)"
+307,"Wind (Z component, vertical)",10061,"\Atmosphere\Wind\Wind (Z component, vertical)"
+10062,Earth,,
+6,Crustal motion (horizontal and vertical),10062,\Earth\Crustal motion (horizontal and vertical)
+7,Crustal plates positioning,10062,\Earth\Crustal plates positioning
+8,Earth Rotation,10062,\Earth\Earth Rotation
+9,Geoid,10062,\Earth\Geoid
+10,Geomagnetic field,10062,\Earth\Geomagnetic field
+11,Gravity field,10062,\Earth\Gravity field
+12,Gravity gradients,10062,\Earth\Gravity gradients
+10063,Ocean,,
+12247,Biogeochemistry,10063,radionuclide
+68,Dissolved organic carbon,12247,"biogeochemistry, dissolved organic carbon"
+739,Fluorescence (DOM),12247,"biogeochemistry, physical properties"
+12249,Inorganic carbon,12247,"atmosphere,humidity"
+71,Chlorophyll a concentration,12249,"biogeochemistry, inorganic carbon"
+67,Dissolved inorganic carbon (DIC),12249,"biogeochemistry, inorganic carbon"
+78,Total alkalinity (TA),12249,"biogeochemistry, inorganic carbon"
+735,pCO2,12249,"biogeochemistry, inorganic carbon"
+736,pCO2 air-sea flux,12249,"biogeochemistry, inorganic carbon"
+79,pH,12249,"biogeochemistry, inorganic carbon"
+10068,Nitrogen species,12247,
+69,Dissolved organic nitrogen,10068,"biogeochemistry, nitrogen species"
+12252,Nutrients,12247,"hydrological, liquidPhase, surface water"
+311,NO2- (nitrite),12252,"biogeochemistry, nutrients"
+312,NO3- (nitrate),12252,"biogeochemistry, nutrients"
+399,PO4= (phosphate),12252,"biogeochemistry, nutrients"
+85,O2-Ar ratio,12247,biogeochemistry
+12256,Ocean subsurface tracers,12247,"hydrological, aquifer, groundwater"
+73,Oil spill cover,12247,biogeochemistry
+10070,Other Gas,12247,
+10071,CTD,10070,
+549,pO2,10071,"biogeochemistry, CTD"
+12254,"N2, Ar",10070,"hydrological, Groundwater"
+12251,Oxygen,12247,"particle phase, optical properties, atmosphere"
+87,Dissolved oxygen,12251,"biogeochemistry, oxygen"
+86,Ocean subsurface dissolved oxygen concentration,12251,"biogeochemistry, oxygen"
+12250,Particulate matter,12247,"atmosphere,humidity"
+72,Ocean suspended sediments concentration,12250,"biogeochemistry, particulate matter"
+10069,Phosporus species,12247,
+400,Total organic phosphorus,10069,"biogeochemistry, phosporus species"
+82,SiO3= (metasilicate),12247,biogeochemistry
+10075,VOC,12247,
+90,"C2H6S (dimethylsulfide, DMS)",10075,"biogeochemistry, volatile organic compound"
+10067,Biology,10063,
+12248,Plankton,10067,"particle phase, optical properties"
+12255,Zooplankton biomass and diversity,12248,"hydrological, aquifer, groundwater"
+74,Primary production,10067,biology
+733,Zooplankton (size and/or development stage),10067,biology
+10077,Cryosphere,10063,
+10078,Sea ice,10077,
+401,Sea-ice cover,10078,"cryosphere, sea ice"
+402,Sea-ice elevation,10078,"cryosphere, sea ice"
+403,Sea-ice motion,10078,"cryosphere, sea ice"
+404,Sea-ice surface characteristics,10078,"cryosphere, sea ice"
+405,Sea-ice surface temperature,10078,"cryosphere, sea ice"
+406,Sea-ice thickness,10078,"cryosphere, sea ice"
+407,Sea-ice type,10078,"cryosphere, sea ice"
+10065,Currents,10063,
+62,Ocean current direction,10065,currents
+63,Ocean current speed,10065,currents
+10076,Physical properties,10063,
+10082,CTD,10076,
+731,Conductivity,10082,"physical properties, CTD"
+732,Density,10082,"physical properties, CTD"
+408,Transmissivity,10082,"physical properties, CTD"
+70,"Diffuse attenuation coefficient (DAC), turbidity",10076,physical properties
+76,Ocean Surface heat flux,10076,"physical properties, ocean surface heat flux"
+64,Ocean dynamic topography (ODT),10076,physical properties
+10084,Ocean surface stress,10076,
+103,Wind stress,10084,"physical properties, ocean surface stress"
+18,Pressure,10076,physical properties
+10083,Sea state,10076,
+745,Directional waves,10083,"physical properties, sea state"
+98,Dominant wave direction,10083,"physical properties, sea state"
+99,Dominant wave period,10083,"physical properties, sea state"
+100,Significant wave height,10083,"physical properties, sea state"
+101,Wave 1D energy frequency spectrum,10083,"physical properties, sea state"
+102,Wave directional energy frequency spectrum,10083,"physical properties, sea state"
+743,Wave height,10083,"physical properties, sea state"
+744,Wave period,10083,"physical properties, sea state"
+12253,Sea surface height,10076,"hydrological, Groundwater, Groundwater"
+96,Coastal sea level (tide),12253,"physical properties, sea surface height"
+740,Mean dynamic topography (MDT),12253,"physical properties, sea surface height"
+741,Mean sea surface (MSS),12253,"physical properties, sea surface height"
+742,"Sea surface height (SSH, OST)",12253,"physical properties, sea surface height"
+77,Sea surface height anomaly (SSHA),12253,"physical properties, sea surface height"
+10080,Tides,12253,"physical properties, sea surface height"
+75,Sea surface mass flux,10076,physical properties
+92,Sea surface salinity,10076,physical properties
+95,Sea surface temperature,10076,physical properties
+91,Subsurface salinity,10076,physical properties
+94,Subsurface temperature,10076,"physical properties, subsurface temperature"
+65,Surface currents,10076,physical properties
+10074,Radiation,10063,
+89,Water-leaving spectral radiance,10074,"physical properties, radiation"
+10064,Topography,10063,
+13,Bathymetry,10064,topography
+10085,Outer Space,,
+10086,Energetic particles / solar wind ,10085,
+104,Electron flux energy spectrum,10086,\Outer Space\Energetic particles-solar wind \Electron flux energy spectrum
+105,Electrostatic charge,10086,\Outer Space\Energetic particles-solar wind \Electrostatic charge
+106,Heavy ion angular flux energy and mass spectrum,10086,\Outer Space\Energetic particles-solar wind \Heavy ion angular flux energy and mass spectrum
+107,Heavy ion flux energy and mass spectrum,10086,\Outer Space\Energetic particles-solar wind \Heavy ion flux energy and mass spectrum
+108,Interplanetary magnetic field,10086,\Outer Space\Energetic particles-solar wind \Interplanetary magnetic field
+10087,Particle density,10086,
+409,Solar wind density,10087,\Outer Space\Energetic particles-solar wind \Particle density\Solar wind density
+10088,Particle flux,10086,
+511,Alpha particles differential directional flux,10088,\Outer Space\Energetic particles-solar wind \Particle flux\Alpha particles differential directional flux
+512,Alpha particles integral directional flux,10088,\Outer Space\Energetic particles-solar wind \Particle flux\Alpha particles integral directional flux
+513,Cosmic ray neutron flux spectrum,10088,\Outer Space\Energetic particles-solar wind \Particle flux\Cosmic ray neutron flux spectrum
+514,Electron differential directional flux,10088,\Outer Space\Energetic particles-solar wind \Particle flux\Electron differential directional flux
+515,Electron flux density,10088,\Outer Space\Energetic particles-solar wind \Particle flux\Electron flux density
+516,Electron integral directional flux,10088,\Outer Space\Energetic particles-solar wind \Particle flux\Electron integral directional flux
+517,Heavy ion differential directional flux,10088,\Outer Space\Energetic particles-solar wind \Particle flux\Heavy ion differential directional flux
+518,Heavy ion integral directional flux,10088,\Outer Space\Energetic particles-solar wind \Particle flux\Heavy ion integral directional flux
+519,Proton differential directional flux,10088,\Outer Space\Energetic particles-solar wind \Particle flux\Proton differential directional flux
+520,Proton integral directional flux,10088,\Outer Space\Energetic particles-solar wind \Particle flux\Proton integral directional flux
+111,Radiation Dose Rate,10086,\Outer Space\Energetic particles-solar wind \Radiation Dose Rate
+112,Solar wind temperature,10086,\Outer Space\Energetic particles-solar wind \Solar wind temperature
+113,Solar wind velocity,10086,\Outer Space\Energetic particles-solar wind \Solar wind velocity
+10089,Ionospheric disturbances,10085,
+114,Aurora,10089,\Outer Space\Ionospheric disturbances\Aurora
+115,Electric Field,10089,\Outer Space\Ionospheric disturbances\Electric Field
+116,Electron Density,10089,\Outer Space\Ionospheric disturbances\Electron Density
+117,Ionospheric Radio Absorption,10089,\Outer Space\Ionospheric disturbances\Ionospheric Radio Absorption
+118,Ionospheric Scintillation,10089,\Outer Space\Ionospheric disturbances\Ionospheric Scintillation
+119,Ionospheric Vertical Total Electron Content (VTEC),10089,\Outer Space\Ionospheric disturbances\Ionospheric Vertical Total Electron Content (VTEC)
+120,Ionospheric plasma density,10089,\Outer Space\Ionospheric disturbances\Ionospheric plasma density
+121,Ionospheric plasma velocity,10089,\Outer Space\Ionospheric disturbances\Ionospheric plasma velocity
+122,Spread F,10089,\Outer Space\Ionospheric disturbances\Spread F
+123,foEs,10089,\Outer Space\Ionospheric disturbances\foEs
+124,foF2,10089,\Outer Space\Ionospheric disturbances\foF2
+125,h\'F,10089,\Outer Space\Ionospheric disturbances\h'F
+126,hmF2,10089,\Outer Space\Ionospheric disturbances\hmF2
+10090,Solar monitoring,10085,
+127,EUV flux,10090,\Outer Space\Solar monitoring\EUV flux
+128,EUV flux spectrum,10090,\Outer Space\Solar monitoring\EUV flux spectrum
+129,EUV sky image,10090,\Outer Space\Solar monitoring\EUV sky image
+130,Gamma-ray flux,10090,\Outer Space\Solar monitoring\Gamma-ray flux
+131,Gamma-ray flux spectrum,10090,\Outer Space\Solar monitoring\Gamma-ray flux spectrum
+132,Heliospheric image,10090,\Outer Space\Solar monitoring\Heliospheric image
+133,Radio-waves,10090,\Outer Space\Solar monitoring\Radio-waves
+134,Solar Ca II-K image,10090,\Outer Space\Solar monitoring\Solar Ca II-K image
+135,Solar EUV flux,10090,\Outer Space\Solar monitoring\Solar EUV flux
+136,Solar EUV flux spectrum,10090,\Outer Space\Solar monitoring\Solar EUV flux spectrum
+137,Solar EUV image,10090,\Outer Space\Solar monitoring\Solar EUV image
+138,Solar H-alpha image,10090,\Outer Space\Solar monitoring\Solar H-alpha image
+139,Solar Lyman-alpha flux,10090,\Outer Space\Solar monitoring\Solar Lyman-alpha flux
+140,Solar Lyman-alpha image,10090,\Outer Space\Solar monitoring\Solar Lyman-alpha image
+141,Solar UV flux,10090,\Outer Space\Solar monitoring\Solar UV flux
+142,Solar UV flux spectrum,10090,\Outer Space\Solar monitoring\Solar UV flux spectrum
+143,Solar UV image,10090,\Outer Space\Solar monitoring\Solar UV image
+144,Solar VIS flux,10090,\Outer Space\Solar monitoring\Solar VIS flux
+145,Solar VIS flux spectrum,10090,\Outer Space\Solar monitoring\Solar VIS flux spectrum
+146,Solar VIS image,10090,\Outer Space\Solar monitoring\Solar VIS image
+147,Solar X-ray flux,10090,\Outer Space\Solar monitoring\Solar X-ray flux
+148,Solar X-ray flux spectrum,10090,\Outer Space\Solar monitoring\Solar X-ray flux spectrum
+149,Solar X-ray image,10090,\Outer Space\Solar monitoring\Solar X-ray image
+150,Solar coronagraphic image,10090,\Outer Space\Solar monitoring\Solar coronagraphic image
+151,Solar electric field,10090,\Outer Space\Solar monitoring\Solar electric field
+152,Solar gamma-ray flux,10090,\Outer Space\Solar monitoring\Solar gamma-ray flux
+153,Solar gamma-ray flux spectrum,10090,\Outer Space\Solar monitoring\Solar gamma-ray flux spectrum
+154,Solar magnetic field,10090,\Outer Space\Solar monitoring\Solar magnetic field
+155,Solar radio flux,10090,\Outer Space\Solar monitoring\Solar radio flux
+156,Solar radio flux spectrum,10090,\Outer Space\Solar monitoring\Solar radio flux spectrum
+157,Solar radio image,10090,\Outer Space\Solar monitoring\Solar radio image
+158,Solar velocity fields,10090,\Outer Space\Solar monitoring\Solar velocity fields
+159,Solar white light image,10090,\Outer Space\Solar monitoring\Solar white light image
+160,UV flux,10090,\Outer Space\Solar monitoring\UV flux
+161,UV sky image,10090,\Outer Space\Solar monitoring\UV sky image
+162,X-ray flux,10090,\Outer Space\Solar monitoring\X-ray flux
+163,X-ray flux spectrum,10090,\Outer Space\Solar monitoring\X-ray flux spectrum
+164,X-ray sky image,10090,\Outer Space\Solar monitoring\X-ray sky image
+10091,Terrestrial,,
+10102,Cryosphere,10091,
+10103,Glacier,10102,
+12013,Glacier area,10103,\Terrestrial\Cryosphere\Glacier\Glacier area
+12009,Glacier mass balance at a point,10103,\Terrestrial\Cryosphere\Glacier\Glacier mass balance at a point
+611,Glacier motion,10103,\Terrestrial\Cryosphere\Glacier\Glacier motion
+612,Glacier topography,10103,\Terrestrial\Cryosphere\Glacier\Glacier topography
+12010,Glacier-wide mass balance,10103,\Terrestrial\Cryosphere\Glacier\Glacier-wide mass balance
+12012,Surface ablation at a point,10103,\Terrestrial\Cryosphere\Glacier\Surface ablation at a point
+12011,Surface accumulation at a point,10103,\Terrestrial\Cryosphere\Glacier\Surface accumulation at a point
+10104,Ice sheet,10102,
+613,Ice sheet topography,10104,\Terrestrial\Cryosphere\Ice sheet\Ice sheet topography
+10095,Lake ice,10102,
+725,Ice thickness,10095,\Terrestrial\Cryosphere\Lake ice\Ice thickness
+354,Permafrost,10102,
+10110,River ice,10102,
+726,Ice thickness,10110,\Terrestrial\Cryosphere\River ice\Ice thickness
+10105,Snow,10102,
+627,Depth of snowfall,10105,\Terrestrial\Cryosphere\Snow\Depth of snowfall
+12007,Presence of snow,10105,\Terrestrial\Cryosphere\Snow\Presence of snow
+628,Snow cover extent,10105,\Terrestrial\Cryosphere\Snow\Snow cover extent
+629,Snow depth,10105,\Terrestrial\Cryosphere\Snow\Snow depth
+630,Snow surface state,10105,\Terrestrial\Cryosphere\Snow\Snow surface state
+631,Water equivalent of snow cover,10105,\Terrestrial\Cryosphere\Snow\Water equivalent of snow cover
+12008,Water equivalent of snowfall,10105,\Terrestrial\Cryosphere\Snow\Water equivalent of snowfall
+10092,Ground water,10091,
+165,Ground water (amount per unit area),10092,\Terrestrial\Groundwater\Groundwater (amount per unit area)
+166,Ground water (level),10092,"Hydrological, Groundwater"
+10093,Lake,10091,
+167,Lake area,10093,\Terrestrial\Lake\Lake area
+168,Lake level,10093,\Terrestrial\Lake\Lake level
+10096,Temperature,10093,
+410,Lake Surface Temperature,10096,\Terrestrial\Lake\Temperature\Lake Surface Temperature
+10097,Land surface,10091,
+231,Breaking action-friction coefficient,10097,\Terrestrial\Land surface\Breaking action-friction coefficient
+232,Coastlines,10097,\Terrestrial\Land surface\Coastlines
+10098,Fire,10097,
+386,Fire fractional cover,10098,\Terrestrial\Land surface\Fire\Fire fractional cover
+387,Fire radiative power,10098,\Terrestrial\Land surface\Fire\Fire radiative power
+388,Fire temperature,10098,\Terrestrial\Land surface\Fire\Fire temperature
+10099,Greenhouse Gas,10097,
+422,CO2 flux,10099,\Terrestrial\Land surface\Greenhouse Gas\CO2 flux
+10100,Humidity,10097,
+510,Evaporation,10100,\Terrestrial\Land surface\Humidity\Evaporation
+236,Land cover,10097,\Terrestrial\Land surface\Land cover
+237,Land surface topography,10097,\Terrestrial\Land surface\Land surface topography
+10101,Radiation,10097,
+563,Fraction of Absorbed PAR (FAPAR),10101,\Terrestrial\Land surface\Radiation\Fraction of Absorbed PAR (FAPAR)
+564,Photosynthetically Active Radiation (PAR),10101,\Terrestrial\Land surface\Radiation\Photosynthetically Active Radiation (PAR)
+239,Runway conditions,10097,\Terrestrial\Land surface\Runway conditions
+10106,Temperature,10097,
+389,Land surface temperature,10106,\Terrestrial\Land surface\Temperature\Land surface temperature
+10107,Vegetation,10097,
+423,Biomass,10107,\Terrestrial\Land surface\Vegetation\Biomass
+424,Fraction of vegetated land,10107,\Terrestrial\Land surface\Vegetation\Fraction of vegetated land
+425,Leaf Area Index (LAI),10107,\Terrestrial\Land surface\Vegetation\Leaf Area Index (LAI)
+426,Normalised Difference Vegetation Index (NDVI),10107,\Terrestrial\Land surface\Vegetation\Normalised Difference Vegetation Index (NDVI)
+427,Vegetation type,10107,\Terrestrial\Land surface\Vegetation\Vegetation type
+243,Wetland extent,10097,\Terrestrial\Land surface\Wetland extent
+10108,River,10091,
+171,River discharge,10108,\Terrestrial\River\River discharge
+172,River stage (level above reference),10108,\Terrestrial\River\River stage (level above reference)
+10111,Soil,10091,
+10112,Humidity,10111,
+527,Soil moisture (in the roots region),10112,\Terrestrial\Soil\Humidity\Soil moisture (in the roots region)
+528,Soil moisture at surface,10112,\Terrestrial\Soil\Humidity\Soil moisture at surface
+245,Soil heat Flux,10111,\Terrestrial\Soil\Soil heat Flux
+246,Soil type,10111,\Terrestrial\Soil\Soil type
+10113,Temperature,10111,
+596,Soil temperature,10113,\Terrestrial\Soil\Temperature\Soil temperature
+10114,Well,10091,
+174,Well discharge,10114,\Terrestrial\Well\Well discharge

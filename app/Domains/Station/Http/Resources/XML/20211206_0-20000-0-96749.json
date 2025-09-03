@@ -1,0 +1,2890 @@
+{
+    "WIGOSMetadataRecord": {
+      "boundedBy": "",
+      "headerInformation": {
+        "Header": {
+          "fileDateTime": "2021-12-06T00:00:00Z",
+          "recordOwner": {
+            "CI_ResponsibleParty": {
+              "organisationName": {
+                "CharacterString": "World Meteorological Organization WMO and Federal Office for Meteorology and Climatology MeteoSwiss"
+              },
+              "contactInfo": {
+                "CI_Contact": {
+                  "address": {
+                    "CI_Address": {
+                      "electronicMailAddress": [
+                        {
+                          "CharacterString": "oscar@wmo.int"
+                        },
+                        {
+                          "CharacterString": "https://oscar.wmo.int/surface/#/feedback"
+                        }
+                      ]
+                    }
+                  },
+                  "onlineResource": {
+                    "CI_OnlineResource": {
+                      "linkage": {
+                        "URL": "https://oscar.wmo.int/surface"
+                      }
+                    }
+                  }
+                }
+              },
+              "role": {
+                "CI_RoleCode": ""
+              }
+            }
+          }
+        }
+      },
+      "facility": {
+        "ObservingFacility": {
+          "identifier": "0-20000-0-96749",
+          "name": [
+            "JAKARTA/SOEKARNO-HATTA",
+            "STASIUN METEOROLOGI KELAS I SOEKARNO-HATTA"
+          ],
+          "boundedBy": "",
+          "responsibleParty": [
+            {
+              "ResponsibleParty": {
+                "responsibleParty": {
+                  "CI_ResponsibleParty": {
+                    "organisationName": {
+                      "CharacterString": "Agency for Meteorology Climatology and Geophysics"
+                    },
+                    "role": {
+                      "CI_RoleCode": ""
+                    }
+                  }
+                },
+                "validPeriod": {
+                  "TimePeriod": {
+                    "beginPosition": "2016-04-28T00:00:00Z",
+                    "endPosition": ""
+                  }
+                }
+              }
+            },
+            {
+              "ResponsibleParty": {
+                "responsibleParty": {
+                  "CI_ResponsibleParty": {
+                    "individualName": {
+                      "CharacterString": "Situmeang,Jaumil Achyar D.,Dr"
+                    },
+                    "organisationName": {
+                      "CharacterString": "Agency for Meteorology Climatology and Geophysics"
+                    },
+                    "contactInfo": {
+                      "CI_Contact": {
+                        "phone": {
+                          "CI_Telephone": {
+                            "voice": {
+                              "CharacterString": "+62 21 4246321 (ext.1617)"
+                            }
+                          }
+                        },
+                        "address": {
+                          "CI_Address": {
+                            "city": {
+                              "CharacterString": "Jakarta"
+                            },
+                            "country": {
+                              "CharacterString": "IDN"
+                            },
+                            "electronicMailAddress": {
+                              "CharacterString": "jaumil.achyar@bmkg.go.id"
+                            }
+                          }
+                        },
+                        "contactInstructions": {
+                          "CharacterString": "southWestPacific"
+                        }
+                      }
+                    },
+                    "role": {
+                      "CI_RoleCode": ""
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "ResponsibleParty": {
+                "responsibleParty": {
+                  "CI_ResponsibleParty": {
+                    "individualName": {
+                      "CharacterString": "Sulkhi,Sulkhi,Ms"
+                    },
+                    "organisationName": {
+                      "CharacterString": "Agency for Meteorology Climatology and Geophysics"
+                    },
+                    "contactInfo": {
+                      "CI_Contact": {
+                        "address": {
+                          "CI_Address": {
+                            "city": {
+                              "CharacterString": "Jakarta"
+                            },
+                            "country": {
+                              "CharacterString": "IDN"
+                            },
+                            "electronicMailAddress": {
+                              "CharacterString": "sulkhi25@gmail.com"
+                            }
+                          }
+                        },
+                        "contactInstructions": {
+                          "CharacterString": "southWestPacific"
+                        }
+                      }
+                    },
+                    "role": {
+                      "CI_RoleCode": ""
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "ResponsibleParty": {
+                "responsibleParty": {
+                  "CI_ResponsibleParty": {
+                    "individualName": {
+                      "CharacterString": "Juanita,Putri,Ms"
+                    },
+                    "organisationName": {
+                      "CharacterString": "Agency for Meteorology Climatology and Geophysics"
+                    },
+                    "contactInfo": {
+                      "CI_Contact": {
+                        "address": {
+                          "CI_Address": {
+                            "city": {
+                              "CharacterString": "jakarta"
+                            },
+                            "country": {
+                              "CharacterString": "IDN"
+                            },
+                            "electronicMailAddress": {
+                              "CharacterString": "sbdm.bmkg@gmail.com"
+                            }
+                          }
+                        },
+                        "contactInstructions": {
+                          "CharacterString": "southWestPacific"
+                        }
+                      }
+                    },
+                    "role": {
+                      "CI_RoleCode": ""
+                    }
+                  }
+                }
+              }
+            }
+          ],
+          "geospatialLocation": [
+            {
+              "GeospatialLocation": {
+                "geoLocation": {
+                  "Point": {
+                    "pos": "-6.12211 106.65472"
+                  }
+                },
+                "validPeriod": {
+                  "TimePeriod": {
+                    "beginPosition": "2016-04-28T00:00:00Z",
+                    "endPosition": ""
+                  }
+                }
+              }
+            },
+            {
+              "GeospatialLocation": {
+                "geoLocation": {
+                  "Point": {
+                    "pos": "6.12211 106.65472 8.0"
+                  }
+                },
+                "validPeriod": {
+                  "TimePeriod": {
+                    "beginPosition": "1985-04-01T00:00:00Z",
+                    "endPosition": ""
+                  }
+                }
+              }
+            }
+          ],
+          "description": {
+            "Description": {
+              "description": "The station was originally registered based on WMO Pub 9 Vol A information containing these observation remarks: A;CLIMAT(C);METAR;RBSN(ST);SPECI;SUNDUR;WT (see code table A for explanations). These remarks imply the following additional observations that could not be registered automatically: none.",
+              "validPeriod": {
+                "TimePeriod": {
+                  "beginPosition": "2016-04-28T00:00:00Z",
+                  "endPosition": ""
+                }
+              }
+            }
+          },
+          "facilityType": "",
+          "dateEstablished": "1985-04-01Z",
+          "wmoRegion": "",
+          "territory": {
+            "Territory": {
+              "territoryName": "",
+              "validPeriod": {
+                "TimePeriod": {
+                  "beginPosition": "2016-04-28T00:00:00Z",
+                  "endPosition": ""
+                }
+              }
+            }
+          },
+          "programAffiliation": [
+            {
+              "ProgramAffiliation": {
+                "programAffiliation": "",
+                "reportingStatus": [
+                  {
+                    "ReportingStatus": {
+                      "reportingStatus": "",
+                      "validPeriod": {
+                        "TimePeriod": {
+                          "beginPosition": "2022-06-07T00:00:00Z",
+                          "endPosition": ""
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "ReportingStatus": {
+                      "reportingStatus": "",
+                      "validPeriod": {
+                        "TimePeriod": {
+                          "beginPosition": "1986-01-01T00:00:00Z",
+                          "endPosition": "2022-06-06T00:00:00Z"
+                        }
+                      }
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "ProgramAffiliation": {
+                "programAffiliation": "",
+                "reportingStatus": [
+                  {
+                    "ReportingStatus": {
+                      "reportingStatus": "",
+                      "validPeriod": {
+                        "TimePeriod": {
+                          "beginPosition": "2022-06-07T00:00:00Z",
+                          "endPosition": ""
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "ReportingStatus": {
+                      "reportingStatus": "",
+                      "validPeriod": {
+                        "TimePeriod": {
+                          "beginPosition": "1986-01-01T00:00:00Z",
+                          "endPosition": "2022-06-06T00:00:00Z"
+                        }
+                      }
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "ProgramAffiliation": {
+                "programAffiliation": "",
+                "reportingStatus": {
+                  "ReportingStatus": {
+                    "reportingStatus": "",
+                    "validPeriod": {
+                      "TimePeriod": {
+                        "beginPosition": "2022-09-08T00:00:00Z",
+                        "endPosition": ""
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "ProgramAffiliation": {
+                "programAffiliation": "",
+                "reportingStatus": {
+                  "ReportingStatus": {
+                    "reportingStatus": "",
+                    "validPeriod": {
+                      "TimePeriod": {
+                        "beginPosition": "2022-06-07T00:00:00Z",
+                        "endPosition": ""
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          ],
+          "climateZone": {
+            "ClimateZone": {
+              "climateZone": "",
+              "validPeriod": {
+                "TimePeriod": {
+                  "beginPosition": "1985-04-01T00:00:00Z",
+                  "endPosition": ""
+                }
+              }
+            }
+          },
+          "observation": [
+            {
+              "ObservingCapability": {
+                "boundedBy": "",
+                "facility": "",
+                "programAffiliation": [
+                  "",
+                  ""
+                ],
+                "observation": {
+                  "OM_Observation": {
+                    "boundedBy": "",
+                    "type": "",
+                    "metadata": {
+                      "MD_Metadata": {
+                        "contact": {
+                          "CI_ResponsibleParty": {
+                            "role": ""
+                          }
+                        },
+                        "dateStamp": {
+                          "Date": ""
+                        },
+                        "identificationInfo": ""
+                      }
+                    },
+                    "phenomenonTime": "",
+                    "resultTime": "",
+                    "procedure": {
+                      "Process": {
+                        "boundedBy": "",
+                        "deployment": {
+                          "Deployment": {
+                            "boundedBy": "",
+                            "deployedEquipment": {
+                              "Equipment": {
+                                "identifier": "",
+                                "boundedBy": "",
+                                "responsibleParty": {
+                                  "ResponsibleParty": {
+                                    "responsibleParty": {
+                                      "CI_ResponsibleParty": {
+                                        "role": ""
+                                      }
+                                    }
+                                  }
+                                },
+                                "geospatialLocation": {
+                                  "GeospatialLocation": {
+                                    "geoLocation": {
+                                      "Point": {
+                                        "pos": "-6.1166666667 106.65"
+                                      }
+                                    },
+                                    "validPeriod": {
+                                      "TimePeriod": {
+                                        "beginPosition": "",
+                                        "endPosition": ""
+                                      }
+                                    }
+                                  }
+                                },
+                                "manufacturer": "(unknown)",
+                                "model": "unknown",
+                                "observingMethod": "",
+                                "equipmentLog": {
+                                  "EquipmentLog": {
+                                    "boundedBy": "",
+                                    "equipment": ""
+                                  }
+                                }
+                              }
+                            },
+                            "dataGeneration": {
+                              "DataGeneration": {
+                                "boundedBy": "",
+                                "validPeriod": {
+                                  "TimePeriod": {
+                                    "beginPosition": "2016-04-29T00:00:00Z",
+                                    "endPosition": ""
+                                  }
+                                },
+                                "schedule": {
+                                  "Schedule": {
+                                    "startMonth": 1,
+                                    "endMonth": 12,
+                                    "startWeekday": 1,
+                                    "endWeekday": 7,
+                                    "startHour": 0,
+                                    "endHour": 23,
+                                    "startMinute": 0,
+                                    "endMinute": 59,
+                                    "diurnalBaseTime": "00:00:00Z"
+                                  }
+                                },
+                                "sampling": {
+                                  "Sampling": ""
+                                },
+                                "reporting": {
+                                  "Reporting": {
+                                    "internationalExchange": true,
+                                    "uom": "",
+                                    "temporalReportingInterval": "PT3H",
+                                    "timeStampMeaning": "",
+                                    "dataPolicy": {
+                                      "DataPolicy": {
+                                        "dataPolicy": "",
+                                        "attribution": {
+                                          "Attribution": {
+                                            "originator": {
+                                              "CI_ResponsibleParty": {
+                                                "role": ""
+                                              }
+                                            }
+                                          }
+                                        }
+                                      }
+                                    },
+                                    "referenceTimeSource": "",
+                                    "levelOfData": "",
+                                    "dataFormat": "",
+                                    "timeliness": "PT10M"
+                                  }
+                                }
+                              }
+                            },
+                            "validPeriod": {
+                              "TimePeriod": {
+                                "beginPosition": "2016-04-29T00:00:00Z",
+                                "endPosition": ""
+                              }
+                            },
+                            "localReferenceSurface": "",
+                            "applicationArea": "",
+                            "sourceOfObservation": "",
+                            "exposure": "",
+                            "representativeness": ""
+                          }
+                        }
+                      }
+                    },
+                    "observedProperty": "",
+                    "featureOfInterest": "",
+                    "result": {
+                      "ResultSet": {
+                        "distributionInfo": {
+                          "MD_Distribution": {
+                            "distributor": {
+                              "MD_Distributor": {
+                                "distributorContact": {
+                                  "CI_ResponsibleParty": {
+                                    "role": ""
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "ObservingCapability": {
+                "boundedBy": "",
+                "facility": "",
+                "programAffiliation": [
+                  "",
+                  "",
+                  ""
+                ],
+                "observation": {
+                  "OM_Observation": {
+                    "boundedBy": "",
+                    "type": "",
+                    "metadata": {
+                      "MD_Metadata": {
+                        "contact": {
+                          "CI_ResponsibleParty": {
+                            "role": ""
+                          }
+                        },
+                        "dateStamp": {
+                          "Date": ""
+                        },
+                        "identificationInfo": ""
+                      }
+                    },
+                    "phenomenonTime": "",
+                    "resultTime": "",
+                    "procedure": {
+                      "Process": {
+                        "boundedBy": "",
+                        "deployment": {
+                          "Deployment": {
+                            "boundedBy": "",
+                            "deployedEquipment": {
+                              "Equipment": {
+                                "identifier": "",
+                                "boundedBy": "",
+                                "responsibleParty": {
+                                  "ResponsibleParty": {
+                                    "responsibleParty": {
+                                      "CI_ResponsibleParty": {
+                                        "role": ""
+                                      }
+                                    }
+                                  }
+                                },
+                                "geospatialLocation": {
+                                  "GeospatialLocation": {
+                                    "geoLocation": {
+                                      "Point": {
+                                        "pos": "-6.1166666667 106.65 8.0"
+                                      }
+                                    },
+                                    "validPeriod": {
+                                      "TimePeriod": {
+                                        "beginPosition": "",
+                                        "endPosition": ""
+                                      }
+                                    }
+                                  }
+                                },
+                                "manufacturer": "(unknown)",
+                                "model": "unknown",
+                                "observingMethod": "",
+                                "equipmentLog": {
+                                  "EquipmentLog": {
+                                    "boundedBy": "",
+                                    "equipment": ""
+                                  }
+                                }
+                              }
+                            },
+                            "dataGeneration": {
+                              "DataGeneration": {
+                                "boundedBy": "",
+                                "validPeriod": {
+                                  "TimePeriod": {
+                                    "beginPosition": "2016-04-29T00:00:00Z",
+                                    "endPosition": ""
+                                  }
+                                },
+                                "schedule": {
+                                  "Schedule": {
+                                    "startMonth": 1,
+                                    "endMonth": 12,
+                                    "startWeekday": 1,
+                                    "endWeekday": 7,
+                                    "startHour": 0,
+                                    "endHour": 23,
+                                    "startMinute": 0,
+                                    "endMinute": 59,
+                                    "diurnalBaseTime": "00:00:00Z"
+                                  }
+                                },
+                                "sampling": {
+                                  "Sampling": ""
+                                },
+                                "reporting": {
+                                  "Reporting": {
+                                    "internationalExchange": true,
+                                    "uom": "",
+                                    "temporalReportingInterval": "PT3H",
+                                    "timeStampMeaning": "",
+                                    "referenceDatum": {
+                                      "VerticalDatum": {
+                                        "identifier": "",
+                                        "remarks": "mean sea level",
+                                        "scope": ""
+                                      }
+                                    },
+                                    "dataPolicy": {
+                                      "DataPolicy": {
+                                        "dataPolicy": "",
+                                        "attribution": {
+                                          "Attribution": {
+                                            "originator": {
+                                              "CI_ResponsibleParty": {
+                                                "role": ""
+                                              }
+                                            }
+                                          }
+                                        }
+                                      }
+                                    },
+                                    "referenceTimeSource": "",
+                                    "levelOfData": "",
+                                    "dataFormat": "",
+                                    "timeliness": "PT10M"
+                                  }
+                                }
+                              }
+                            },
+                            "validPeriod": {
+                              "TimePeriod": {
+                                "beginPosition": "2016-04-29T00:00:00Z",
+                                "endPosition": ""
+                              }
+                            },
+                            "localReferenceSurface": "",
+                            "applicationArea": "",
+                            "sourceOfObservation": "",
+                            "exposure": "",
+                            "representativeness": ""
+                          }
+                        }
+                      }
+                    },
+                    "observedProperty": "",
+                    "featureOfInterest": "",
+                    "result": {
+                      "ResultSet": {
+                        "distributionInfo": {
+                          "MD_Distribution": {
+                            "distributor": {
+                              "MD_Distributor": {
+                                "distributorContact": {
+                                  "CI_ResponsibleParty": {
+                                    "role": ""
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "ObservingCapability": {
+                "boundedBy": "",
+                "facility": "",
+                "programAffiliation": [
+                  "",
+                  "",
+                  ""
+                ],
+                "observation": {
+                  "OM_Observation": {
+                    "boundedBy": "",
+                    "type": "",
+                    "metadata": {
+                      "MD_Metadata": {
+                        "contact": {
+                          "CI_ResponsibleParty": {
+                            "role": ""
+                          }
+                        },
+                        "dateStamp": {
+                          "Date": ""
+                        },
+                        "identificationInfo": ""
+                      }
+                    },
+                    "phenomenonTime": "",
+                    "resultTime": "",
+                    "procedure": {
+                      "Process": {
+                        "boundedBy": "",
+                        "deployment": {
+                          "Deployment": {
+                            "boundedBy": "",
+                            "deployedEquipment": {
+                              "Equipment": {
+                                "identifier": "",
+                                "boundedBy": "",
+                                "responsibleParty": {
+                                  "ResponsibleParty": {
+                                    "responsibleParty": {
+                                      "CI_ResponsibleParty": {
+                                        "role": ""
+                                      }
+                                    }
+                                  }
+                                },
+                                "geospatialLocation": {
+                                  "GeospatialLocation": {
+                                    "geoLocation": {
+                                      "Point": {
+                                        "pos": "-6.1166666667 106.65"
+                                      }
+                                    },
+                                    "validPeriod": {
+                                      "TimePeriod": {
+                                        "beginPosition": "",
+                                        "endPosition": ""
+                                      }
+                                    }
+                                  }
+                                },
+                                "manufacturer": "(unknown)",
+                                "model": "unknown",
+                                "observingMethod": "",
+                                "equipmentLog": {
+                                  "EquipmentLog": {
+                                    "boundedBy": "",
+                                    "equipment": ""
+                                  }
+                                }
+                              }
+                            },
+                            "dataGeneration": {
+                              "DataGeneration": {
+                                "boundedBy": "",
+                                "validPeriod": {
+                                  "TimePeriod": {
+                                    "beginPosition": "2016-04-29T00:00:00Z",
+                                    "endPosition": ""
+                                  }
+                                },
+                                "schedule": {
+                                  "Schedule": {
+                                    "startMonth": 1,
+                                    "endMonth": 12,
+                                    "startWeekday": 1,
+                                    "endWeekday": 7,
+                                    "startHour": 0,
+                                    "endHour": 23,
+                                    "startMinute": 0,
+                                    "endMinute": 59,
+                                    "diurnalBaseTime": "00:00:00Z"
+                                  }
+                                },
+                                "sampling": {
+                                  "Sampling": ""
+                                },
+                                "reporting": {
+                                  "Reporting": {
+                                    "internationalExchange": true,
+                                    "uom": "",
+                                    "temporalReportingInterval": "PT3H",
+                                    "timeStampMeaning": "",
+                                    "dataPolicy": {
+                                      "DataPolicy": {
+                                        "dataPolicy": "",
+                                        "attribution": {
+                                          "Attribution": {
+                                            "originator": {
+                                              "CI_ResponsibleParty": {
+                                                "role": ""
+                                              }
+                                            }
+                                          }
+                                        }
+                                      }
+                                    },
+                                    "referenceTimeSource": "",
+                                    "levelOfData": "",
+                                    "dataFormat": "",
+                                    "timeliness": "PT10M"
+                                  }
+                                }
+                              }
+                            },
+                            "validPeriod": {
+                              "TimePeriod": {
+                                "beginPosition": "2016-04-29T00:00:00Z",
+                                "endPosition": ""
+                              }
+                            },
+                            "heightAboveLocalReferenceSurface": 2,
+                            "localReferenceSurface": "",
+                            "applicationArea": "",
+                            "sourceOfObservation": "",
+                            "exposure": "",
+                            "representativeness": ""
+                          }
+                        }
+                      }
+                    },
+                    "observedProperty": "",
+                    "featureOfInterest": "",
+                    "result": {
+                      "ResultSet": {
+                        "distributionInfo": {
+                          "MD_Distribution": {
+                            "distributor": {
+                              "MD_Distributor": {
+                                "distributorContact": {
+                                  "CI_ResponsibleParty": {
+                                    "role": ""
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "ObservingCapability": {
+                "boundedBy": "",
+                "facility": "",
+                "programAffiliation": [
+                  "",
+                  "",
+                  ""
+                ],
+                "observation": {
+                  "OM_Observation": {
+                    "boundedBy": "",
+                    "type": "",
+                    "metadata": {
+                      "MD_Metadata": {
+                        "contact": {
+                          "CI_ResponsibleParty": {
+                            "role": ""
+                          }
+                        },
+                        "dateStamp": {
+                          "Date": ""
+                        },
+                        "identificationInfo": ""
+                      }
+                    },
+                    "phenomenonTime": "",
+                    "resultTime": "",
+                    "procedure": {
+                      "Process": {
+                        "boundedBy": "",
+                        "deployment": {
+                          "Deployment": {
+                            "boundedBy": "",
+                            "deployedEquipment": {
+                              "Equipment": {
+                                "identifier": "",
+                                "boundedBy": "",
+                                "responsibleParty": {
+                                  "ResponsibleParty": {
+                                    "responsibleParty": {
+                                      "CI_ResponsibleParty": {
+                                        "role": ""
+                                      }
+                                    }
+                                  }
+                                },
+                                "observingMethod": "",
+                                "equipmentLog": {
+                                  "EquipmentLog": {
+                                    "boundedBy": "",
+                                    "equipment": ""
+                                  }
+                                }
+                              }
+                            },
+                            "dataGeneration": {
+                              "DataGeneration": {
+                                "boundedBy": "",
+                                "validPeriod": {
+                                  "TimePeriod": {
+                                    "beginPosition": "2020-05-16T00:00:00Z",
+                                    "endPosition": ""
+                                  }
+                                },
+                                "schedule": {
+                                  "Schedule": {
+                                    "startMonth": 1,
+                                    "endMonth": 12,
+                                    "startWeekday": 1,
+                                    "endWeekday": 7,
+                                    "startHour": 0,
+                                    "endHour": 23,
+                                    "startMinute": 0,
+                                    "endMinute": 59
+                                  }
+                                },
+                                "sampling": {
+                                  "Sampling": ""
+                                },
+                                "reporting": {
+                                  "Reporting": {
+                                    "internationalExchange": true,
+                                    "uom": "",
+                                    "temporalReportingInterval": "PT12H",
+                                    "timeStampMeaning": "",
+                                    "dataPolicy": {
+                                      "DataPolicy": {
+                                        "dataPolicy": "",
+                                        "attribution": {
+                                          "Attribution": {
+                                            "originator": {
+                                              "CI_ResponsibleParty": {
+                                                "role": ""
+                                              }
+                                            }
+                                          }
+                                        }
+                                      }
+                                    },
+                                    "referenceTimeSource": "",
+                                    "levelOfData": "",
+                                    "dataFormat": ""
+                                  }
+                                }
+                              }
+                            },
+                            "validPeriod": {
+                              "TimePeriod": {
+                                "beginPosition": "2020-05-16T00:00:00Z",
+                                "endPosition": ""
+                              }
+                            },
+                            "localReferenceSurface": "",
+                            "applicationArea": "",
+                            "sourceOfObservation": "",
+                            "exposure": "",
+                            "representativeness": ""
+                          }
+                        }
+                      }
+                    },
+                    "observedProperty": "",
+                    "featureOfInterest": "",
+                    "result": {
+                      "ResultSet": {
+                        "distributionInfo": {
+                          "MD_Distribution": {
+                            "distributor": {
+                              "MD_Distributor": {
+                                "distributorContact": {
+                                  "CI_ResponsibleParty": {
+                                    "role": ""
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "ObservingCapability": {
+                "boundedBy": "",
+                "facility": "",
+                "programAffiliation": [
+                  "",
+                  ""
+                ],
+                "observation": {
+                  "OM_Observation": {
+                    "boundedBy": "",
+                    "type": "",
+                    "metadata": {
+                      "MD_Metadata": {
+                        "contact": {
+                          "CI_ResponsibleParty": {
+                            "role": ""
+                          }
+                        },
+                        "dateStamp": {
+                          "Date": ""
+                        },
+                        "identificationInfo": ""
+                      }
+                    },
+                    "phenomenonTime": "",
+                    "resultTime": "",
+                    "procedure": {
+                      "Process": {
+                        "boundedBy": "",
+                        "deployment": {
+                          "Deployment": {
+                            "boundedBy": "",
+                            "deployedEquipment": {
+                              "Equipment": {
+                                "identifier": "",
+                                "boundedBy": "",
+                                "responsibleParty": {
+                                  "ResponsibleParty": {
+                                    "responsibleParty": {
+                                      "CI_ResponsibleParty": {
+                                        "role": ""
+                                      }
+                                    }
+                                  }
+                                },
+                                "geospatialLocation": {
+                                  "GeospatialLocation": {
+                                    "geoLocation": {
+                                      "Point": {
+                                        "pos": "-6.1166666667 106.65"
+                                      }
+                                    },
+                                    "validPeriod": {
+                                      "TimePeriod": {
+                                        "beginPosition": "",
+                                        "endPosition": ""
+                                      }
+                                    }
+                                  }
+                                },
+                                "manufacturer": "(unknown)",
+                                "model": "unknown",
+                                "observingMethod": "",
+                                "equipmentLog": {
+                                  "EquipmentLog": {
+                                    "boundedBy": "",
+                                    "equipment": ""
+                                  }
+                                }
+                              }
+                            },
+                            "dataGeneration": {
+                              "DataGeneration": {
+                                "boundedBy": "",
+                                "validPeriod": {
+                                  "TimePeriod": {
+                                    "beginPosition": "2016-04-29T00:00:00Z",
+                                    "endPosition": ""
+                                  }
+                                },
+                                "schedule": {
+                                  "Schedule": {
+                                    "startMonth": 1,
+                                    "endMonth": 12,
+                                    "startWeekday": 1,
+                                    "endWeekday": 7,
+                                    "startHour": 0,
+                                    "endHour": 23,
+                                    "startMinute": 0,
+                                    "endMinute": 59,
+                                    "diurnalBaseTime": "00:00:00Z"
+                                  }
+                                },
+                                "sampling": {
+                                  "Sampling": ""
+                                },
+                                "reporting": {
+                                  "Reporting": {
+                                    "internationalExchange": true,
+                                    "uom": "",
+                                    "temporalReportingInterval": "PT3H",
+                                    "timeStampMeaning": "",
+                                    "dataPolicy": {
+                                      "DataPolicy": {
+                                        "dataPolicy": "",
+                                        "attribution": {
+                                          "Attribution": {
+                                            "originator": {
+                                              "CI_ResponsibleParty": {
+                                                "role": ""
+                                              }
+                                            }
+                                          }
+                                        }
+                                      }
+                                    },
+                                    "referenceTimeSource": "",
+                                    "levelOfData": "",
+                                    "dataFormat": "",
+                                    "timeliness": "PT10M"
+                                  }
+                                }
+                              }
+                            },
+                            "validPeriod": {
+                              "TimePeriod": {
+                                "beginPosition": "2016-04-29T00:00:00Z",
+                                "endPosition": ""
+                              }
+                            },
+                            "localReferenceSurface": "",
+                            "applicationArea": "",
+                            "sourceOfObservation": "",
+                            "exposure": "",
+                            "representativeness": ""
+                          }
+                        }
+                      }
+                    },
+                    "observedProperty": "",
+                    "featureOfInterest": "",
+                    "result": {
+                      "ResultSet": {
+                        "distributionInfo": {
+                          "MD_Distribution": {
+                            "distributor": {
+                              "MD_Distributor": {
+                                "distributorContact": {
+                                  "CI_ResponsibleParty": {
+                                    "role": ""
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "ObservingCapability": {
+                "boundedBy": "",
+                "facility": "",
+                "programAffiliation": [
+                  "",
+                  "",
+                  "",
+                  ""
+                ],
+                "observation": {
+                  "OM_Observation": {
+                    "boundedBy": "",
+                    "type": "",
+                    "metadata": {
+                      "MD_Metadata": {
+                        "contact": {
+                          "CI_ResponsibleParty": {
+                            "role": ""
+                          }
+                        },
+                        "dateStamp": {
+                          "Date": ""
+                        },
+                        "identificationInfo": ""
+                      }
+                    },
+                    "phenomenonTime": "",
+                    "resultTime": "",
+                    "procedure": {
+                      "Process": {
+                        "boundedBy": "",
+                        "deployment": {
+                          "Deployment": {
+                            "boundedBy": "",
+                            "deployedEquipment": {
+                              "Equipment": {
+                                "identifier": "",
+                                "boundedBy": "",
+                                "responsibleParty": {
+                                  "ResponsibleParty": {
+                                    "responsibleParty": {
+                                      "CI_ResponsibleParty": {
+                                        "role": ""
+                                      }
+                                    }
+                                  }
+                                },
+                                "geospatialLocation": {
+                                  "GeospatialLocation": {
+                                    "geoLocation": {
+                                      "Point": {
+                                        "pos": "-6.1166666667 106.65"
+                                      }
+                                    },
+                                    "validPeriod": {
+                                      "TimePeriod": {
+                                        "beginPosition": "",
+                                        "endPosition": ""
+                                      }
+                                    }
+                                  }
+                                },
+                                "manufacturer": "(unknown)",
+                                "model": "unknown",
+                                "observingMethod": "",
+                                "equipmentLog": {
+                                  "EquipmentLog": {
+                                    "boundedBy": "",
+                                    "equipment": ""
+                                  }
+                                }
+                              }
+                            },
+                            "dataGeneration": {
+                              "DataGeneration": {
+                                "boundedBy": "",
+                                "validPeriod": {
+                                  "TimePeriod": {
+                                    "beginPosition": "2016-04-29T00:00:00Z",
+                                    "endPosition": ""
+                                  }
+                                },
+                                "schedule": {
+                                  "Schedule": {
+                                    "startMonth": 1,
+                                    "endMonth": 12,
+                                    "startWeekday": 1,
+                                    "endWeekday": 7,
+                                    "startHour": 0,
+                                    "endHour": 23,
+                                    "startMinute": 0,
+                                    "endMinute": 59,
+                                    "diurnalBaseTime": "00:00:00Z"
+                                  }
+                                },
+                                "sampling": {
+                                  "Sampling": ""
+                                },
+                                "reporting": {
+                                  "Reporting": {
+                                    "internationalExchange": true,
+                                    "uom": "",
+                                    "temporalReportingInterval": "PT3H",
+                                    "timeStampMeaning": "",
+                                    "dataPolicy": {
+                                      "DataPolicy": {
+                                        "dataPolicy": "",
+                                        "attribution": {
+                                          "Attribution": {
+                                            "originator": {
+                                              "CI_ResponsibleParty": {
+                                                "role": ""
+                                              }
+                                            }
+                                          }
+                                        }
+                                      }
+                                    },
+                                    "referenceTimeSource": "",
+                                    "levelOfData": "",
+                                    "dataFormat": "",
+                                    "timeliness": "PT10M"
+                                  }
+                                }
+                              }
+                            },
+                            "validPeriod": {
+                              "TimePeriod": {
+                                "beginPosition": "2016-04-29T00:00:00Z",
+                                "endPosition": ""
+                              }
+                            },
+                            "heightAboveLocalReferenceSurface": 2,
+                            "localReferenceSurface": "",
+                            "applicationArea": "",
+                            "sourceOfObservation": "",
+                            "exposure": "",
+                            "representativeness": ""
+                          }
+                        }
+                      }
+                    },
+                    "observedProperty": "",
+                    "featureOfInterest": "",
+                    "result": {
+                      "ResultSet": {
+                        "distributionInfo": {
+                          "MD_Distribution": {
+                            "distributor": {
+                              "MD_Distributor": {
+                                "distributorContact": {
+                                  "CI_ResponsibleParty": {
+                                    "role": ""
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "ObservingCapability": {
+                "boundedBy": "",
+                "facility": "",
+                "programAffiliation": [
+                  "",
+                  "",
+                  ""
+                ],
+                "observation": {
+                  "OM_Observation": {
+                    "boundedBy": "",
+                    "type": "",
+                    "metadata": {
+                      "MD_Metadata": {
+                        "contact": {
+                          "CI_ResponsibleParty": {
+                            "role": ""
+                          }
+                        },
+                        "dateStamp": {
+                          "Date": ""
+                        },
+                        "identificationInfo": ""
+                      }
+                    },
+                    "phenomenonTime": "",
+                    "resultTime": "",
+                    "procedure": {
+                      "Process": {
+                        "boundedBy": "",
+                        "deployment": {
+                          "Deployment": {
+                            "boundedBy": "",
+                            "deployedEquipment": {
+                              "Equipment": {
+                                "identifier": "",
+                                "boundedBy": "",
+                                "responsibleParty": {
+                                  "ResponsibleParty": {
+                                    "responsibleParty": {
+                                      "CI_ResponsibleParty": {
+                                        "role": ""
+                                      }
+                                    }
+                                  }
+                                },
+                                "observingMethod": "",
+                                "equipmentLog": {
+                                  "EquipmentLog": {
+                                    "boundedBy": "",
+                                    "equipment": ""
+                                  }
+                                }
+                              }
+                            },
+                            "dataGeneration": {
+                              "DataGeneration": {
+                                "boundedBy": "",
+                                "validPeriod": {
+                                  "TimePeriod": {
+                                    "beginPosition": "2020-05-16T00:00:00Z",
+                                    "endPosition": ""
+                                  }
+                                },
+                                "schedule": {
+                                  "Schedule": {
+                                    "startMonth": 1,
+                                    "endMonth": 12,
+                                    "startWeekday": 1,
+                                    "endWeekday": 7,
+                                    "startHour": 0,
+                                    "endHour": 23,
+                                    "startMinute": 0,
+                                    "endMinute": 59
+                                  }
+                                },
+                                "sampling": {
+                                  "Sampling": ""
+                                },
+                                "reporting": {
+                                  "Reporting": {
+                                    "internationalExchange": true,
+                                    "uom": "",
+                                    "temporalReportingInterval": "PT12H",
+                                    "timeStampMeaning": "",
+                                    "dataPolicy": {
+                                      "DataPolicy": {
+                                        "dataPolicy": "",
+                                        "attribution": {
+                                          "Attribution": {
+                                            "originator": {
+                                              "CI_ResponsibleParty": {
+                                                "role": ""
+                                              }
+                                            }
+                                          }
+                                        }
+                                      }
+                                    },
+                                    "referenceTimeSource": "",
+                                    "levelOfData": "",
+                                    "dataFormat": ""
+                                  }
+                                }
+                              }
+                            },
+                            "validPeriod": {
+                              "TimePeriod": {
+                                "beginPosition": "2020-05-16T00:00:00Z",
+                                "endPosition": ""
+                              }
+                            },
+                            "localReferenceSurface": "",
+                            "applicationArea": "",
+                            "sourceOfObservation": "",
+                            "exposure": "",
+                            "representativeness": ""
+                          }
+                        }
+                      }
+                    },
+                    "observedProperty": "",
+                    "featureOfInterest": "",
+                    "result": {
+                      "ResultSet": {
+                        "distributionInfo": {
+                          "MD_Distribution": {
+                            "distributor": {
+                              "MD_Distributor": {
+                                "distributorContact": {
+                                  "CI_ResponsibleParty": {
+                                    "role": ""
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "ObservingCapability": {
+                "boundedBy": "",
+                "facility": "",
+                "programAffiliation": [
+                  "",
+                  ""
+                ],
+                "observation": {
+                  "OM_Observation": {
+                    "boundedBy": "",
+                    "type": "",
+                    "metadata": {
+                      "MD_Metadata": {
+                        "contact": {
+                          "CI_ResponsibleParty": {
+                            "role": ""
+                          }
+                        },
+                        "dateStamp": {
+                          "Date": ""
+                        },
+                        "identificationInfo": ""
+                      }
+                    },
+                    "phenomenonTime": "",
+                    "resultTime": "",
+                    "procedure": {
+                      "Process": {
+                        "boundedBy": "",
+                        "deployment": {
+                          "Deployment": {
+                            "boundedBy": "",
+                            "deployedEquipment": {
+                              "Equipment": {
+                                "identifier": "",
+                                "boundedBy": "",
+                                "responsibleParty": {
+                                  "ResponsibleParty": {
+                                    "responsibleParty": {
+                                      "CI_ResponsibleParty": {
+                                        "role": ""
+                                      }
+                                    }
+                                  }
+                                },
+                                "geospatialLocation": {
+                                  "GeospatialLocation": {
+                                    "geoLocation": {
+                                      "Point": {
+                                        "pos": "-6.1166666667 106.65"
+                                      }
+                                    },
+                                    "validPeriod": {
+                                      "TimePeriod": {
+                                        "beginPosition": "",
+                                        "endPosition": ""
+                                      }
+                                    }
+                                  }
+                                },
+                                "manufacturer": "(unknown)",
+                                "model": "unknown",
+                                "observingMethod": "",
+                                "equipmentLog": {
+                                  "EquipmentLog": {
+                                    "boundedBy": "",
+                                    "equipment": ""
+                                  }
+                                }
+                              }
+                            },
+                            "dataGeneration": {
+                              "DataGeneration": {
+                                "boundedBy": "",
+                                "validPeriod": {
+                                  "TimePeriod": {
+                                    "beginPosition": "2016-04-29T00:00:00Z",
+                                    "endPosition": ""
+                                  }
+                                },
+                                "schedule": {
+                                  "Schedule": {
+                                    "startMonth": 1,
+                                    "endMonth": 12,
+                                    "startWeekday": 1,
+                                    "endWeekday": 7,
+                                    "startHour": 0,
+                                    "endHour": 23,
+                                    "startMinute": 0,
+                                    "endMinute": 59,
+                                    "diurnalBaseTime": "00:00:00Z"
+                                  }
+                                },
+                                "sampling": {
+                                  "Sampling": ""
+                                },
+                                "reporting": {
+                                  "Reporting": {
+                                    "internationalExchange": true,
+                                    "uom": "",
+                                    "temporalReportingInterval": "PT3H",
+                                    "timeStampMeaning": "",
+                                    "dataPolicy": {
+                                      "DataPolicy": {
+                                        "dataPolicy": "",
+                                        "attribution": {
+                                          "Attribution": {
+                                            "originator": {
+                                              "CI_ResponsibleParty": {
+                                                "role": ""
+                                              }
+                                            }
+                                          }
+                                        }
+                                      }
+                                    },
+                                    "referenceTimeSource": "",
+                                    "levelOfData": "",
+                                    "dataFormat": "",
+                                    "timeliness": "PT1H"
+                                  }
+                                }
+                              }
+                            },
+                            "validPeriod": {
+                              "TimePeriod": {
+                                "beginPosition": "2016-04-29T00:00:00Z",
+                                "endPosition": ""
+                              }
+                            },
+                            "localReferenceSurface": "",
+                            "applicationArea": "",
+                            "sourceOfObservation": "",
+                            "exposure": "",
+                            "representativeness": ""
+                          }
+                        }
+                      }
+                    },
+                    "observedProperty": "",
+                    "featureOfInterest": "",
+                    "result": {
+                      "ResultSet": {
+                        "distributionInfo": {
+                          "MD_Distribution": {
+                            "distributor": {
+                              "MD_Distributor": {
+                                "distributorContact": {
+                                  "CI_ResponsibleParty": {
+                                    "role": ""
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "ObservingCapability": {
+                "boundedBy": "",
+                "facility": "",
+                "programAffiliation": [
+                  "",
+                  ""
+                ],
+                "observation": {
+                  "OM_Observation": {
+                    "boundedBy": "",
+                    "type": "",
+                    "metadata": {
+                      "MD_Metadata": {
+                        "contact": {
+                          "CI_ResponsibleParty": {
+                            "role": ""
+                          }
+                        },
+                        "dateStamp": {
+                          "Date": ""
+                        },
+                        "identificationInfo": ""
+                      }
+                    },
+                    "phenomenonTime": "",
+                    "resultTime": "",
+                    "procedure": {
+                      "Process": {
+                        "boundedBy": "",
+                        "deployment": {
+                          "Deployment": {
+                            "boundedBy": "",
+                            "deployedEquipment": {
+                              "Equipment": {
+                                "identifier": "",
+                                "boundedBy": "",
+                                "responsibleParty": {
+                                  "ResponsibleParty": {
+                                    "responsibleParty": {
+                                      "CI_ResponsibleParty": {
+                                        "role": ""
+                                      }
+                                    }
+                                  }
+                                },
+                                "geospatialLocation": {
+                                  "GeospatialLocation": {
+                                    "geoLocation": {
+                                      "Point": {
+                                        "pos": "-6.1166666667 106.65"
+                                      }
+                                    },
+                                    "validPeriod": {
+                                      "TimePeriod": {
+                                        "beginPosition": "",
+                                        "endPosition": ""
+                                      }
+                                    }
+                                  }
+                                },
+                                "manufacturer": "(unknown)",
+                                "model": "unknown",
+                                "observingMethod": "",
+                                "equipmentLog": {
+                                  "EquipmentLog": {
+                                    "boundedBy": "",
+                                    "equipment": ""
+                                  }
+                                }
+                              }
+                            },
+                            "dataGeneration": {
+                              "DataGeneration": {
+                                "boundedBy": "",
+                                "validPeriod": {
+                                  "TimePeriod": {
+                                    "beginPosition": "2016-04-29T00:00:00Z",
+                                    "endPosition": ""
+                                  }
+                                },
+                                "schedule": {
+                                  "Schedule": {
+                                    "startMonth": 1,
+                                    "endMonth": 12,
+                                    "startWeekday": 1,
+                                    "endWeekday": 7,
+                                    "startHour": 0,
+                                    "endHour": 23,
+                                    "startMinute": 0,
+                                    "endMinute": 59,
+                                    "diurnalBaseTime": "00:00:00Z"
+                                  }
+                                },
+                                "sampling": {
+                                  "Sampling": ""
+                                },
+                                "reporting": {
+                                  "Reporting": {
+                                    "internationalExchange": true,
+                                    "uom": "",
+                                    "temporalReportingInterval": "PT3H",
+                                    "timeStampMeaning": "",
+                                    "dataPolicy": {
+                                      "DataPolicy": {
+                                        "dataPolicy": "",
+                                        "attribution": {
+                                          "Attribution": {
+                                            "originator": {
+                                              "CI_ResponsibleParty": {
+                                                "role": ""
+                                              }
+                                            }
+                                          }
+                                        }
+                                      }
+                                    },
+                                    "referenceTimeSource": "",
+                                    "levelOfData": "",
+                                    "dataFormat": "",
+                                    "timeliness": "PT10M"
+                                  }
+                                }
+                              }
+                            },
+                            "validPeriod": {
+                              "TimePeriod": {
+                                "beginPosition": "2016-04-29T00:00:00Z",
+                                "endPosition": ""
+                              }
+                            },
+                            "localReferenceSurface": "",
+                            "applicationArea": "",
+                            "sourceOfObservation": "",
+                            "exposure": "",
+                            "representativeness": ""
+                          }
+                        }
+                      }
+                    },
+                    "observedProperty": "",
+                    "featureOfInterest": "",
+                    "result": {
+                      "ResultSet": {
+                        "distributionInfo": {
+                          "MD_Distribution": {
+                            "distributor": {
+                              "MD_Distributor": {
+                                "distributorContact": {
+                                  "CI_ResponsibleParty": {
+                                    "role": ""
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "ObservingCapability": {
+                "boundedBy": "",
+                "facility": "",
+                "programAffiliation": [
+                  "",
+                  "",
+                  ""
+                ],
+                "observation": {
+                  "OM_Observation": {
+                    "boundedBy": "",
+                    "type": "",
+                    "metadata": {
+                      "MD_Metadata": {
+                        "contact": {
+                          "CI_ResponsibleParty": {
+                            "role": ""
+                          }
+                        },
+                        "dateStamp": {
+                          "Date": ""
+                        },
+                        "identificationInfo": ""
+                      }
+                    },
+                    "phenomenonTime": "",
+                    "resultTime": "",
+                    "procedure": {
+                      "Process": {
+                        "boundedBy": "",
+                        "deployment": {
+                          "Deployment": {
+                            "boundedBy": "",
+                            "deployedEquipment": {
+                              "Equipment": {
+                                "identifier": "",
+                                "boundedBy": "",
+                                "responsibleParty": {
+                                  "ResponsibleParty": {
+                                    "responsibleParty": {
+                                      "CI_ResponsibleParty": {
+                                        "role": ""
+                                      }
+                                    }
+                                  }
+                                },
+                                "observingMethod": "",
+                                "equipmentLog": {
+                                  "EquipmentLog": {
+                                    "boundedBy": "",
+                                    "equipment": ""
+                                  }
+                                }
+                              }
+                            },
+                            "dataGeneration": {
+                              "DataGeneration": {
+                                "boundedBy": "",
+                                "validPeriod": {
+                                  "TimePeriod": {
+                                    "beginPosition": "",
+                                    "endPosition": ""
+                                  }
+                                },
+                                "schedule": {
+                                  "Schedule": {
+                                    "startMonth": 1,
+                                    "endMonth": 12,
+                                    "startWeekday": 1,
+                                    "endWeekday": 7,
+                                    "startHour": 0,
+                                    "endHour": 23,
+                                    "startMinute": 0,
+                                    "endMinute": 59
+                                  }
+                                },
+                                "sampling": {
+                                  "Sampling": ""
+                                },
+                                "reporting": {
+                                  "Reporting": {
+                                    "internationalExchange": true,
+                                    "uom": "",
+                                    "temporalReportingInterval": "PT3H",
+                                    "timeStampMeaning": "",
+                                    "dataPolicy": {
+                                      "DataPolicy": {
+                                        "dataPolicy": "",
+                                        "attribution": {
+                                          "Attribution": {
+                                            "originator": {
+                                              "CI_ResponsibleParty": {
+                                                "role": ""
+                                              }
+                                            }
+                                          }
+                                        }
+                                      }
+                                    },
+                                    "referenceTimeSource": "",
+                                    "levelOfData": "",
+                                    "dataFormat": "",
+                                    "timeliness": "PT10M"
+                                  }
+                                }
+                              }
+                            },
+                            "validPeriod": {
+                              "TimePeriod": {
+                                "beginPosition": "",
+                                "endPosition": ""
+                              }
+                            },
+                            "localReferenceSurface": "",
+                            "applicationArea": "",
+                            "sourceOfObservation": "",
+                            "exposure": "",
+                            "representativeness": ""
+                          }
+                        }
+                      }
+                    },
+                    "observedProperty": "",
+                    "featureOfInterest": "",
+                    "result": {
+                      "ResultSet": {
+                        "distributionInfo": {
+                          "MD_Distribution": {
+                            "distributor": {
+                              "MD_Distributor": {
+                                "distributorContact": {
+                                  "CI_ResponsibleParty": {
+                                    "role": ""
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "ObservingCapability": {
+                "boundedBy": "",
+                "facility": "",
+                "programAffiliation": [
+                  "",
+                  ""
+                ],
+                "observation": {
+                  "OM_Observation": {
+                    "boundedBy": "",
+                    "type": "",
+                    "metadata": {
+                      "MD_Metadata": {
+                        "contact": {
+                          "CI_ResponsibleParty": {
+                            "role": ""
+                          }
+                        },
+                        "dateStamp": {
+                          "Date": ""
+                        },
+                        "identificationInfo": ""
+                      }
+                    },
+                    "phenomenonTime": "",
+                    "resultTime": "",
+                    "procedure": {
+                      "Process": {
+                        "boundedBy": "",
+                        "deployment": {
+                          "Deployment": {
+                            "boundedBy": "",
+                            "deployedEquipment": {
+                              "Equipment": {
+                                "identifier": "",
+                                "boundedBy": "",
+                                "responsibleParty": {
+                                  "ResponsibleParty": {
+                                    "responsibleParty": {
+                                      "CI_ResponsibleParty": {
+                                        "role": ""
+                                      }
+                                    }
+                                  }
+                                },
+                                "observingMethod": "",
+                                "equipmentLog": {
+                                  "EquipmentLog": {
+                                    "boundedBy": "",
+                                    "equipment": ""
+                                  }
+                                }
+                              }
+                            },
+                            "dataGeneration": {
+                              "DataGeneration": {
+                                "boundedBy": "",
+                                "validPeriod": {
+                                  "TimePeriod": {
+                                    "beginPosition": "2020-05-16T00:00:00Z",
+                                    "endPosition": ""
+                                  }
+                                },
+                                "schedule": {
+                                  "Schedule": {
+                                    "startMonth": 1,
+                                    "endMonth": 12,
+                                    "startWeekday": 1,
+                                    "endWeekday": 7,
+                                    "startHour": 0,
+                                    "endHour": 23,
+                                    "startMinute": 0,
+                                    "endMinute": 59
+                                  }
+                                },
+                                "sampling": {
+                                  "Sampling": ""
+                                },
+                                "reporting": {
+                                  "Reporting": {
+                                    "internationalExchange": true,
+                                    "uom": "",
+                                    "temporalReportingInterval": "PT12H",
+                                    "timeStampMeaning": "",
+                                    "dataPolicy": {
+                                      "DataPolicy": {
+                                        "dataPolicy": "",
+                                        "attribution": {
+                                          "Attribution": {
+                                            "originator": {
+                                              "CI_ResponsibleParty": {
+                                                "role": ""
+                                              }
+                                            }
+                                          }
+                                        }
+                                      }
+                                    },
+                                    "referenceTimeSource": "",
+                                    "levelOfData": "",
+                                    "dataFormat": ""
+                                  }
+                                }
+                              }
+                            },
+                            "validPeriod": {
+                              "TimePeriod": {
+                                "beginPosition": "2020-05-16T00:00:00Z",
+                                "endPosition": ""
+                              }
+                            },
+                            "localReferenceSurface": "",
+                            "applicationArea": "",
+                            "sourceOfObservation": "",
+                            "exposure": "",
+                            "representativeness": ""
+                          }
+                        }
+                      }
+                    },
+                    "observedProperty": "",
+                    "featureOfInterest": "",
+                    "result": {
+                      "ResultSet": {
+                        "distributionInfo": {
+                          "MD_Distribution": {
+                            "distributor": {
+                              "MD_Distributor": {
+                                "distributorContact": {
+                                  "CI_ResponsibleParty": {
+                                    "role": ""
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "ObservingCapability": {
+                "boundedBy": "",
+                "facility": "",
+                "programAffiliation": [
+                  "",
+                  ""
+                ],
+                "observation": {
+                  "OM_Observation": {
+                    "boundedBy": "",
+                    "type": "",
+                    "metadata": {
+                      "MD_Metadata": {
+                        "contact": {
+                          "CI_ResponsibleParty": {
+                            "role": ""
+                          }
+                        },
+                        "dateStamp": {
+                          "Date": ""
+                        },
+                        "identificationInfo": ""
+                      }
+                    },
+                    "phenomenonTime": "",
+                    "resultTime": "",
+                    "procedure": {
+                      "Process": {
+                        "boundedBy": "",
+                        "deployment": {
+                          "Deployment": {
+                            "boundedBy": "",
+                            "deployedEquipment": {
+                              "Equipment": {
+                                "identifier": "",
+                                "boundedBy": "",
+                                "responsibleParty": {
+                                  "ResponsibleParty": {
+                                    "responsibleParty": {
+                                      "CI_ResponsibleParty": {
+                                        "role": ""
+                                      }
+                                    }
+                                  }
+                                },
+                                "geospatialLocation": {
+                                  "GeospatialLocation": {
+                                    "geoLocation": {
+                                      "Point": {
+                                        "pos": "-6.1166666667 106.65"
+                                      }
+                                    },
+                                    "validPeriod": {
+                                      "TimePeriod": {
+                                        "beginPosition": "",
+                                        "endPosition": ""
+                                      }
+                                    }
+                                  }
+                                },
+                                "manufacturer": "(unknown)",
+                                "model": "unknown",
+                                "observingMethod": "",
+                                "equipmentLog": {
+                                  "EquipmentLog": {
+                                    "boundedBy": "",
+                                    "equipment": ""
+                                  }
+                                }
+                              }
+                            },
+                            "dataGeneration": {
+                              "DataGeneration": {
+                                "boundedBy": "",
+                                "validPeriod": {
+                                  "TimePeriod": {
+                                    "beginPosition": "2016-04-29T00:00:00Z",
+                                    "endPosition": ""
+                                  }
+                                },
+                                "schedule": {
+                                  "Schedule": {
+                                    "startMonth": 1,
+                                    "endMonth": 12,
+                                    "startWeekday": 1,
+                                    "endWeekday": 7,
+                                    "startHour": 0,
+                                    "endHour": 23,
+                                    "startMinute": 0,
+                                    "endMinute": 59,
+                                    "diurnalBaseTime": "00:00:00Z"
+                                  }
+                                },
+                                "sampling": {
+                                  "Sampling": ""
+                                },
+                                "reporting": {
+                                  "Reporting": {
+                                    "internationalExchange": true,
+                                    "uom": "",
+                                    "temporalReportingInterval": "PT3H",
+                                    "timeStampMeaning": "",
+                                    "dataPolicy": {
+                                      "DataPolicy": {
+                                        "dataPolicy": "",
+                                        "attribution": {
+                                          "Attribution": {
+                                            "originator": {
+                                              "CI_ResponsibleParty": {
+                                                "role": ""
+                                              }
+                                            }
+                                          }
+                                        }
+                                      }
+                                    },
+                                    "referenceTimeSource": "",
+                                    "levelOfData": "",
+                                    "dataFormat": "",
+                                    "timeliness": "PT10M"
+                                  }
+                                }
+                              }
+                            },
+                            "validPeriod": {
+                              "TimePeriod": {
+                                "beginPosition": "2016-04-29T00:00:00Z",
+                                "endPosition": ""
+                              }
+                            },
+                            "localReferenceSurface": "",
+                            "applicationArea": "",
+                            "sourceOfObservation": "",
+                            "exposure": "",
+                            "representativeness": ""
+                          }
+                        }
+                      }
+                    },
+                    "observedProperty": "",
+                    "featureOfInterest": "",
+                    "result": {
+                      "ResultSet": {
+                        "distributionInfo": {
+                          "MD_Distribution": {
+                            "distributor": {
+                              "MD_Distributor": {
+                                "distributorContact": {
+                                  "CI_ResponsibleParty": {
+                                    "role": ""
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "ObservingCapability": {
+                "boundedBy": "",
+                "facility": "",
+                "programAffiliation": [
+                  "",
+                  ""
+                ],
+                "observation": {
+                  "OM_Observation": {
+                    "boundedBy": "",
+                    "type": "",
+                    "metadata": {
+                      "MD_Metadata": {
+                        "contact": {
+                          "CI_ResponsibleParty": {
+                            "role": ""
+                          }
+                        },
+                        "dateStamp": {
+                          "Date": ""
+                        },
+                        "identificationInfo": ""
+                      }
+                    },
+                    "phenomenonTime": "",
+                    "resultTime": "",
+                    "procedure": {
+                      "Process": {
+                        "boundedBy": "",
+                        "deployment": {
+                          "Deployment": {
+                            "boundedBy": "",
+                            "deployedEquipment": {
+                              "Equipment": {
+                                "identifier": "",
+                                "boundedBy": "",
+                                "responsibleParty": {
+                                  "ResponsibleParty": {
+                                    "responsibleParty": {
+                                      "CI_ResponsibleParty": {
+                                        "role": ""
+                                      }
+                                    }
+                                  }
+                                },
+                                "geospatialLocation": {
+                                  "GeospatialLocation": {
+                                    "geoLocation": {
+                                      "Point": {
+                                        "pos": "-6.1166666667 106.65"
+                                      }
+                                    },
+                                    "validPeriod": {
+                                      "TimePeriod": {
+                                        "beginPosition": "",
+                                        "endPosition": ""
+                                      }
+                                    }
+                                  }
+                                },
+                                "manufacturer": "(unknown)",
+                                "model": "unknown",
+                                "observingMethod": "",
+                                "equipmentLog": {
+                                  "EquipmentLog": {
+                                    "boundedBy": "",
+                                    "equipment": ""
+                                  }
+                                }
+                              }
+                            },
+                            "dataGeneration": {
+                              "DataGeneration": {
+                                "boundedBy": "",
+                                "validPeriod": {
+                                  "TimePeriod": {
+                                    "beginPosition": "2016-04-29T00:00:00Z",
+                                    "endPosition": ""
+                                  }
+                                },
+                                "schedule": {
+                                  "Schedule": {
+                                    "startMonth": 1,
+                                    "endMonth": 12,
+                                    "startWeekday": 1,
+                                    "endWeekday": 7,
+                                    "startHour": 0,
+                                    "endHour": 23,
+                                    "startMinute": 0,
+                                    "endMinute": 59,
+                                    "diurnalBaseTime": "00:00:00Z"
+                                  }
+                                },
+                                "sampling": {
+                                  "Sampling": ""
+                                },
+                                "reporting": {
+                                  "Reporting": {
+                                    "internationalExchange": true,
+                                    "uom": "",
+                                    "temporalReportingInterval": "PT3H",
+                                    "timeStampMeaning": "",
+                                    "dataPolicy": {
+                                      "DataPolicy": {
+                                        "dataPolicy": "",
+                                        "attribution": {
+                                          "Attribution": {
+                                            "originator": {
+                                              "CI_ResponsibleParty": {
+                                                "role": ""
+                                              }
+                                            }
+                                          }
+                                        }
+                                      }
+                                    },
+                                    "referenceTimeSource": "",
+                                    "levelOfData": "",
+                                    "dataFormat": "",
+                                    "timeliness": "PT10M"
+                                  }
+                                }
+                              }
+                            },
+                            "validPeriod": {
+                              "TimePeriod": {
+                                "beginPosition": "2016-04-29T00:00:00Z",
+                                "endPosition": ""
+                              }
+                            },
+                            "localReferenceSurface": "",
+                            "applicationArea": "",
+                            "sourceOfObservation": "",
+                            "exposure": "",
+                            "representativeness": ""
+                          }
+                        }
+                      }
+                    },
+                    "observedProperty": "",
+                    "featureOfInterest": "",
+                    "result": {
+                      "ResultSet": {
+                        "distributionInfo": {
+                          "MD_Distribution": {
+                            "distributor": {
+                              "MD_Distributor": {
+                                "distributorContact": {
+                                  "CI_ResponsibleParty": {
+                                    "role": ""
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "ObservingCapability": {
+                "boundedBy": "",
+                "facility": "",
+                "programAffiliation": [
+                  "",
+                  "",
+                  ""
+                ],
+                "observation": {
+                  "OM_Observation": {
+                    "boundedBy": "",
+                    "type": "",
+                    "metadata": {
+                      "MD_Metadata": {
+                        "contact": {
+                          "CI_ResponsibleParty": {
+                            "role": ""
+                          }
+                        },
+                        "dateStamp": {
+                          "Date": ""
+                        },
+                        "identificationInfo": ""
+                      }
+                    },
+                    "phenomenonTime": "",
+                    "resultTime": "",
+                    "procedure": {
+                      "Process": {
+                        "boundedBy": "",
+                        "deployment": {
+                          "Deployment": {
+                            "boundedBy": "",
+                            "deployedEquipment": {
+                              "Equipment": {
+                                "identifier": "",
+                                "boundedBy": "",
+                                "responsibleParty": {
+                                  "ResponsibleParty": {
+                                    "responsibleParty": {
+                                      "CI_ResponsibleParty": {
+                                        "role": ""
+                                      }
+                                    }
+                                  }
+                                },
+                                "observingMethod": "",
+                                "equipmentLog": {
+                                  "EquipmentLog": {
+                                    "boundedBy": "",
+                                    "equipment": ""
+                                  }
+                                }
+                              }
+                            },
+                            "dataGeneration": {
+                              "DataGeneration": {
+                                "boundedBy": "",
+                                "validPeriod": {
+                                  "TimePeriod": {
+                                    "beginPosition": "2020-05-16T00:00:00Z",
+                                    "endPosition": ""
+                                  }
+                                },
+                                "schedule": {
+                                  "Schedule": {
+                                    "startMonth": 1,
+                                    "endMonth": 12,
+                                    "startWeekday": 1,
+                                    "endWeekday": 7,
+                                    "startHour": 0,
+                                    "endHour": 23,
+                                    "startMinute": 0,
+                                    "endMinute": 59
+                                  }
+                                },
+                                "sampling": {
+                                  "Sampling": ""
+                                },
+                                "reporting": {
+                                  "Reporting": {
+                                    "internationalExchange": true,
+                                    "uom": "",
+                                    "temporalReportingInterval": "PT12H",
+                                    "timeStampMeaning": "",
+                                    "dataPolicy": {
+                                      "DataPolicy": {
+                                        "dataPolicy": "",
+                                        "attribution": {
+                                          "Attribution": {
+                                            "originator": {
+                                              "CI_ResponsibleParty": {
+                                                "role": ""
+                                              }
+                                            }
+                                          }
+                                        }
+                                      }
+                                    },
+                                    "referenceTimeSource": "",
+                                    "levelOfData": "",
+                                    "dataFormat": ""
+                                  }
+                                }
+                              }
+                            },
+                            "validPeriod": {
+                              "TimePeriod": {
+                                "beginPosition": "2020-05-16T00:00:00Z",
+                                "endPosition": ""
+                              }
+                            },
+                            "localReferenceSurface": "",
+                            "applicationArea": "",
+                            "sourceOfObservation": "",
+                            "exposure": "",
+                            "representativeness": ""
+                          }
+                        }
+                      }
+                    },
+                    "observedProperty": "",
+                    "featureOfInterest": "",
+                    "result": {
+                      "ResultSet": {
+                        "distributionInfo": {
+                          "MD_Distribution": {
+                            "distributor": {
+                              "MD_Distributor": {
+                                "distributorContact": {
+                                  "CI_ResponsibleParty": {
+                                    "role": ""
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "ObservingCapability": {
+                "boundedBy": "",
+                "facility": "",
+                "programAffiliation": [
+                  "",
+                  "",
+                  ""
+                ],
+                "observation": {
+                  "OM_Observation": {
+                    "boundedBy": "",
+                    "type": "",
+                    "metadata": {
+                      "MD_Metadata": {
+                        "contact": {
+                          "CI_ResponsibleParty": {
+                            "role": ""
+                          }
+                        },
+                        "dateStamp": {
+                          "Date": ""
+                        },
+                        "identificationInfo": ""
+                      }
+                    },
+                    "phenomenonTime": "",
+                    "resultTime": "",
+                    "procedure": {
+                      "Process": {
+                        "boundedBy": "",
+                        "deployment": {
+                          "Deployment": {
+                            "boundedBy": "",
+                            "deployedEquipment": {
+                              "Equipment": {
+                                "identifier": "",
+                                "boundedBy": "",
+                                "responsibleParty": {
+                                  "ResponsibleParty": {
+                                    "responsibleParty": {
+                                      "CI_ResponsibleParty": {
+                                        "role": ""
+                                      }
+                                    }
+                                  }
+                                },
+                                "geospatialLocation": {
+                                  "GeospatialLocation": {
+                                    "geoLocation": {
+                                      "Point": {
+                                        "pos": "-6.1166666667 106.65"
+                                      }
+                                    },
+                                    "validPeriod": {
+                                      "TimePeriod": {
+                                        "beginPosition": "",
+                                        "endPosition": ""
+                                      }
+                                    }
+                                  }
+                                },
+                                "manufacturer": "(unknown)",
+                                "model": "unknown",
+                                "observingMethod": "",
+                                "equipmentLog": {
+                                  "EquipmentLog": {
+                                    "boundedBy": "",
+                                    "equipment": ""
+                                  }
+                                }
+                              }
+                            },
+                            "dataGeneration": {
+                              "DataGeneration": {
+                                "boundedBy": "",
+                                "validPeriod": {
+                                  "TimePeriod": {
+                                    "beginPosition": "2016-04-29T00:00:00Z",
+                                    "endPosition": ""
+                                  }
+                                },
+                                "schedule": {
+                                  "Schedule": {
+                                    "startMonth": 1,
+                                    "endMonth": 12,
+                                    "startWeekday": 1,
+                                    "endWeekday": 7,
+                                    "startHour": 0,
+                                    "endHour": 23,
+                                    "startMinute": 0,
+                                    "endMinute": 59,
+                                    "diurnalBaseTime": "00:00:00Z"
+                                  }
+                                },
+                                "sampling": {
+                                  "Sampling": ""
+                                },
+                                "reporting": {
+                                  "Reporting": {
+                                    "internationalExchange": true,
+                                    "uom": "",
+                                    "temporalReportingInterval": "PT3H",
+                                    "timeStampMeaning": "",
+                                    "dataPolicy": {
+                                      "DataPolicy": {
+                                        "dataPolicy": "",
+                                        "attribution": {
+                                          "Attribution": {
+                                            "originator": {
+                                              "CI_ResponsibleParty": {
+                                                "role": ""
+                                              }
+                                            }
+                                          }
+                                        }
+                                      }
+                                    },
+                                    "referenceTimeSource": "",
+                                    "levelOfData": "",
+                                    "dataFormat": "",
+                                    "timeliness": "PT10M"
+                                  }
+                                }
+                              }
+                            },
+                            "validPeriod": {
+                              "TimePeriod": {
+                                "beginPosition": "2016-04-29T00:00:00Z",
+                                "endPosition": ""
+                              }
+                            },
+                            "heightAboveLocalReferenceSurface": 10,
+                            "localReferenceSurface": "",
+                            "applicationArea": "",
+                            "sourceOfObservation": "",
+                            "exposure": "",
+                            "representativeness": ""
+                          }
+                        }
+                      }
+                    },
+                    "observedProperty": "",
+                    "featureOfInterest": "",
+                    "result": {
+                      "ResultSet": {
+                        "distributionInfo": {
+                          "MD_Distribution": {
+                            "distributor": {
+                              "MD_Distributor": {
+                                "distributorContact": {
+                                  "CI_ResponsibleParty": {
+                                    "role": ""
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "ObservingCapability": {
+                "boundedBy": "",
+                "facility": "",
+                "programAffiliation": [
+                  "",
+                  "",
+                  ""
+                ],
+                "observation": {
+                  "OM_Observation": {
+                    "boundedBy": "",
+                    "type": "",
+                    "metadata": {
+                      "MD_Metadata": {
+                        "contact": {
+                          "CI_ResponsibleParty": {
+                            "role": ""
+                          }
+                        },
+                        "dateStamp": {
+                          "Date": ""
+                        },
+                        "identificationInfo": ""
+                      }
+                    },
+                    "phenomenonTime": "",
+                    "resultTime": "",
+                    "procedure": {
+                      "Process": {
+                        "boundedBy": "",
+                        "deployment": {
+                          "Deployment": {
+                            "boundedBy": "",
+                            "deployedEquipment": {
+                              "Equipment": {
+                                "identifier": "",
+                                "boundedBy": "",
+                                "responsibleParty": {
+                                  "ResponsibleParty": {
+                                    "responsibleParty": {
+                                      "CI_ResponsibleParty": {
+                                        "role": ""
+                                      }
+                                    }
+                                  }
+                                },
+                                "geospatialLocation": {
+                                  "GeospatialLocation": {
+                                    "geoLocation": {
+                                      "Point": {
+                                        "pos": "-6.1166666667 106.65"
+                                      }
+                                    },
+                                    "validPeriod": {
+                                      "TimePeriod": {
+                                        "beginPosition": "",
+                                        "endPosition": ""
+                                      }
+                                    }
+                                  }
+                                },
+                                "manufacturer": "(unknown)",
+                                "model": "unknown",
+                                "observingMethod": "",
+                                "equipmentLog": {
+                                  "EquipmentLog": {
+                                    "boundedBy": "",
+                                    "equipment": ""
+                                  }
+                                }
+                              }
+                            },
+                            "dataGeneration": {
+                              "DataGeneration": {
+                                "boundedBy": "",
+                                "validPeriod": {
+                                  "TimePeriod": {
+                                    "beginPosition": "2016-04-29T00:00:00Z",
+                                    "endPosition": ""
+                                  }
+                                },
+                                "schedule": {
+                                  "Schedule": {
+                                    "startMonth": 1,
+                                    "endMonth": 12,
+                                    "startWeekday": 1,
+                                    "endWeekday": 7,
+                                    "startHour": 0,
+                                    "endHour": 23,
+                                    "startMinute": 0,
+                                    "endMinute": 59,
+                                    "diurnalBaseTime": "00:00:00Z"
+                                  }
+                                },
+                                "sampling": {
+                                  "Sampling": ""
+                                },
+                                "reporting": {
+                                  "Reporting": {
+                                    "internationalExchange": true,
+                                    "uom": "",
+                                    "temporalReportingInterval": "PT3H",
+                                    "timeStampMeaning": "",
+                                    "dataPolicy": {
+                                      "DataPolicy": {
+                                        "dataPolicy": "",
+                                        "attribution": {
+                                          "Attribution": {
+                                            "originator": {
+                                              "CI_ResponsibleParty": {
+                                                "role": ""
+                                              }
+                                            }
+                                          }
+                                        }
+                                      }
+                                    },
+                                    "referenceTimeSource": "",
+                                    "levelOfData": "",
+                                    "dataFormat": "",
+                                    "timeliness": "PT10M"
+                                  }
+                                }
+                              }
+                            },
+                            "validPeriod": {
+                              "TimePeriod": {
+                                "beginPosition": "2016-04-29T00:00:00Z",
+                                "endPosition": ""
+                              }
+                            },
+                            "heightAboveLocalReferenceSurface": 10,
+                            "localReferenceSurface": "",
+                            "applicationArea": "",
+                            "sourceOfObservation": "",
+                            "exposure": "",
+                            "representativeness": ""
+                          }
+                        }
+                      }
+                    },
+                    "observedProperty": "",
+                    "featureOfInterest": "",
+                    "result": {
+                      "ResultSet": {
+                        "distributionInfo": {
+                          "MD_Distribution": {
+                            "distributor": {
+                              "MD_Distributor": {
+                                "distributorContact": {
+                                  "CI_ResponsibleParty": {
+                                    "role": ""
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }

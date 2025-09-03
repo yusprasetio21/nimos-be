@@ -1,0 +1,19 @@
+includes:
+    - ./vendor/nunomaduro/larastan/extension.neon
+
+parameters:
+    paths:
+        - app
+    # The level 9 is the highest level
+    level: 8
+    ignoreErrors:
+        - '#PHPDoc tag @var#'
+        - '#Unable to resolve the template type [a-zA-Z]+ in call to function collect#'
+    excludePaths:
+        - ./_ide_helper.php
+        - ./_ide_helper_models.php
+        - ./app/Domains/UnitType/Http/Controllers/Lists/Trees/VariableTreeHelper.php
+    checkMissingIterableValueType: false
+    checkGenericClassInNonGenericObjectType: false
+    treatPhpDocTypesAsCertain: false
+    editorUrl: 'vscode://file/%%file%%:%%line%%'

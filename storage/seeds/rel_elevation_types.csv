@@ -1,0 +1,8 @@
+notation,name.en,name.id,description.en,description.id
+high,at High,di tinggi,Between 75% and 95% of the elevation range,Antara 75% dan 95% dari kisaran ketinggian
+highest,at Highest,di tertinggi,In the highest 5% of the elevation range,Di 5% tertinggi dari kisaran ketinggian
+low,at Low,di Rendah,Between 5% and 25% of the elevation range,Antara 5% dan 25% dari kisaran ketinggian
+lowest,at Lowest,di Terendah,In the bottom 5% of the elevation range,Di bagian bawah 5% dari kisaran ketinggian
+middle,at Middle,di tengah,Between 25% and 75% of the elevation range,Antara 25% dan 75% dari kisaran ketinggian
+inapplicable,inapplicable,tidak dapat diterapkan,"Inapplicable (topographic context is ""Plains"" or ""Basins"")","Tidak dapat diterapkan (konteks topografi adalah ""Dataran"" atau ""Cekungan"")"
+unknown,unknown,tidak diketahui,The relative elevation is unknown.,Ketinggian relatif tidak diketahui.

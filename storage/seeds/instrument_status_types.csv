@@ -1,0 +1,6 @@
+notation,name.en,name.id,description.en,description.id
+inactive,Not in service / inactive,Tidak dalam layanan / tidak aktif,The instrument is deployed but presently not in service,Instrumen terpasang tetapi saat ini tidak dalam layanan
+inapplicable,inapplicable,tidak dapat diterapkan,None of the codes in the table are applicable in the context of this particular observation,Tak satu pun dari kode dalam tabel yang berlaku dalam konteks pengamatan khusus ini
+operational,Operational,Operasional,The instrument is declared operational and subject to routine maintenance,Instrumen dinyatakan beroperasi dan mengikuti perawatan rutin
+testing,Testing / commissioning,Pengujian / commissioning,The instrument is deployed for testing purposes and the information provided may not be reliable,Instrumen digunakan untuk tujuan pengujian dan informasi yang diberikan mungkin tidak dapat diandalkan
+unknown,unknown,tidak diketahui,The instrument operating status is unknown,Status pengoperasian instrumen tidak diketahui

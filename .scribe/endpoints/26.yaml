@@ -1,0 +1,181 @@
+name: 'GeopositioningMethod Management'
+description: |-
+
+  APIs for managing geopositioning_methods
+endpoints:
+  -
+    httpMethods:
+      - GET
+    uri: api/geopositioning-methods
+    metadata:
+      title: 'Display a listing of the resource.'
+      description: ''
+      authenticated: true
+      custom: []
+    headers:
+      Authorization: 'Bearer {YOUR_AUTH_KEY}'
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters: []
+    queryParameters: []
+    bodyParameters: []
+    responses:
+      -
+        status: 200
+        content: '{"environment":{"application_name":"Sistem Metadata","laravel_version":"9.38.0","php_version":"8.1.11","composer_version":"2.4.3","environment":"local","debug_mode":"ENABLED","url":"localhost:${APP_PORT}","maintenance_mode":"OFF"},"cache":{"config":"CACHED","events":"NOT CACHED","routes":"CACHED","views":"NOT CACHED"},"drivers":{"broadcasting":"log","cache":"redis","database":"pgsql","logs":"stack \/ daily","mail":"smtp","octane":"swoole","queue":"redis","session":"redis"}}'
+        headers:
+          cache-control: 'no-cache, private'
+          content-type: application/json
+          vary: Origin
+          set-cookie: 'XSRF-TOKEN=eyJpdiI6InVFK3Q2Lzc1dFFlaXhscVN2SW13eUE9PSIsInZhbHVlIjoiSjJBT3lGME9FcmtkZGU4Z2tROXEwRmRYcGlDcER3UkpuYitmM0MvMWpDRGNYSzljWnRlSFBTdFo0clg3R0ZWcEZFZUJkYURYNHk3bzZzcjVCQk04eW5QdlU1a3RPTDNXdHlRNXc0WVI2UGkwUUVsdjZnVGZSVnMvUTZzQlMzcmoiLCJtYWMiOiI5OWI0MGJmNjk2NGMyNThhMWYyODExYjIxMzVkMDcxNjNiOTZkNDQ5YmYxZjNkOTBkM2UwMDFjMTM2ZGYxODQwIiwidGFnIjoiIn0%3D; expires=Wed, 02 Nov 2022 12:21:09 GMT; Max-Age=7200; path=/; domain=localhost; samesite=lax; sistem_metadata_session=eyJpdiI6Im42M1ljOElBUUhlQ05oK3ZIck9uVHc9PSIsInZhbHVlIjoiQnFmdlczNHhPUGtEZHFpQXNDSVlFbUhZT1lRQ0ZiMnp5eGJLajhkM2ljd0VTOGk2RHR1eUlVWGVPbjFXd0lsY2k4RGM1SG0vSjVXemwyVUE5UzM3TzdlNU11Ris1RENJcUZyZEJ3YURtNEt2dWg4a0FqRTk0djhLVkp2NFJrcGYiLCJtYWMiOiJhZDYyY2NhMzI1MmI5M2YwMzc5MTM3MWE5Mzg3NDljZmZkY2E1ZjViYjRkYzhlY2JlMTc2MDc3N2ViMTI3MWRlIiwidGFnIjoiIn0%3D; expires=Wed, 02 Nov 2022 12:21:09 GMT; Max-Age=7200; path=/; domain=localhost; httponly; samesite=lax'
+        description: null
+    responseFields: []
+  -
+    httpMethods:
+      - POST
+    uri: api/geopositioning-methods
+    metadata:
+      title: 'Store a newly created resource in storage.'
+      description: ''
+      authenticated: true
+      custom: []
+    headers:
+      Authorization: 'Bearer {YOUR_AUTH_KEY}'
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters: []
+    queryParameters: []
+    bodyParameters:
+      notation:
+        name: notation
+        description: ''
+        required: true
+        example: vitae
+        type: string
+        custom: []
+      name:
+        name: name
+        description: ''
+        required: true
+        example:
+          - repellat
+        type: 'string[]'
+        custom: []
+      description:
+        name: description
+        description: ''
+        required: false
+        example:
+          - null
+        type: 'string[]'
+        custom: []
+    responses: []
+    responseFields: []
+  -
+    httpMethods:
+      - GET
+    uri: 'api/geopositioning-methods/{id}'
+    metadata:
+      title: 'Display the specified resource.'
+      description: ''
+      authenticated: true
+      custom: []
+    headers:
+      Authorization: 'Bearer {YOUR_AUTH_KEY}'
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters:
+      id:
+        name: id
+        description: 'The ID of the geopositioning method.'
+        required: true
+        example: 1
+        type: integer
+        custom: []
+    queryParameters: []
+    bodyParameters: []
+    responses:
+      -
+        status: 200
+        content: '{"environment":{"application_name":"Sistem Metadata","laravel_version":"9.38.0","php_version":"8.1.11","composer_version":"2.4.3","environment":"local","debug_mode":"ENABLED","url":"localhost:${APP_PORT}","maintenance_mode":"OFF"},"cache":{"config":"CACHED","events":"NOT CACHED","routes":"CACHED","views":"NOT CACHED"},"drivers":{"broadcasting":"log","cache":"redis","database":"pgsql","logs":"stack \/ daily","mail":"smtp","octane":"swoole","queue":"redis","session":"redis"}}'
+        headers:
+          cache-control: 'no-cache, private'
+          content-type: application/json
+          vary: Origin
+          set-cookie: 'XSRF-TOKEN=eyJpdiI6IjhTcFRIL2pSMjlmZnJUR3pxWmx5VXc9PSIsInZhbHVlIjoiTEJjUWZaa2tBcjkxakhFdUZDb1JLREZTbTVlR0tlTFpyMm14WnZ2YzVaZnl5MTlIdkhxTzM0V1hNc3pQWnFzejNkQ0hQMnRYRVYvK0RMUFJweWNtT0twZ0FVZjI5YmZPK2NWSVdYSklXR1JjSWpoT3o4RTl0VzdyVE82L3EvQmoiLCJtYWMiOiI3ZTZiYWM3NjRkYmZlYjhmMzZkMzM3N2ZhMmY5Y2IwZTMzMDczOTUyYjQzYjNmZmM2NWZlN2JmMWNmYTJiOTZhIiwidGFnIjoiIn0%3D; expires=Wed, 02 Nov 2022 12:21:11 GMT; Max-Age=7200; path=/; domain=localhost; samesite=lax; sistem_metadata_session=eyJpdiI6IlNnMmV0aVYwMENDSGdCU25ZYW9WR3c9PSIsInZhbHVlIjoiY29ENzc3OENBbHJZbGNWV0lvUlNIeXE0Sm03R1JhU21jb0FkS3p6S1p6WmRmTHlHUm9jKzgyZjBNNyt2OVplTDlwWkQ2RUwwWUhmbWNzVXcwZHlQck1wUHFHU3o4NzNGS3Z5NmJrK3Y4ZldYZnFJYXhCaS95VmVhZTZBNTB2Y3oiLCJtYWMiOiIyNmE1NGI5MmU0ZDA1ZDk3YzM0NTE2NDcxMmIyNjVlOGEzMDVlZDIxYzEwOTc0NWY1MDE2Y2ZhNmQ5YWY5NDVmIiwidGFnIjoiIn0%3D; expires=Wed, 02 Nov 2022 12:21:11 GMT; Max-Age=7200; path=/; domain=localhost; httponly; samesite=lax'
+        description: null
+    responseFields: []
+  -
+    httpMethods:
+      - PUT
+      - PATCH
+    uri: 'api/geopositioning-methods/{id}'
+    metadata:
+      title: 'Update the specified resource in storage.'
+      description: ''
+      authenticated: true
+      custom: []
+    headers:
+      Authorization: 'Bearer {YOUR_AUTH_KEY}'
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters:
+      id:
+        name: id
+        description: 'The ID of the geopositioning method.'
+        required: true
+        example: 1
+        type: integer
+        custom: []
+    queryParameters: []
+    bodyParameters:
+      notation:
+        name: notation
+        description: ''
+        required: true
+        example: et
+        type: string
+        custom: []
+      name:
+        name: name
+        description: ''
+        required: true
+        example:
+          - velit
+        type: 'string[]'
+        custom: []
+      description:
+        name: description
+        description: ''
+        required: false
+        example:
+          - null
+        type: 'string[]'
+        custom: []
+    responses: []
+    responseFields: []
+  -
+    httpMethods:
+      - DELETE
+    uri: 'api/geopositioning-methods/{id}'
+    metadata:
+      title: 'Remove the specified resource from storage.'
+      description: ''
+      authenticated: true
+      custom: []
+    headers:
+      Authorization: 'Bearer {YOUR_AUTH_KEY}'
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters:
+      id:
+        name: id
+        description: 'The ID of the geopositioning method.'
+        required: true
+        example: 1
+        type: integer
+        custom: []
+    queryParameters: []
+    bodyParameters: []
+    responses: []
+    responseFields: []

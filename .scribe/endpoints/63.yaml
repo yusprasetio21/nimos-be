@@ -1,0 +1,146 @@
+name: "Stations' Documents management"
+description: |-
+
+  APIs for viewing stations' documents and assigning them
+endpoints:
+  -
+    httpMethods:
+      - GET
+    uri: 'api/stations/{station_id}/documents'
+    metadata:
+      title: 'Display a listing of the resource.'
+      description: ''
+      authenticated: true
+      custom: []
+    headers:
+      Authorization: 'Bearer {YOUR_AUTH_KEY}'
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters:
+      station_id:
+        name: station_id
+        description: 'The ID of the station.'
+        required: true
+        example: 1
+        type: integer
+        custom: []
+    queryParameters: []
+    bodyParameters: []
+    responses:
+      -
+        status: 200
+        content: '{"environment":{"application_name":"Sistem Metadata","laravel_version":"9.38.0","php_version":"8.1.11","composer_version":"2.4.3","environment":"local","debug_mode":"ENABLED","url":"localhost:${APP_PORT}","maintenance_mode":"OFF"},"cache":{"config":"CACHED","events":"NOT CACHED","routes":"CACHED","views":"NOT CACHED"},"drivers":{"broadcasting":"log","cache":"redis","database":"pgsql","logs":"stack \/ daily","mail":"smtp","octane":"swoole","queue":"redis","session":"redis"}}'
+        headers:
+          cache-control: 'no-cache, private'
+          content-type: application/json
+          vary: Origin
+          set-cookie: 'XSRF-TOKEN=eyJpdiI6ImdYNGk1QlRmeVc3WjVjM1VkTFBGeFE9PSIsInZhbHVlIjoiQmNSdXkwUVg4QkwyM2cxMitZNjJDa2hCbkNETFNIOVJYMEFoTHNzendKazBaQnNaajJ2bXV1dHdub08xaDJHZG1DUWxYMW1sR05XMVE2dVZ3c3haSUQzWmNNWmJVQ1ZDdXdwMVAxc1k2SGFEaytvdG5taDh3TzdtZS9oZzNGdjYiLCJtYWMiOiJkOWRmZTdhY2U1ZTM1MjVkMTEyNDE2NzY1MTY0NmJmMDZlYWUyZmYzZTUxODkxMjM0MWRkZTUwZDE5NjhhOGU3IiwidGFnIjoiIn0%3D; expires=Wed, 02 Nov 2022 12:28:51 GMT; Max-Age=7200; path=/; domain=localhost; samesite=lax; sistem_metadata_session=eyJpdiI6IlBNK1VIMEQwVGVUZHA3dFpNalZGQkE9PSIsInZhbHVlIjoiTDdEZE5yZGQ4M0RvNk0zTER0SEFZU1R0NDNmR09WdzVXcnhZaEdYK2gzK2lyd2R2RlovVXNjSG52Z1JyQTFBSzVScWNCLzNCZTRKUGs5WENvTTRuejdhSUJhdnRXOWE2SXU4Qi82SEJKVUtKLzY5dVlMUXowYlBJT1BFTGYrTzgiLCJtYWMiOiJhM2I1Y2QwNzMzMjBhNWFmZjY0ZTU3ZDU1OTA4NGEzYTZmYzE0N2UyMTRhOTZiYTVlZTRlN2I1NTMzZDY4MDU2IiwidGFnIjoiIn0%3D; expires=Wed, 02 Nov 2022 12:28:51 GMT; Max-Age=7200; path=/; domain=localhost; httponly; samesite=lax'
+        description: null
+    responseFields: []
+  -
+    httpMethods:
+      - POST
+    uri: 'api/stations/{station_id}/documents'
+    metadata:
+      title: 'Store a newly created resource in storage.'
+      description: ''
+      authenticated: true
+      custom: []
+    headers:
+      Authorization: 'Bearer {YOUR_AUTH_KEY}'
+      Content-Type: multipart/form-data
+      Accept: application/json
+    urlParameters:
+      station_id:
+        name: station_id
+        description: 'The ID of the station.'
+        required: true
+        example: 1
+        type: integer
+        custom: []
+    queryParameters: []
+    bodyParameters:
+      documents:
+        name: documents
+        description: ''
+        required: false
+        example:
+          - []
+        type: 'object[]'
+        custom: []
+      'documents[].id':
+        name: 'documents[].id'
+        description: ''
+        required: false
+        example: null
+        type: string
+        custom: []
+      'documents[].document':
+        name: 'documents[].document'
+        description: 'Must be a file. Must not be greater than 4096 kilobytes.'
+        required: true
+        example: null
+        type: file
+        custom: []
+      'documents[].title':
+        name: 'documents[].title'
+        description: ''
+        required: false
+        example: dicta
+        type: string
+        custom: []
+      'documents[].author':
+        name: 'documents[].author'
+        description: ''
+        required: false
+        example: aut
+        type: string
+        custom: []
+      'documents[].date':
+        name: 'documents[].date'
+        description: 'Must be a valid date.'
+        required: false
+        example: '2022-11-02T17:20:49'
+        type: string
+        custom: []
+      'documents[].description':
+        name: 'documents[].description'
+        description: ''
+        required: false
+        example: natus
+        type: string
+        custom: []
+    responses: []
+    responseFields: []
+  -
+    httpMethods:
+      - DELETE
+    uri: 'api/stations/{station_id}/documents/{id}'
+    metadata:
+      title: 'Remove the specified resource from storage.'
+      description: ''
+      authenticated: true
+      custom: []
+    headers:
+      Authorization: 'Bearer {YOUR_AUTH_KEY}'
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters:
+      station_id:
+        name: station_id
+        description: 'The ID of the station.'
+        required: true
+        example: 1
+        type: integer
+        custom: []
+      id:
+        name: id
+        description: 'The ID of the document.'
+        required: true
+        example: 4
+        type: integer
+        custom: []
+    queryParameters: []
+    bodyParameters: []
+    responses: []
+    responseFields: []

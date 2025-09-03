@@ -1,0 +1,149 @@
+name: 'Province Management'
+description: |-
+
+  APIs for managing provinces
+endpoints:
+  -
+    httpMethods:
+      - GET
+    uri: api/provinces
+    metadata:
+      title: 'Display a listing of the resource.'
+      description: ''
+      authenticated: true
+      custom: []
+    headers:
+      Authorization: 'Bearer {YOUR_AUTH_KEY}'
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters: []
+    queryParameters: []
+    bodyParameters: []
+    responses:
+      -
+        status: 200
+        content: '{"environment":{"application_name":"Sistem Metadata","laravel_version":"9.38.0","php_version":"8.1.11","composer_version":"2.4.3","environment":"local","debug_mode":"ENABLED","url":"localhost:${APP_PORT}","maintenance_mode":"OFF"},"cache":{"config":"CACHED","events":"NOT CACHED","routes":"CACHED","views":"NOT CACHED"},"drivers":{"broadcasting":"log","cache":"redis","database":"pgsql","logs":"stack \/ daily","mail":"smtp","octane":"swoole","queue":"redis","session":"redis"}}'
+        headers:
+          cache-control: 'no-cache, private'
+          content-type: application/json
+          vary: Origin
+          set-cookie: 'XSRF-TOKEN=eyJpdiI6IlI5SDMwdTFyNmR3NVkzQmt0WTYvU0E9PSIsInZhbHVlIjoiTnZhcFZ1R3ZSYmJGZHYwYU1GMisvTUpmeGZmbjN4SGtKZENzTHNOV2hSOXhzVjNkZEwxUUxYNER1cnl5QitReGlhQ1lKbUprVlVEcXFrS1JWb2YvYVY0RExVV2NmU3R5V0xFa0JmOUFPaEpsekpVUnJVVy9jemQzaTVtbi9ramQiLCJtYWMiOiJjZWJlYzQzNThlNzQ4MjcxOGM4ZDkyYzdlZmE3MjdiN2MwOGE2ZTFkY2MwNzc0MzlmYzk4YjYwOGU4NWZhNGQ5IiwidGFnIjoiIn0%3D; expires=Wed, 02 Nov 2022 12:21:35 GMT; Max-Age=7200; path=/; domain=localhost; samesite=lax; sistem_metadata_session=eyJpdiI6Ik9WeldSQ3NWM3dkd00zMGJ2T0F6RkE9PSIsInZhbHVlIjoiS2hmZUZSQUVPcVBWZExia2tpZkdCL0liZnJ4THZwbVliSjZ3alhjSTJuQUpmb25sSVpSbk5wVk5EQUtiU1pEMEtKMGYwRGJnblhodU9nQXNrc2FJclRnakdrRDdRU01kVXQyY2MzOHZHa3ZPR3QvOCtxMVV2RHlIQTF3aGF6VGkiLCJtYWMiOiIxNDk1YTJlYzA0ODdlYzk2YzQ1MWZiNzBiYzY2Y2VjYjhiNDE4ZTdmODY1NzY3ZDJkYTA5OGM3M2JlNTJhYmE3IiwidGFnIjoiIn0%3D; expires=Wed, 02 Nov 2022 12:21:35 GMT; Max-Age=7200; path=/; domain=localhost; httponly; samesite=lax'
+        description: null
+    responseFields: []
+  -
+    httpMethods:
+      - POST
+    uri: api/provinces
+    metadata:
+      title: 'Store a newly created resource in storage.'
+      description: ''
+      authenticated: true
+      custom: []
+    headers:
+      Authorization: 'Bearer {YOUR_AUTH_KEY}'
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters: []
+    queryParameters: []
+    bodyParameters:
+      name:
+        name: name
+        description: 'Must not be greater than 255 characters.'
+        required: true
+        example: sopactjmgcurgkswcvscxilmlyplklzwxsuixsaropmlyqfulwepqacpsmaqnspyayatzjhxdvvukbfaaqogpfikgqpemeentshyjrjxfgvbqdqooklwujfsqaxyqsyoeyqagwtntmdzmnzoesueqdnvmgvzibmbljlcyhwrczxgyeszuzwybodbytyalqsojkjlyfwjggmxguweuzuuerbhhyarjnmjdoxgzjucjazmelkzsjtfjmdxcnofnrl
+        type: string
+        custom: []
+    responses: []
+    responseFields: []
+  -
+    httpMethods:
+      - GET
+    uri: 'api/provinces/{id}'
+    metadata:
+      title: 'Display the specified resource.'
+      description: ''
+      authenticated: true
+      custom: []
+    headers:
+      Authorization: 'Bearer {YOUR_AUTH_KEY}'
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters:
+      id:
+        name: id
+        description: 'The ID of the province.'
+        required: true
+        example: 11
+        type: integer
+        custom: []
+    queryParameters: []
+    bodyParameters: []
+    responses:
+      -
+        status: 200
+        content: '{"environment":{"application_name":"Sistem Metadata","laravel_version":"9.38.0","php_version":"8.1.11","composer_version":"2.4.3","environment":"local","debug_mode":"ENABLED","url":"localhost:${APP_PORT}","maintenance_mode":"OFF"},"cache":{"config":"CACHED","events":"NOT CACHED","routes":"CACHED","views":"NOT CACHED"},"drivers":{"broadcasting":"log","cache":"redis","database":"pgsql","logs":"stack \/ daily","mail":"smtp","octane":"swoole","queue":"redis","session":"redis"}}'
+        headers:
+          cache-control: 'no-cache, private'
+          content-type: application/json
+          vary: Origin
+          set-cookie: 'XSRF-TOKEN=eyJpdiI6Illwem1BeTlZeUJkTmI2eTlWYlJHTVE9PSIsInZhbHVlIjoicm1RWmlFUXhqRXNVTHhqdDhsTE9NVTJhaFZ6TGRRZGhsdGl2ZUdsODVveWVUTGRUWXo4b1BFbVBZOEdBeStPNThmSjdSTkg2ang0am1scnJLMlR6ZHNFajlCM0g0MmJpaXRvUCt6bVQ4ZEJLWFdLNFJvc20vWG1FbXp4MWRQZ00iLCJtYWMiOiJhMmUwMDkzZjE0MDI0MzhlNjhhODY2MmI5NzE4MzUxYTgxNjA1NDhjYjkwM2Q1MTc4YjU4YTg5MDUwZDkwZmY5IiwidGFnIjoiIn0%3D; expires=Wed, 02 Nov 2022 12:21:38 GMT; Max-Age=7200; path=/; domain=localhost; samesite=lax; sistem_metadata_session=eyJpdiI6InZ6VXhsMEp4ZXl5U29iMFZKck42bnc9PSIsInZhbHVlIjoiQTFERmNLSVNRK1NZN1pHREwwbmtRQ2RPUGtYRTZtSFNCbFhRbXNWbGlsVmx1OEo0Z3I4V2x0bWFjVTBJcm83TkNmY2U5V2ZzdisvblJCQmhadVd3RTdXQjFqOXZGNzdQbDB0c3J0cytNUHRVdkJDZ3gramoxOC9neXNKcE5lVFgiLCJtYWMiOiI4OWNkNjM5YTUzMDUyNmY3ZDQwMWEzODZjZGJkMjk1YzQ2OWM1NWUyYmFhOGExMzUwZDRlMjVkNjllZTlmMGI5IiwidGFnIjoiIn0%3D; expires=Wed, 02 Nov 2022 12:21:38 GMT; Max-Age=7200; path=/; domain=localhost; httponly; samesite=lax'
+        description: null
+    responseFields: []
+  -
+    httpMethods:
+      - PUT
+      - PATCH
+    uri: 'api/provinces/{id}'
+    metadata:
+      title: 'Update the specified resource in storage.'
+      description: ''
+      authenticated: true
+      custom: []
+    headers:
+      Authorization: 'Bearer {YOUR_AUTH_KEY}'
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters:
+      id:
+        name: id
+        description: 'The ID of the province.'
+        required: true
+        example: 11
+        type: integer
+        custom: []
+    queryParameters: []
+    bodyParameters:
+      name:
+        name: name
+        description: 'Must not be greater than 255 characters.'
+        required: false
+        example: pfygxwxbbxseojizreoxcfwhfudaozlnbpzogmixjkrhayagwhtuouyuqbmueydhaj
+        type: string
+        custom: []
+    responses: []
+    responseFields: []
+  -
+    httpMethods:
+      - DELETE
+    uri: 'api/provinces/{id}'
+    metadata:
+      title: 'Remove the specified resource from storage.'
+      description: ''
+      authenticated: true
+      custom: []
+    headers:
+      Authorization: 'Bearer {YOUR_AUTH_KEY}'
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters:
+      id:
+        name: id
+        description: 'The ID of the province.'
+        required: true
+        example: 11
+        type: integer
+        custom: []
+    queryParameters: []
+    bodyParameters: []
+    responses: []
+    responseFields: []

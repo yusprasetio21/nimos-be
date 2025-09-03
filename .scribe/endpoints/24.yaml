@@ -1,0 +1,31 @@
+name: 'Geometry List'
+description: |-
+
+  APIs for viewing geometry_types list
+endpoints:
+  -
+    httpMethods:
+      - GET
+    uri: api/lists/types/geometries
+    metadata:
+      title: 'Display a listing of the resource.'
+      description: ''
+      authenticated: false
+      custom: []
+    headers:
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters: []
+    queryParameters: []
+    bodyParameters: []
+    responses:
+      -
+        status: 200
+        content: '{"environment":{"application_name":"Sistem Metadata","laravel_version":"9.38.0","php_version":"8.1.11","composer_version":"2.4.3","environment":"local","debug_mode":"ENABLED","url":"localhost:${APP_PORT}","maintenance_mode":"OFF"},"cache":{"config":"CACHED","events":"NOT CACHED","routes":"CACHED","views":"NOT CACHED"},"drivers":{"broadcasting":"log","cache":"redis","database":"pgsql","logs":"stack \/ daily","mail":"smtp","octane":"swoole","queue":"redis","session":"redis"}}'
+        headers:
+          cache-control: 'no-cache, private'
+          content-type: application/json
+          vary: Origin
+          set-cookie: 'XSRF-TOKEN=eyJpdiI6InhaQWxtWUQ3alZSRHdDWGYxRjd1MUE9PSIsInZhbHVlIjoiWjgyUkNuUGtuU0tjb21YNHd3VlFuUTE5OUdSWVNkTlgzM0R3UzducjhDYUprZEhaNlRHUE1iWkdoY2ptWjQ1RDh6aFh5TXNKTGVXUFNndHRFc3Vxa1U1U2tGWFMzdlJ0Tjl4QWhkZWJKcUVad2lmdDJ2Uy9YK0ZXaHgzcld1S2kiLCJtYWMiOiJjNTM2MjhlODc1Yzg0NDY0ZDdjNmE2ODViMWNlNDFkMWYxMmFhMDg4NmY0MjQ2Y2M4NWQ5MzA1MzdhZDcyNTllIiwidGFnIjoiIn0%3D; expires=Wed, 02 Nov 2022 12:23:19 GMT; Max-Age=7200; path=/; domain=localhost; samesite=lax; sistem_metadata_session=eyJpdiI6IlVYcnpMTUlwM01EQXZ0d3diVDJ2cEE9PSIsInZhbHVlIjoicFNld2tNUGtWQ1VESTZySk5MOXhNREdpM0psU0FZWi9ST0EvVThSWTNuN2hQUnhRNFZiWElPR1VQZmx4enZUNTlYb2x0aXNWZGpPNkRHSGoyN1Q4VzNsSkFxemo3dnp0UGZVQ3VRaDE3NWEwNDZZZ29ibFQvQ2c5Mm5pZkhpTjciLCJtYWMiOiI1YmM1MTYzM2M0Y2FiYjUxYTQ3ZDFhZDcxOWIwNzNhOTA4YTAwMTFmZGE0MTNjMjA1ZWJjOGM0MDQxNmEwZjg1IiwidGFnIjoiIn0%3D; expires=Wed, 02 Nov 2022 12:23:19 GMT; Max-Age=7200; path=/; domain=localhost; httponly; samesite=lax'
+        description: null
+    responseFields: []

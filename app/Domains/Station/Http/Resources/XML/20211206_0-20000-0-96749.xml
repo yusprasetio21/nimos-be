@@ -1,0 +1,2854 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<wmdr:WIGOSMetadataRecord
+	xmlns:gml="http://www.opengis.net/gml/3.2"
+	xmlns:xlink="http://www.w3.org/1999/xlink"
+	xmlns:wmdr="http://def.wmo.int/wmdr/2017"
+	xmlns:gco="http://www.isotc211.org/2005/gco"
+	xmlns:gmd="http://www.isotc211.org/2005/gmd"
+	xmlns:ns6="http://def.wmo.int/opm/2013"
+	xmlns:ns7="http://def.wmo.int/metce/2013"
+	xmlns:om="http://www.opengis.net/om/2.0"
+	xmlns:ns9="http://www.isotc211.org/2005/gts"
+	xmlns:sam="http://www.opengis.net/sampling/2.0"
+	xmlns:sams="http://www.opengis.net/samplingSpatial/2.0"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://def.wmo.int/wmdr/2017 http://schemas.wmo.int/wmdr/1.0RC9/wmdr.xsd">
+	<gml:boundedBy xsi:nil="true"/>
+	<wmdr:headerInformation>
+		<wmdr:Header>
+			<wmdr:fileDateTime>2021-12-06T00:00:00Z</wmdr:fileDateTime>
+			<wmdr:recordOwner>
+				<gmd:CI_ResponsibleParty id="wmo_meteoswiss">
+					<gmd:organisationName>
+						<gco:CharacterString>World Meteorological Organization WMO and Federal Office for Meteorology and Climatology MeteoSwiss</gco:CharacterString>
+					</gmd:organisationName>
+					<gmd:contactInfo xlink:type="simple">
+						<gmd:CI_Contact>
+							<gmd:address xlink:type="simple">
+								<gmd:CI_Address>
+									<gmd:electronicMailAddress>
+										<gco:CharacterString>oscar@wmo.int</gco:CharacterString>
+									</gmd:electronicMailAddress>
+									<gmd:electronicMailAddress>
+										<gco:CharacterString>https://oscar.wmo.int/surface/#/feedback</gco:CharacterString>
+									</gmd:electronicMailAddress>
+								</gmd:CI_Address>
+							</gmd:address>
+							<gmd:onlineResource xlink:type="simple">
+								<gmd:CI_OnlineResource>
+									<gmd:linkage>
+										<gmd:URL>https://oscar.wmo.int/surface</gmd:URL>
+									</gmd:linkage>
+								</gmd:CI_OnlineResource>
+							</gmd:onlineResource>
+						</gmd:CI_Contact>
+					</gmd:contactInfo>
+					<gmd:role>
+						<gmd:CI_RoleCode codeList="http://www.isotc211.org/2005/resources/Codelist/gmxCodelists.xml#CI_RoleCode" codeListValue="custodian"/>
+					</gmd:role>
+				</gmd:CI_ResponsibleParty>
+			</wmdr:recordOwner>
+		</wmdr:Header>
+	</wmdr:headerInformation>
+	<wmdr:facility>
+		<wmdr:ObservingFacility>
+			<gml:identifier codeSpace="0-20000-0-96749">0-20000-0-96749</gml:identifier>
+			<gml:name>JAKARTA/SOEKARNO-HATTA</gml:name>
+			<gml:name>STASIUN METEOROLOGI KELAS I SOEKARNO-HATTA</gml:name>
+			<gml:boundedBy xsi:nil="true"/>
+			<wmdr:responsibleParty>
+				<wmdr:ResponsibleParty>
+					<wmdr:responsibleParty>
+						<gmd:CI_ResponsibleParty>
+							<gmd:organisationName>
+								<gco:CharacterString>Agency for Meteorology Climatology and Geophysics</gco:CharacterString>
+							</gmd:organisationName>
+							<gmd:role>
+								<gmd:CI_RoleCode codeList="https://standards.iso.org/iso/19115/resources/Codelists/gml/CI_RoleCode.xml/owner" codeListValue="owner"/>
+							</gmd:role>
+						</gmd:CI_ResponsibleParty>
+					</wmdr:responsibleParty>
+					<wmdr:validPeriod xlink:type="simple">
+						<gml:TimePeriod gml:id="id_b074e824-0f52-7937-e053-148ef98d6de4">
+							<gml:beginPosition>2016-04-28T00:00:00Z</gml:beginPosition>
+							<gml:endPosition/>
+						</gml:TimePeriod>
+					</wmdr:validPeriod>
+				</wmdr:ResponsibleParty>
+			</wmdr:responsibleParty>
+			<wmdr:responsibleParty>
+				<wmdr:ResponsibleParty>
+					<wmdr:responsibleParty>
+						<gmd:CI_ResponsibleParty id="id_b074e82c-4aa0-7937-e053-148ef98d6de4">
+							<gmd:individualName>
+								<gco:CharacterString>Situmeang,Jaumil Achyar D.,Dr</gco:CharacterString>
+							</gmd:individualName>
+							<gmd:organisationName>
+								<gco:CharacterString>Agency for Meteorology Climatology and Geophysics</gco:CharacterString>
+							</gmd:organisationName>
+							<gmd:contactInfo xlink:type="simple">
+								<gmd:CI_Contact>
+									<gmd:phone xlink:type="simple">
+										<gmd:CI_Telephone>
+											<gmd:voice>
+												<gco:CharacterString>+62 21 4246321 (ext.1617)</gco:CharacterString>
+											</gmd:voice>
+										</gmd:CI_Telephone>
+									</gmd:phone>
+									<gmd:address xlink:type="simple">
+										<gmd:CI_Address>
+											<gmd:city>
+												<gco:CharacterString>Jakarta</gco:CharacterString>
+											</gmd:city>
+											<gmd:country>
+												<gco:CharacterString>IDN</gco:CharacterString>
+											</gmd:country>
+											<gmd:electronicMailAddress>
+												<gco:CharacterString>jaumil.achyar@bmkg.go.id</gco:CharacterString>
+											</gmd:electronicMailAddress>
+										</gmd:CI_Address>
+									</gmd:address>
+									<gmd:contactInstructions>
+										<gco:CharacterString>southWestPacific</gco:CharacterString>
+									</gmd:contactInstructions>
+								</gmd:CI_Contact>
+							</gmd:contactInfo>
+							<gmd:role>
+								<gmd:CI_RoleCode codeList="https://standards.iso.org/iso/19115/resources/Codelists/gml/CI_RoleCode.xml/pointOfContact" codeListValue="pointOfContact"/>
+							</gmd:role>
+						</gmd:CI_ResponsibleParty>
+					</wmdr:responsibleParty>
+				</wmdr:ResponsibleParty>
+			</wmdr:responsibleParty>
+			<wmdr:responsibleParty>
+				<wmdr:ResponsibleParty>
+					<wmdr:responsibleParty>
+						<gmd:CI_ResponsibleParty id="id_b5afc0ec-439e-40b3-9333-64d533639b88">
+							<gmd:individualName>
+								<gco:CharacterString>Sulkhi,Sulkhi,Ms</gco:CharacterString>
+							</gmd:individualName>
+							<gmd:organisationName>
+								<gco:CharacterString>Agency for Meteorology Climatology and Geophysics</gco:CharacterString>
+							</gmd:organisationName>
+							<gmd:contactInfo xlink:type="simple">
+								<gmd:CI_Contact>
+									<gmd:address xlink:type="simple">
+										<gmd:CI_Address>
+											<gmd:city>
+												<gco:CharacterString>Jakarta</gco:CharacterString>
+											</gmd:city>
+											<gmd:country>
+												<gco:CharacterString>IDN</gco:CharacterString>
+											</gmd:country>
+											<gmd:electronicMailAddress>
+												<gco:CharacterString>sulkhi25@gmail.com</gco:CharacterString>
+											</gmd:electronicMailAddress>
+										</gmd:CI_Address>
+									</gmd:address>
+									<gmd:contactInstructions>
+										<gco:CharacterString>southWestPacific</gco:CharacterString>
+									</gmd:contactInstructions>
+								</gmd:CI_Contact>
+							</gmd:contactInfo>
+							<gmd:role>
+								<gmd:CI_RoleCode codeList="https://standards.iso.org/iso/19115/resources/Codelists/gml/CI_RoleCode.xml/pointOfContact" codeListValue="pointOfContact"/>
+							</gmd:role>
+						</gmd:CI_ResponsibleParty>
+					</wmdr:responsibleParty>
+				</wmdr:ResponsibleParty>
+			</wmdr:responsibleParty>
+			<wmdr:responsibleParty>
+				<wmdr:ResponsibleParty>
+					<wmdr:responsibleParty>
+						<gmd:CI_ResponsibleParty id="id_2f92e9b7-7415-4298-8076-cd64e1c287fe">
+							<gmd:individualName>
+								<gco:CharacterString>Juanita,Putri,Ms</gco:CharacterString>
+							</gmd:individualName>
+							<gmd:organisationName>
+								<gco:CharacterString>Agency for Meteorology Climatology and Geophysics</gco:CharacterString>
+							</gmd:organisationName>
+							<gmd:contactInfo xlink:type="simple">
+								<gmd:CI_Contact>
+									<gmd:address xlink:type="simple">
+										<gmd:CI_Address>
+											<gmd:city>
+												<gco:CharacterString>jakarta</gco:CharacterString>
+											</gmd:city>
+											<gmd:country>
+												<gco:CharacterString>IDN</gco:CharacterString>
+											</gmd:country>
+											<gmd:electronicMailAddress>
+												<gco:CharacterString>sbdm.bmkg@gmail.com</gco:CharacterString>
+											</gmd:electronicMailAddress>
+										</gmd:CI_Address>
+									</gmd:address>
+									<gmd:contactInstructions>
+										<gco:CharacterString>southWestPacific</gco:CharacterString>
+									</gmd:contactInstructions>
+								</gmd:CI_Contact>
+							</gmd:contactInfo>
+							<gmd:role>
+								<gmd:CI_RoleCode codeList="https://standards.iso.org/iso/19115/resources/Codelists/gml/CI_RoleCode.xml/pointOfContact" codeListValue="pointOfContact"/>
+							</gmd:role>
+						</gmd:CI_ResponsibleParty>
+					</wmdr:responsibleParty>
+				</wmdr:ResponsibleParty>
+			</wmdr:responsibleParty>
+			<wmdr:geospatialLocation>
+				<wmdr:GeospatialLocation>
+					<wmdr:geoLocation xlink:type="simple">
+						<gml:Point>
+							<gml:pos>-6.12211 106.65472</gml:pos>
+						</gml:Point>
+					</wmdr:geoLocation>
+					<wmdr:validPeriod xlink:type="simple">
+						<gml:TimePeriod gml:id="id_b074e825-01cf-7937-e053-148ef98d6de4">
+							<gml:beginPosition>2016-04-28T00:00:00Z</gml:beginPosition>
+							<gml:endPosition/>
+						</gml:TimePeriod>
+					</wmdr:validPeriod>
+				</wmdr:GeospatialLocation>
+			</wmdr:geospatialLocation>
+			<wmdr:geospatialLocation>
+				<wmdr:GeospatialLocation>
+					<wmdr:geoLocation xlink:type="simple">
+						<gml:Point>
+							<gml:pos>6.12211 106.65472 8.0</gml:pos>
+						</gml:Point>
+					</wmdr:geoLocation>
+					<wmdr:validPeriod xlink:type="simple">
+						<gml:TimePeriod gml:id="id_b074e825-5cde-7937-e053-148ef98d6de4">
+							<gml:beginPosition>1985-04-01T00:00:00Z</gml:beginPosition>
+							<gml:endPosition/>
+						</gml:TimePeriod>
+					</wmdr:validPeriod>
+				</wmdr:GeospatialLocation>
+			</wmdr:geospatialLocation>
+			<wmdr:description>
+				<wmdr:Description>
+					<wmdr:description>The station was originally registered based on WMO Pub 9 Vol A information containing these observation remarks: A;CLIMAT(C);METAR;RBSN(ST);SPECI;SUNDUR;WT (see code table A for explanations). These remarks imply the following additional observations that could not be registered automatically: none.</wmdr:description>
+					<wmdr:validPeriod xlink:type="simple">
+						<gml:TimePeriod gml:id="id_b074e824-b49a-7937-e053-148ef98d6de4">
+							<gml:beginPosition>2016-04-28T00:00:00Z</gml:beginPosition>
+							<gml:endPosition/>
+						</gml:TimePeriod>
+					</wmdr:validPeriod>
+				</wmdr:Description>
+			</wmdr:description>
+			<wmdr:facilityType xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/FacilityType/landFixed"/>
+			<wmdr:dateEstablished>1985-04-01Z</wmdr:dateEstablished>
+			<wmdr:wmoRegion xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/WMORegion/southWestPacific"/>
+			<wmdr:territory>
+				<wmdr:Territory>
+					<wmdr:territoryName xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/TerritoryName/IDN"/>
+					<wmdr:validPeriod xlink:type="simple">
+						<gml:TimePeriod gml:id="id_b074e824-54a3-7937-e053-148ef98d6de4">
+							<gml:beginPosition>2016-04-28T00:00:00Z</gml:beginPosition>
+							<gml:endPosition/>
+						</gml:TimePeriod>
+					</wmdr:validPeriod>
+				</wmdr:Territory>
+			</wmdr:territory>
+			<wmdr:programAffiliation>
+				<wmdr:ProgramAffiliation>
+					<wmdr:programAffiliation xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/ProgramAffiliation/CLIMATc"/>
+					<wmdr:reportingStatus>
+						<wmdr:ReportingStatus>
+							<wmdr:reportingStatus xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/ReportingStatus/closed"/>
+							<wmdr:validPeriod xlink:type="simple">
+								<gml:TimePeriod gml:id="e0dbe384-c245-107f-e053-148ef98dacd7">
+									<gml:beginPosition>2022-06-07T00:00:00Z</gml:beginPosition>
+									<gml:endPosition/>
+								</gml:TimePeriod>
+							</wmdr:validPeriod>
+						</wmdr:ReportingStatus>
+					</wmdr:reportingStatus>
+					<wmdr:reportingStatus>
+						<wmdr:ReportingStatus>
+							<wmdr:reportingStatus xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/ReportingStatus/operational"/>
+							<wmdr:validPeriod xlink:type="simple">
+								<gml:TimePeriod gml:id="id_b074e827-e7af-7937-e053-148ef98d6de4">
+									<gml:beginPosition>1986-01-01T00:00:00Z</gml:beginPosition>
+									<gml:endPosition>2022-06-06T00:00:00Z</gml:endPosition>
+								</gml:TimePeriod>
+							</wmdr:validPeriod>
+						</wmdr:ReportingStatus>
+					</wmdr:reportingStatus>
+				</wmdr:ProgramAffiliation>
+			</wmdr:programAffiliation>
+			<wmdr:programAffiliation>
+				<wmdr:ProgramAffiliation>
+					<wmdr:programAffiliation xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/ProgramAffiliation/RBSNst"/>
+					<wmdr:reportingStatus>
+						<wmdr:ReportingStatus>
+							<wmdr:reportingStatus xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/ReportingStatus/closed"/>
+							<wmdr:validPeriod xlink:type="simple">
+								<gml:TimePeriod gml:id="e0dbe384-c246-107f-e053-148ef98dacd7">
+									<gml:beginPosition>2022-06-07T00:00:00Z</gml:beginPosition>
+									<gml:endPosition/>
+								</gml:TimePeriod>
+							</wmdr:validPeriod>
+						</wmdr:ReportingStatus>
+					</wmdr:reportingStatus>
+					<wmdr:reportingStatus>
+						<wmdr:ReportingStatus>
+							<wmdr:reportingStatus xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/ReportingStatus/operational"/>
+							<wmdr:validPeriod xlink:type="simple">
+								<gml:TimePeriod gml:id="id_b074e827-e7b0-7937-e053-148ef98d6de4">
+									<gml:beginPosition>1986-01-01T00:00:00Z</gml:beginPosition>
+									<gml:endPosition>2022-06-06T00:00:00Z</gml:endPosition>
+								</gml:TimePeriod>
+							</wmdr:validPeriod>
+						</wmdr:ReportingStatus>
+					</wmdr:reportingStatus>
+				</wmdr:ProgramAffiliation>
+			</wmdr:programAffiliation>
+			<wmdr:programAffiliation>
+				<wmdr:ProgramAffiliation>
+					<wmdr:programAffiliation xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/ProgramAffiliation/GBON"/>
+					<wmdr:reportingStatus>
+						<wmdr:ReportingStatus>
+							<wmdr:reportingStatus xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/ReportingStatus/operational"/>
+							<wmdr:validPeriod xlink:type="simple">
+								<gml:TimePeriod gml:id="e8262cec-8181-76a6-e053-148ef98d37b0">
+									<gml:beginPosition>2022-09-08T00:00:00Z</gml:beginPosition>
+									<gml:endPosition/>
+								</gml:TimePeriod>
+							</wmdr:validPeriod>
+						</wmdr:ReportingStatus>
+					</wmdr:reportingStatus>
+				</wmdr:ProgramAffiliation>
+			</wmdr:programAffiliation>
+			<wmdr:programAffiliation>
+				<wmdr:ProgramAffiliation>
+					<wmdr:programAffiliation xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/ProgramAffiliation/RBON"/>
+					<wmdr:reportingStatus>
+						<wmdr:ReportingStatus>
+							<wmdr:reportingStatus xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/ReportingStatus/operational"/>
+							<wmdr:validPeriod xlink:type="simple">
+								<gml:TimePeriod gml:id="e0dbe384-c244-107f-e053-148ef98dacd7">
+									<gml:beginPosition>2022-06-07T00:00:00Z</gml:beginPosition>
+									<gml:endPosition/>
+								</gml:TimePeriod>
+							</wmdr:validPeriod>
+						</wmdr:ReportingStatus>
+					</wmdr:reportingStatus>
+				</wmdr:ProgramAffiliation>
+			</wmdr:programAffiliation>
+			<wmdr:climateZone>
+				<wmdr:ClimateZone>
+					<wmdr:climateZone xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/ClimateZone/equatorialSavannahDrySummer"/>
+					<wmdr:validPeriod xlink:type="simple">
+						<gml:TimePeriod gml:id="id_b074e824-efba-7937-e053-148ef98d6de4">
+							<gml:beginPosition>1985-04-01T00:00:00Z</gml:beginPosition>
+							<gml:endPosition/>
+						</gml:TimePeriod>
+					</wmdr:validPeriod>
+				</wmdr:ClimateZone>
+			</wmdr:climateZone>
+			<wmdr:observation xlink:type="simple">
+				<wmdr:ObservingCapability>
+					<gml:boundedBy xsi:nil="true"/>
+					<wmdr:facility xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/0-20000-0-96749"/>
+					<wmdr:programAffiliation xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/ProgramAffiliation/RBSNst"/>
+					<wmdr:programAffiliation xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/ProgramAffiliation/RBON"/>
+					<wmdr:observation xlink:type="simple">
+						<om:OM_Observation>
+							<gml:boundedBy xsi:nil="true"/>
+							<om:type xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/Geometry/point"/>
+							<om:metadata xlink:type="simple">
+								<gmd:MD_Metadata>
+									<gmd:contact xlink:type="simple">
+										<gmd:CI_ResponsibleParty>
+											<gmd:role/>
+										</gmd:CI_ResponsibleParty>
+									</gmd:contact>
+									<gmd:dateStamp>
+										<gco:Date xsi:nil="true"/>
+									</gmd:dateStamp>
+									<gmd:identificationInfo xlink:type="simple"/>
+								</gmd:MD_Metadata>
+							</om:metadata>
+							<om:phenomenonTime xlink:type="simple"/>
+							<om:resultTime xlink:type="simple"/>
+							<om:procedure xlink:type="simple">
+								<wmdr:Process>
+									<gml:boundedBy xsi:nil="true"/>
+									<wmdr:deployment xlink:type="simple">
+										<wmdr:Deployment gml:id="id_07569ecb-1be2-4b50-ae01-caf6555e071c">
+											<gml:boundedBy xsi:nil="true"/>
+											<wmdr:deployedEquipment xlink:type="simple">
+												<wmdr:Equipment>
+													<gml:identifier codeSpace="http://codes.wmo.int/wmdr/ObservedVariableAtmosphere/179"/>
+													<gml:boundedBy xsi:nil="true"/>
+													<wmdr:responsibleParty>
+														<wmdr:ResponsibleParty>
+															<wmdr:responsibleParty>
+																<gmd:CI_ResponsibleParty>
+																	<gmd:role/>
+																</gmd:CI_ResponsibleParty>
+															</wmdr:responsibleParty>
+														</wmdr:ResponsibleParty>
+													</wmdr:responsibleParty>
+													<wmdr:geospatialLocation>
+														<wmdr:GeospatialLocation>
+															<wmdr:geoLocation xlink:type="simple">
+																<gml:Point>
+																	<gml:pos>-6.1166666667 106.65</gml:pos>
+																</gml:Point>
+															</wmdr:geoLocation>
+															<wmdr:validPeriod xlink:type="simple">
+																<gml:TimePeriod gml:id="id_b074e826-3c4a-7937-e053-148ef98d6de4">
+																	<gml:beginPosition/>
+																	<gml:endPosition/>
+																</gml:TimePeriod>
+															</wmdr:validPeriod>
+														</wmdr:GeospatialLocation>
+													</wmdr:geospatialLocation>
+													<wmdr:manufacturer>(unknown)</wmdr:manufacturer>
+													<wmdr:model>unknown</wmdr:model>
+													<wmdr:observingMethod xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/unknown"/>
+													<wmdr:equipmentLog xlink:type="simple">
+														<wmdr:EquipmentLog>
+															<gml:boundedBy xsi:nil="true"/>
+															<wmdr:equipment xlink:type="simple"/>
+														</wmdr:EquipmentLog>
+													</wmdr:equipmentLog>
+												</wmdr:Equipment>
+											</wmdr:deployedEquipment>
+											<wmdr:dataGeneration xlink:type="simple">
+												<wmdr:DataGeneration gml:id="id_9d0f051e-afbf-427e-bac6-727780e9e93a">
+													<gml:boundedBy xsi:nil="true"/>
+													<wmdr:validPeriod xlink:type="simple">
+														<gml:TimePeriod>
+															<gml:beginPosition>2016-04-29T00:00:00Z</gml:beginPosition>
+															<gml:endPosition/>
+														</gml:TimePeriod>
+													</wmdr:validPeriod>
+													<wmdr:schedule>
+														<wmdr:Schedule>
+															<wmdr:startMonth>1</wmdr:startMonth>
+															<wmdr:endMonth>12</wmdr:endMonth>
+															<wmdr:startWeekday>1</wmdr:startWeekday>
+															<wmdr:endWeekday>7</wmdr:endWeekday>
+															<wmdr:startHour>0</wmdr:startHour>
+															<wmdr:endHour>23</wmdr:endHour>
+															<wmdr:startMinute>0</wmdr:startMinute>
+															<wmdr:endMinute>59</wmdr:endMinute>
+															<wmdr:diurnalBaseTime>00:00:00Z</wmdr:diurnalBaseTime>
+														</wmdr:Schedule>
+													</wmdr:schedule>
+													<wmdr:sampling>
+														<wmdr:Sampling/>
+													</wmdr:sampling>
+													<wmdr:reporting>
+														<wmdr:Reporting>
+															<wmdr:internationalExchange>true</wmdr:internationalExchange>
+															<wmdr:uom xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/unit/okta"/>
+															<wmdr:temporalReportingInterval>PT3H</wmdr:temporalReportingInterval>
+															<wmdr:timeStampMeaning xlink:type="simple"/>
+															<wmdr:dataPolicy>
+																<wmdr:DataPolicy>
+																	<wmdr:dataPolicy xlink:type="simple"/>
+																	<wmdr:attribution>
+																		<wmdr:Attribution>
+																			<wmdr:originator>
+																				<gmd:CI_ResponsibleParty>
+																					<gmd:role/>
+																				</gmd:CI_ResponsibleParty>
+																			</wmdr:originator>
+																		</wmdr:Attribution>
+																	</wmdr:attribution>
+																</wmdr:DataPolicy>
+															</wmdr:dataPolicy>
+															<wmdr:referenceTimeSource xlink:type="simple"/>
+															<wmdr:levelOfData xlink:type="simple"/>
+															<wmdr:dataFormat xlink:type="simple"/>
+															<wmdr:timeliness>PT10M</wmdr:timeliness>
+														</wmdr:Reporting>
+													</wmdr:reporting>
+												</wmdr:DataGeneration>
+											</wmdr:dataGeneration>
+											<wmdr:validPeriod xlink:type="simple">
+												<gml:TimePeriod>
+													<gml:beginPosition>2016-04-29T00:00:00Z</gml:beginPosition>
+													<gml:endPosition/>
+												</gml:TimePeriod>
+											</wmdr:validPeriod>
+											<wmdr:localReferenceSurface xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/ReferenceSurfaceType/localGround"/>
+											<wmdr:applicationArea xlink:type="simple"/>
+											<wmdr:sourceOfObservation xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/SourceOfObservation/humanObservation"/>
+											<wmdr:exposure xlink:type="simple"/>
+											<wmdr:representativeness xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/Representativeness/toposcale"/>
+										</wmdr:Deployment>
+									</wmdr:deployment>
+								</wmdr:Process>
+							</om:procedure>
+							<om:observedProperty xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/ObservedVariableAtmosphere/179"/>
+							<om:featureOfInterest xsi:nil="true"/>
+							<om:result xlink:type="simple">
+								<wmdr:ResultSet>
+									<wmdr:distributionInfo>
+										<gmd:MD_Distribution>
+											<gmd:distributor xlink:type="simple">
+												<gmd:MD_Distributor>
+													<gmd:distributorContact xlink:type="simple">
+														<gmd:CI_ResponsibleParty>
+															<gmd:role/>
+														</gmd:CI_ResponsibleParty>
+													</gmd:distributorContact>
+												</gmd:MD_Distributor>
+											</gmd:distributor>
+										</gmd:MD_Distribution>
+									</wmdr:distributionInfo>
+								</wmdr:ResultSet>
+							</om:result>
+						</om:OM_Observation>
+					</wmdr:observation>
+				</wmdr:ObservingCapability>
+			</wmdr:observation>
+			<wmdr:observation xlink:type="simple">
+				<wmdr:ObservingCapability>
+					<gml:boundedBy xsi:nil="true"/>
+					<wmdr:facility xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/0-20000-0-96749"/>
+					<wmdr:programAffiliation xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/ProgramAffiliation/RBSNst"/>
+					<wmdr:programAffiliation xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/ProgramAffiliation/GBON"/>
+					<wmdr:programAffiliation xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/ProgramAffiliation/RBON"/>
+					<wmdr:observation xlink:type="simple">
+						<om:OM_Observation>
+							<gml:boundedBy xsi:nil="true"/>
+							<om:type xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/Geometry/point"/>
+							<om:metadata xlink:type="simple">
+								<gmd:MD_Metadata>
+									<gmd:contact xlink:type="simple">
+										<gmd:CI_ResponsibleParty>
+											<gmd:role/>
+										</gmd:CI_ResponsibleParty>
+									</gmd:contact>
+									<gmd:dateStamp>
+										<gco:Date xsi:nil="true"/>
+									</gmd:dateStamp>
+									<gmd:identificationInfo xlink:type="simple"/>
+								</gmd:MD_Metadata>
+							</om:metadata>
+							<om:phenomenonTime xlink:type="simple"/>
+							<om:resultTime xlink:type="simple"/>
+							<om:procedure xlink:type="simple">
+								<wmdr:Process>
+									<gml:boundedBy xsi:nil="true"/>
+									<wmdr:deployment xlink:type="simple">
+										<wmdr:Deployment gml:id="id_ee9d3cf0-b8c5-457f-ac00-193d2452604b">
+											<gml:boundedBy xsi:nil="true"/>
+											<wmdr:deployedEquipment xlink:type="simple">
+												<wmdr:Equipment>
+													<gml:identifier codeSpace="http://codes.wmo.int/wmdr/ObservedVariableAtmosphere/216"/>
+													<gml:boundedBy xsi:nil="true"/>
+													<wmdr:responsibleParty>
+														<wmdr:ResponsibleParty>
+															<wmdr:responsibleParty>
+																<gmd:CI_ResponsibleParty>
+																	<gmd:role/>
+																</gmd:CI_ResponsibleParty>
+															</wmdr:responsibleParty>
+														</wmdr:ResponsibleParty>
+													</wmdr:responsibleParty>
+													<wmdr:geospatialLocation>
+														<wmdr:GeospatialLocation>
+															<wmdr:geoLocation xlink:type="simple">
+																<gml:Point>
+																	<gml:pos>-6.1166666667 106.65 8.0</gml:pos>
+																</gml:Point>
+															</wmdr:geoLocation>
+															<wmdr:validPeriod xlink:type="simple">
+																<gml:TimePeriod gml:id="id_b074e826-3c21-7937-e053-148ef98d6de4">
+																	<gml:beginPosition/>
+																	<gml:endPosition/>
+																</gml:TimePeriod>
+															</wmdr:validPeriod>
+														</wmdr:GeospatialLocation>
+													</wmdr:geospatialLocation>
+													<wmdr:manufacturer>(unknown)</wmdr:manufacturer>
+													<wmdr:model>unknown</wmdr:model>
+													<wmdr:observingMethod xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/ObservingMethodAtmosphere/73"/>
+													<wmdr:equipmentLog xlink:type="simple">
+														<wmdr:EquipmentLog>
+															<gml:boundedBy xsi:nil="true"/>
+															<wmdr:equipment xlink:type="simple"/>
+														</wmdr:EquipmentLog>
+													</wmdr:equipmentLog>
+												</wmdr:Equipment>
+											</wmdr:deployedEquipment>
+											<wmdr:dataGeneration xlink:type="simple">
+												<wmdr:DataGeneration gml:id="id_54bc8892-2b93-44a1-ae91-00d9f0ef28cd">
+													<gml:boundedBy xsi:nil="true"/>
+													<wmdr:validPeriod xlink:type="simple">
+														<gml:TimePeriod>
+															<gml:beginPosition>2016-04-29T00:00:00Z</gml:beginPosition>
+															<gml:endPosition/>
+														</gml:TimePeriod>
+													</wmdr:validPeriod>
+													<wmdr:schedule>
+														<wmdr:Schedule>
+															<wmdr:startMonth>1</wmdr:startMonth>
+															<wmdr:endMonth>12</wmdr:endMonth>
+															<wmdr:startWeekday>1</wmdr:startWeekday>
+															<wmdr:endWeekday>7</wmdr:endWeekday>
+															<wmdr:startHour>0</wmdr:startHour>
+															<wmdr:endHour>23</wmdr:endHour>
+															<wmdr:startMinute>0</wmdr:startMinute>
+															<wmdr:endMinute>59</wmdr:endMinute>
+															<wmdr:diurnalBaseTime>00:00:00Z</wmdr:diurnalBaseTime>
+														</wmdr:Schedule>
+													</wmdr:schedule>
+													<wmdr:sampling>
+														<wmdr:Sampling/>
+													</wmdr:sampling>
+													<wmdr:reporting>
+														<wmdr:Reporting>
+															<wmdr:internationalExchange>true</wmdr:internationalExchange>
+															<wmdr:uom xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/unit/hPa"/>
+															<wmdr:temporalReportingInterval>PT3H</wmdr:temporalReportingInterval>
+															<wmdr:timeStampMeaning xlink:type="simple"/>
+															<wmdr:referenceDatum>
+																<gml:VerticalDatum gml:id="id_1de38a61-abcb-4951-932b-d657a3f6699c">
+																	<gml:identifier codeSpace=""/>
+																	<gml:remarks>mean sea level</gml:remarks>
+																	<gml:scope></gml:scope>
+																</gml:VerticalDatum>
+															</wmdr:referenceDatum>
+															<wmdr:dataPolicy>
+																<wmdr:DataPolicy>
+																	<wmdr:dataPolicy xlink:type="simple"/>
+																	<wmdr:attribution>
+																		<wmdr:Attribution>
+																			<wmdr:originator>
+																				<gmd:CI_ResponsibleParty>
+																					<gmd:role/>
+																				</gmd:CI_ResponsibleParty>
+																			</wmdr:originator>
+																		</wmdr:Attribution>
+																	</wmdr:attribution>
+																</wmdr:DataPolicy>
+															</wmdr:dataPolicy>
+															<wmdr:referenceTimeSource xlink:type="simple"/>
+															<wmdr:levelOfData xlink:type="simple"/>
+															<wmdr:dataFormat xlink:type="simple"/>
+															<wmdr:timeliness>PT10M</wmdr:timeliness>
+														</wmdr:Reporting>
+													</wmdr:reporting>
+												</wmdr:DataGeneration>
+											</wmdr:dataGeneration>
+											<wmdr:validPeriod xlink:type="simple">
+												<gml:TimePeriod>
+													<gml:beginPosition>2016-04-29T00:00:00Z</gml:beginPosition>
+													<gml:endPosition/>
+												</gml:TimePeriod>
+											</wmdr:validPeriod>
+											<wmdr:localReferenceSurface xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/ReferenceSurfaceType/localGround"/>
+											<wmdr:applicationArea xlink:type="simple"/>
+											<wmdr:sourceOfObservation xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/SourceOfObservation/manualReading"/>
+											<wmdr:exposure xlink:type="simple"/>
+											<wmdr:representativeness xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/Representativeness/toposcale"/>
+										</wmdr:Deployment>
+									</wmdr:deployment>
+								</wmdr:Process>
+							</om:procedure>
+							<om:observedProperty xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/ObservedVariableAtmosphere/216"/>
+							<om:featureOfInterest xsi:nil="true"/>
+							<om:result xlink:type="simple">
+								<wmdr:ResultSet>
+									<wmdr:distributionInfo>
+										<gmd:MD_Distribution>
+											<gmd:distributor xlink:type="simple">
+												<gmd:MD_Distributor>
+													<gmd:distributorContact xlink:type="simple">
+														<gmd:CI_ResponsibleParty>
+															<gmd:role/>
+														</gmd:CI_ResponsibleParty>
+													</gmd:distributorContact>
+												</gmd:MD_Distributor>
+											</gmd:distributor>
+										</gmd:MD_Distribution>
+									</wmdr:distributionInfo>
+								</wmdr:ResultSet>
+							</om:result>
+						</om:OM_Observation>
+					</wmdr:observation>
+				</wmdr:ObservingCapability>
+			</wmdr:observation>
+			<wmdr:observation xlink:type="simple">
+				<wmdr:ObservingCapability>
+					<gml:boundedBy xsi:nil="true"/>
+					<wmdr:facility xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/0-20000-0-96749"/>
+					<wmdr:programAffiliation xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/ProgramAffiliation/RBSNst"/>
+					<wmdr:programAffiliation xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/ProgramAffiliation/GBON"/>
+					<wmdr:programAffiliation xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/ProgramAffiliation/RBON"/>
+					<wmdr:observation xlink:type="simple">
+						<om:OM_Observation>
+							<gml:boundedBy xsi:nil="true"/>
+							<om:type xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/Geometry/point"/>
+							<om:metadata xlink:type="simple">
+								<gmd:MD_Metadata>
+									<gmd:contact xlink:type="simple">
+										<gmd:CI_ResponsibleParty>
+											<gmd:role/>
+										</gmd:CI_ResponsibleParty>
+									</gmd:contact>
+									<gmd:dateStamp>
+										<gco:Date xsi:nil="true"/>
+									</gmd:dateStamp>
+									<gmd:identificationInfo xlink:type="simple"/>
+								</gmd:MD_Metadata>
+							</om:metadata>
+							<om:phenomenonTime xlink:type="simple"/>
+							<om:resultTime xlink:type="simple"/>
+							<om:procedure xlink:type="simple">
+								<wmdr:Process>
+									<gml:boundedBy xsi:nil="true"/>
+									<wmdr:deployment xlink:type="simple">
+										<wmdr:Deployment gml:id="id_7fdac720-55e8-4224-8536-006603ea8ea6">
+											<gml:boundedBy xsi:nil="true"/>
+											<wmdr:deployedEquipment xlink:type="simple">
+												<wmdr:Equipment>
+													<gml:identifier codeSpace="http://codes.wmo.int/wmdr/ObservedVariableAtmosphere/224"/>
+													<gml:boundedBy xsi:nil="true"/>
+													<wmdr:responsibleParty>
+														<wmdr:ResponsibleParty>
+															<wmdr:responsibleParty>
+																<gmd:CI_ResponsibleParty>
+																	<gmd:role/>
+																</gmd:CI_ResponsibleParty>
+															</wmdr:responsibleParty>
+														</wmdr:ResponsibleParty>
+													</wmdr:responsibleParty>
+													<wmdr:geospatialLocation>
+														<wmdr:GeospatialLocation>
+															<wmdr:geoLocation xlink:type="simple">
+																<gml:Point>
+																	<gml:pos>-6.1166666667 106.65</gml:pos>
+																</gml:Point>
+															</wmdr:geoLocation>
+															<wmdr:validPeriod xlink:type="simple">
+																<gml:TimePeriod gml:id="id_b074e826-b09f-7937-e053-148ef98d6de4">
+																	<gml:beginPosition/>
+																	<gml:endPosition/>
+																</gml:TimePeriod>
+															</wmdr:validPeriod>
+														</wmdr:GeospatialLocation>
+													</wmdr:geospatialLocation>
+													<wmdr:manufacturer>(unknown)</wmdr:manufacturer>
+													<wmdr:model>unknown</wmdr:model>
+													<wmdr:observingMethod xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/ObservingMethodAtmosphere/202"/>
+													<wmdr:equipmentLog xlink:type="simple">
+														<wmdr:EquipmentLog>
+															<gml:boundedBy xsi:nil="true"/>
+															<wmdr:equipment xlink:type="simple"/>
+														</wmdr:EquipmentLog>
+													</wmdr:equipmentLog>
+												</wmdr:Equipment>
+											</wmdr:deployedEquipment>
+											<wmdr:dataGeneration xlink:type="simple">
+												<wmdr:DataGeneration gml:id="id_9d6a6510-956d-4443-8deb-5e900703168f">
+													<gml:boundedBy xsi:nil="true"/>
+													<wmdr:validPeriod xlink:type="simple">
+														<gml:TimePeriod>
+															<gml:beginPosition>2016-04-29T00:00:00Z</gml:beginPosition>
+															<gml:endPosition/>
+														</gml:TimePeriod>
+													</wmdr:validPeriod>
+													<wmdr:schedule>
+														<wmdr:Schedule>
+															<wmdr:startMonth>1</wmdr:startMonth>
+															<wmdr:endMonth>12</wmdr:endMonth>
+															<wmdr:startWeekday>1</wmdr:startWeekday>
+															<wmdr:endWeekday>7</wmdr:endWeekday>
+															<wmdr:startHour>0</wmdr:startHour>
+															<wmdr:endHour>23</wmdr:endHour>
+															<wmdr:startMinute>0</wmdr:startMinute>
+															<wmdr:endMinute>59</wmdr:endMinute>
+															<wmdr:diurnalBaseTime>00:00:00Z</wmdr:diurnalBaseTime>
+														</wmdr:Schedule>
+													</wmdr:schedule>
+													<wmdr:sampling>
+														<wmdr:Sampling/>
+													</wmdr:sampling>
+													<wmdr:reporting>
+														<wmdr:Reporting>
+															<wmdr:internationalExchange>true</wmdr:internationalExchange>
+															<wmdr:uom xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/unit/Cel"/>
+															<wmdr:temporalReportingInterval>PT3H</wmdr:temporalReportingInterval>
+															<wmdr:timeStampMeaning xlink:type="simple"/>
+															<wmdr:dataPolicy>
+																<wmdr:DataPolicy>
+																	<wmdr:dataPolicy xlink:type="simple"/>
+																	<wmdr:attribution>
+																		<wmdr:Attribution>
+																			<wmdr:originator>
+																				<gmd:CI_ResponsibleParty>
+																					<gmd:role/>
+																				</gmd:CI_ResponsibleParty>
+																			</wmdr:originator>
+																		</wmdr:Attribution>
+																	</wmdr:attribution>
+																</wmdr:DataPolicy>
+															</wmdr:dataPolicy>
+															<wmdr:referenceTimeSource xlink:type="simple"/>
+															<wmdr:levelOfData xlink:type="simple"/>
+															<wmdr:dataFormat xlink:type="simple"/>
+															<wmdr:timeliness>PT10M</wmdr:timeliness>
+														</wmdr:Reporting>
+													</wmdr:reporting>
+												</wmdr:DataGeneration>
+											</wmdr:dataGeneration>
+											<wmdr:validPeriod xlink:type="simple">
+												<gml:TimePeriod>
+													<gml:beginPosition>2016-04-29T00:00:00Z</gml:beginPosition>
+													<gml:endPosition/>
+												</gml:TimePeriod>
+											</wmdr:validPeriod>
+											<wmdr:heightAboveLocalReferenceSurface uom="m">2.0</wmdr:heightAboveLocalReferenceSurface>
+											<wmdr:localReferenceSurface xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/ReferenceSurfaceType/localGround"/>
+											<wmdr:applicationArea xlink:type="simple"/>
+											<wmdr:sourceOfObservation xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/SourceOfObservation/manualReading"/>
+											<wmdr:exposure xlink:type="simple"/>
+											<wmdr:representativeness xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/Representativeness/toposcale"/>
+										</wmdr:Deployment>
+									</wmdr:deployment>
+								</wmdr:Process>
+							</om:procedure>
+							<om:observedProperty xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/ObservedVariableAtmosphere/224"/>
+							<om:featureOfInterest xsi:nil="true"/>
+							<om:result xlink:type="simple">
+								<wmdr:ResultSet>
+									<wmdr:distributionInfo>
+										<gmd:MD_Distribution>
+											<gmd:distributor xlink:type="simple">
+												<gmd:MD_Distributor>
+													<gmd:distributorContact xlink:type="simple">
+														<gmd:CI_ResponsibleParty>
+															<gmd:role/>
+														</gmd:CI_ResponsibleParty>
+													</gmd:distributorContact>
+												</gmd:MD_Distributor>
+											</gmd:distributor>
+										</gmd:MD_Distribution>
+									</wmdr:distributionInfo>
+								</wmdr:ResultSet>
+							</om:result>
+						</om:OM_Observation>
+					</wmdr:observation>
+				</wmdr:ObservingCapability>
+			</wmdr:observation>
+			<wmdr:observation xlink:type="simple">
+				<wmdr:ObservingCapability>
+					<gml:boundedBy xsi:nil="true"/>
+					<wmdr:facility xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/0-20000-0-96749"/>
+					<wmdr:programAffiliation xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/ProgramAffiliation/RBSNst"/>
+					<wmdr:programAffiliation xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/ProgramAffiliation/GBON"/>
+					<wmdr:programAffiliation xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/ProgramAffiliation/RBON"/>
+					<wmdr:observation xlink:type="simple">
+						<om:OM_Observation>
+							<gml:boundedBy xsi:nil="true"/>
+							<om:type xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/Geometry/verticalProfile"/>
+							<om:metadata xlink:type="simple">
+								<gmd:MD_Metadata>
+									<gmd:contact xlink:type="simple">
+										<gmd:CI_ResponsibleParty>
+											<gmd:role/>
+										</gmd:CI_ResponsibleParty>
+									</gmd:contact>
+									<gmd:dateStamp>
+										<gco:Date xsi:nil="true"/>
+									</gmd:dateStamp>
+									<gmd:identificationInfo xlink:type="simple"/>
+								</gmd:MD_Metadata>
+							</om:metadata>
+							<om:phenomenonTime xlink:type="simple"/>
+							<om:resultTime xlink:type="simple"/>
+							<om:procedure xlink:type="simple">
+								<wmdr:Process>
+									<gml:boundedBy xsi:nil="true"/>
+									<wmdr:deployment xlink:type="simple">
+										<wmdr:Deployment gml:id="id_0072efb8-4714-45c6-813a-eb4cc5d56da4">
+											<gml:boundedBy xsi:nil="true"/>
+											<wmdr:deployedEquipment xlink:type="simple">
+												<wmdr:Equipment>
+													<gml:identifier codeSpace="http://codes.wmo.int/wmdr/ObservedVariableAtmosphere/227"/>
+													<gml:boundedBy xsi:nil="true"/>
+													<wmdr:responsibleParty>
+														<wmdr:ResponsibleParty>
+															<wmdr:responsibleParty>
+																<gmd:CI_ResponsibleParty>
+																	<gmd:role/>
+																</gmd:CI_ResponsibleParty>
+															</wmdr:responsibleParty>
+														</wmdr:ResponsibleParty>
+													</wmdr:responsibleParty>
+													<wmdr:observingMethod xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/ObservingMethodAtmosphere/331"/>
+													<wmdr:equipmentLog xlink:type="simple">
+														<wmdr:EquipmentLog>
+															<gml:boundedBy xsi:nil="true"/>
+															<wmdr:equipment xlink:type="simple"/>
+														</wmdr:EquipmentLog>
+													</wmdr:equipmentLog>
+												</wmdr:Equipment>
+											</wmdr:deployedEquipment>
+											<wmdr:dataGeneration xlink:type="simple">
+												<wmdr:DataGeneration gml:id="id_b8ff83a1-8276-4c1c-b8d5-321a915cd2a6">
+													<gml:boundedBy xsi:nil="true"/>
+													<wmdr:validPeriod xlink:type="simple">
+														<gml:TimePeriod>
+															<gml:beginPosition>2020-05-16T00:00:00Z</gml:beginPosition>
+															<gml:endPosition/>
+														</gml:TimePeriod>
+													</wmdr:validPeriod>
+													<wmdr:schedule>
+														<wmdr:Schedule>
+															<wmdr:startMonth>1</wmdr:startMonth>
+															<wmdr:endMonth>12</wmdr:endMonth>
+															<wmdr:startWeekday>1</wmdr:startWeekday>
+															<wmdr:endWeekday>7</wmdr:endWeekday>
+															<wmdr:startHour>0</wmdr:startHour>
+															<wmdr:endHour>23</wmdr:endHour>
+															<wmdr:startMinute>0</wmdr:startMinute>
+															<wmdr:endMinute>59</wmdr:endMinute>
+														</wmdr:Schedule>
+													</wmdr:schedule>
+													<wmdr:sampling>
+														<wmdr:Sampling/>
+													</wmdr:sampling>
+													<wmdr:reporting>
+														<wmdr:Reporting>
+															<wmdr:internationalExchange>true</wmdr:internationalExchange>
+															<wmdr:uom xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/unit/degC"/>
+															<wmdr:temporalReportingInterval>PT12H</wmdr:temporalReportingInterval>
+															<wmdr:timeStampMeaning xlink:type="simple"/>
+															<wmdr:dataPolicy>
+																<wmdr:DataPolicy>
+																	<wmdr:dataPolicy xlink:type="simple"/>
+																	<wmdr:attribution>
+																		<wmdr:Attribution>
+																			<wmdr:originator>
+																				<gmd:CI_ResponsibleParty>
+																					<gmd:role/>
+																				</gmd:CI_ResponsibleParty>
+																			</wmdr:originator>
+																		</wmdr:Attribution>
+																	</wmdr:attribution>
+																</wmdr:DataPolicy>
+															</wmdr:dataPolicy>
+															<wmdr:referenceTimeSource xlink:type="simple"/>
+															<wmdr:levelOfData xlink:type="simple"/>
+															<wmdr:dataFormat xlink:type="simple"/>
+														</wmdr:Reporting>
+													</wmdr:reporting>
+												</wmdr:DataGeneration>
+											</wmdr:dataGeneration>
+											<wmdr:validPeriod xlink:type="simple">
+												<gml:TimePeriod>
+													<gml:beginPosition>2020-05-16T00:00:00Z</gml:beginPosition>
+													<gml:endPosition/>
+												</gml:TimePeriod>
+											</wmdr:validPeriod>
+											<wmdr:localReferenceSurface xlink:type="simple"/>
+											<wmdr:applicationArea xlink:type="simple"/>
+											<wmdr:sourceOfObservation xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/SourceOfObservation/automaticReading"/>
+											<wmdr:exposure xlink:type="simple"/>
+											<wmdr:representativeness xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/Representativeness/mesoscale"/>
+										</wmdr:Deployment>
+									</wmdr:deployment>
+								</wmdr:Process>
+							</om:procedure>
+							<om:observedProperty xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/ObservedVariableAtmosphere/227"/>
+							<om:featureOfInterest xsi:nil="true"/>
+							<om:result xlink:type="simple">
+								<wmdr:ResultSet>
+									<wmdr:distributionInfo>
+										<gmd:MD_Distribution>
+											<gmd:distributor xlink:type="simple">
+												<gmd:MD_Distributor>
+													<gmd:distributorContact xlink:type="simple">
+														<gmd:CI_ResponsibleParty>
+															<gmd:role/>
+														</gmd:CI_ResponsibleParty>
+													</gmd:distributorContact>
+												</gmd:MD_Distributor>
+											</gmd:distributor>
+										</gmd:MD_Distribution>
+									</wmdr:distributionInfo>
+								</wmdr:ResultSet>
+							</om:result>
+						</om:OM_Observation>
+					</wmdr:observation>
+				</wmdr:ObservingCapability>
+			</wmdr:observation>
+			<wmdr:observation xlink:type="simple">
+				<wmdr:ObservingCapability>
+					<gml:boundedBy xsi:nil="true"/>
+					<wmdr:facility xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/0-20000-0-96749"/>
+					<wmdr:programAffiliation xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/ProgramAffiliation/RBSNst"/>
+					<wmdr:programAffiliation xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/ProgramAffiliation/RBON"/>
+					<wmdr:observation xlink:type="simple">
+						<om:OM_Observation>
+							<gml:boundedBy xsi:nil="true"/>
+							<om:type xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/Geometry/point"/>
+							<om:metadata xlink:type="simple">
+								<gmd:MD_Metadata>
+									<gmd:contact xlink:type="simple">
+										<gmd:CI_ResponsibleParty>
+											<gmd:role/>
+										</gmd:CI_ResponsibleParty>
+									</gmd:contact>
+									<gmd:dateStamp>
+										<gco:Date xsi:nil="true"/>
+									</gmd:dateStamp>
+									<gmd:identificationInfo xlink:type="simple"/>
+								</gmd:MD_Metadata>
+							</om:metadata>
+							<om:phenomenonTime xlink:type="simple"/>
+							<om:resultTime xlink:type="simple"/>
+							<om:procedure xlink:type="simple">
+								<wmdr:Process>
+									<gml:boundedBy xsi:nil="true"/>
+									<wmdr:deployment xlink:type="simple">
+										<wmdr:Deployment gml:id="id_876f6465-af01-4a5a-bbc7-518d59767068">
+											<gml:boundedBy xsi:nil="true"/>
+											<wmdr:deployedEquipment xlink:type="simple">
+												<wmdr:Equipment>
+													<gml:identifier codeSpace="http://codes.wmo.int/wmdr/ObservedVariableAtmosphere/230"/>
+													<gml:boundedBy xsi:nil="true"/>
+													<wmdr:responsibleParty>
+														<wmdr:ResponsibleParty>
+															<wmdr:responsibleParty>
+																<gmd:CI_ResponsibleParty>
+																	<gmd:role/>
+																</gmd:CI_ResponsibleParty>
+															</wmdr:responsibleParty>
+														</wmdr:ResponsibleParty>
+													</wmdr:responsibleParty>
+													<wmdr:geospatialLocation>
+														<wmdr:GeospatialLocation>
+															<wmdr:geoLocation xlink:type="simple">
+																<gml:Point>
+																	<gml:pos>-6.1166666667 106.65</gml:pos>
+																</gml:Point>
+															</wmdr:geoLocation>
+															<wmdr:validPeriod xlink:type="simple">
+																<gml:TimePeriod gml:id="id_b074e826-99af-7937-e053-148ef98d6de4">
+																	<gml:beginPosition/>
+																	<gml:endPosition/>
+																</gml:TimePeriod>
+															</wmdr:validPeriod>
+														</wmdr:GeospatialLocation>
+													</wmdr:geospatialLocation>
+													<wmdr:manufacturer>(unknown)</wmdr:manufacturer>
+													<wmdr:model>unknown</wmdr:model>
+													<wmdr:observingMethod xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/unknown"/>
+													<wmdr:equipmentLog xlink:type="simple">
+														<wmdr:EquipmentLog>
+															<gml:boundedBy xsi:nil="true"/>
+															<wmdr:equipment xlink:type="simple"/>
+														</wmdr:EquipmentLog>
+													</wmdr:equipmentLog>
+												</wmdr:Equipment>
+											</wmdr:deployedEquipment>
+											<wmdr:dataGeneration xlink:type="simple">
+												<wmdr:DataGeneration gml:id="id_1e62a2c3-5df5-4ae7-b401-4840b2278678">
+													<gml:boundedBy xsi:nil="true"/>
+													<wmdr:validPeriod xlink:type="simple">
+														<gml:TimePeriod>
+															<gml:beginPosition>2016-04-29T00:00:00Z</gml:beginPosition>
+															<gml:endPosition/>
+														</gml:TimePeriod>
+													</wmdr:validPeriod>
+													<wmdr:schedule>
+														<wmdr:Schedule>
+															<wmdr:startMonth>1</wmdr:startMonth>
+															<wmdr:endMonth>12</wmdr:endMonth>
+															<wmdr:startWeekday>1</wmdr:startWeekday>
+															<wmdr:endWeekday>7</wmdr:endWeekday>
+															<wmdr:startHour>0</wmdr:startHour>
+															<wmdr:endHour>23</wmdr:endHour>
+															<wmdr:startMinute>0</wmdr:startMinute>
+															<wmdr:endMinute>59</wmdr:endMinute>
+															<wmdr:diurnalBaseTime>00:00:00Z</wmdr:diurnalBaseTime>
+														</wmdr:Schedule>
+													</wmdr:schedule>
+													<wmdr:sampling>
+														<wmdr:Sampling/>
+													</wmdr:sampling>
+													<wmdr:reporting>
+														<wmdr:Reporting>
+															<wmdr:internationalExchange>true</wmdr:internationalExchange>
+															<wmdr:uom xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/unit/km"/>
+															<wmdr:temporalReportingInterval>PT3H</wmdr:temporalReportingInterval>
+															<wmdr:timeStampMeaning xlink:type="simple"/>
+															<wmdr:dataPolicy>
+																<wmdr:DataPolicy>
+																	<wmdr:dataPolicy xlink:type="simple"/>
+																	<wmdr:attribution>
+																		<wmdr:Attribution>
+																			<wmdr:originator>
+																				<gmd:CI_ResponsibleParty>
+																					<gmd:role/>
+																				</gmd:CI_ResponsibleParty>
+																			</wmdr:originator>
+																		</wmdr:Attribution>
+																	</wmdr:attribution>
+																</wmdr:DataPolicy>
+															</wmdr:dataPolicy>
+															<wmdr:referenceTimeSource xlink:type="simple"/>
+															<wmdr:levelOfData xlink:type="simple"/>
+															<wmdr:dataFormat xlink:type="simple"/>
+															<wmdr:timeliness>PT10M</wmdr:timeliness>
+														</wmdr:Reporting>
+													</wmdr:reporting>
+												</wmdr:DataGeneration>
+											</wmdr:dataGeneration>
+											<wmdr:validPeriod xlink:type="simple">
+												<gml:TimePeriod>
+													<gml:beginPosition>2016-04-29T00:00:00Z</gml:beginPosition>
+													<gml:endPosition/>
+												</gml:TimePeriod>
+											</wmdr:validPeriod>
+											<wmdr:localReferenceSurface xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/ReferenceSurfaceType/localGround"/>
+											<wmdr:applicationArea xlink:type="simple"/>
+											<wmdr:sourceOfObservation xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/SourceOfObservation/humanObservation"/>
+											<wmdr:exposure xlink:type="simple"/>
+											<wmdr:representativeness xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/Representativeness/toposcale"/>
+										</wmdr:Deployment>
+									</wmdr:deployment>
+								</wmdr:Process>
+							</om:procedure>
+							<om:observedProperty xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/ObservedVariableAtmosphere/230"/>
+							<om:featureOfInterest xsi:nil="true"/>
+							<om:result xlink:type="simple">
+								<wmdr:ResultSet>
+									<wmdr:distributionInfo>
+										<gmd:MD_Distribution>
+											<gmd:distributor xlink:type="simple">
+												<gmd:MD_Distributor>
+													<gmd:distributorContact xlink:type="simple">
+														<gmd:CI_ResponsibleParty>
+															<gmd:role/>
+														</gmd:CI_ResponsibleParty>
+													</gmd:distributorContact>
+												</gmd:MD_Distributor>
+											</gmd:distributor>
+										</gmd:MD_Distribution>
+									</wmdr:distributionInfo>
+								</wmdr:ResultSet>
+							</om:result>
+						</om:OM_Observation>
+					</wmdr:observation>
+				</wmdr:ObservingCapability>
+			</wmdr:observation>
+			<wmdr:observation xlink:type="simple">
+				<wmdr:ObservingCapability>
+					<gml:boundedBy xsi:nil="true"/>
+					<wmdr:facility xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/0-20000-0-96749"/>
+					<wmdr:programAffiliation xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/ProgramAffiliation/CLIMATc"/>
+					<wmdr:programAffiliation xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/ProgramAffiliation/RBSNst"/>
+					<wmdr:programAffiliation xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/ProgramAffiliation/GBON"/>
+					<wmdr:programAffiliation xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/ProgramAffiliation/RBON"/>
+					<wmdr:observation xlink:type="simple">
+						<om:OM_Observation>
+							<gml:boundedBy xsi:nil="true"/>
+							<om:type xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/Geometry/point"/>
+							<om:metadata xlink:type="simple">
+								<gmd:MD_Metadata>
+									<gmd:contact xlink:type="simple">
+										<gmd:CI_ResponsibleParty>
+											<gmd:role/>
+										</gmd:CI_ResponsibleParty>
+									</gmd:contact>
+									<gmd:dateStamp>
+										<gco:Date xsi:nil="true"/>
+									</gmd:dateStamp>
+									<gmd:identificationInfo xlink:type="simple"/>
+								</gmd:MD_Metadata>
+							</om:metadata>
+							<om:phenomenonTime xlink:type="simple"/>
+							<om:resultTime xlink:type="simple"/>
+							<om:procedure xlink:type="simple">
+								<wmdr:Process>
+									<gml:boundedBy xsi:nil="true"/>
+									<wmdr:deployment xlink:type="simple">
+										<wmdr:Deployment gml:id="id_9b903ffd-5376-4264-a24d-624f42521b68">
+											<gml:boundedBy xsi:nil="true"/>
+											<wmdr:deployedEquipment xlink:type="simple">
+												<wmdr:Equipment>
+													<gml:identifier codeSpace="http://codes.wmo.int/wmdr/ObservedVariableAtmosphere/251"/>
+													<gml:boundedBy xsi:nil="true"/>
+													<wmdr:responsibleParty>
+														<wmdr:ResponsibleParty>
+															<wmdr:responsibleParty>
+																<gmd:CI_ResponsibleParty>
+																	<gmd:role/>
+																</gmd:CI_ResponsibleParty>
+															</wmdr:responsibleParty>
+														</wmdr:ResponsibleParty>
+													</wmdr:responsibleParty>
+													<wmdr:geospatialLocation>
+														<wmdr:GeospatialLocation>
+															<wmdr:geoLocation xlink:type="simple">
+																<gml:Point>
+																	<gml:pos>-6.1166666667 106.65</gml:pos>
+																</gml:Point>
+															</wmdr:geoLocation>
+															<wmdr:validPeriod xlink:type="simple">
+																<gml:TimePeriod gml:id="id_b074e826-9985-7937-e053-148ef98d6de4">
+																	<gml:beginPosition/>
+																	<gml:endPosition/>
+																</gml:TimePeriod>
+															</wmdr:validPeriod>
+														</wmdr:GeospatialLocation>
+													</wmdr:geospatialLocation>
+													<wmdr:manufacturer>(unknown)</wmdr:manufacturer>
+													<wmdr:model>unknown</wmdr:model>
+													<wmdr:observingMethod xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/ObservingMethodAtmosphere/254"/>
+													<wmdr:equipmentLog xlink:type="simple">
+														<wmdr:EquipmentLog>
+															<gml:boundedBy xsi:nil="true"/>
+															<wmdr:equipment xlink:type="simple"/>
+														</wmdr:EquipmentLog>
+													</wmdr:equipmentLog>
+												</wmdr:Equipment>
+											</wmdr:deployedEquipment>
+											<wmdr:dataGeneration xlink:type="simple">
+												<wmdr:DataGeneration gml:id="id_01dc8042-9259-40aa-b49d-34484f6d7afa">
+													<gml:boundedBy xsi:nil="true"/>
+													<wmdr:validPeriod xlink:type="simple">
+														<gml:TimePeriod>
+															<gml:beginPosition>2016-04-29T00:00:00Z</gml:beginPosition>
+															<gml:endPosition/>
+														</gml:TimePeriod>
+													</wmdr:validPeriod>
+													<wmdr:schedule>
+														<wmdr:Schedule>
+															<wmdr:startMonth>1</wmdr:startMonth>
+															<wmdr:endMonth>12</wmdr:endMonth>
+															<wmdr:startWeekday>1</wmdr:startWeekday>
+															<wmdr:endWeekday>7</wmdr:endWeekday>
+															<wmdr:startHour>0</wmdr:startHour>
+															<wmdr:endHour>23</wmdr:endHour>
+															<wmdr:startMinute>0</wmdr:startMinute>
+															<wmdr:endMinute>59</wmdr:endMinute>
+															<wmdr:diurnalBaseTime>00:00:00Z</wmdr:diurnalBaseTime>
+														</wmdr:Schedule>
+													</wmdr:schedule>
+													<wmdr:sampling>
+														<wmdr:Sampling/>
+													</wmdr:sampling>
+													<wmdr:reporting>
+														<wmdr:Reporting>
+															<wmdr:internationalExchange>true</wmdr:internationalExchange>
+															<wmdr:uom xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/unit/percent"/>
+															<wmdr:temporalReportingInterval>PT3H</wmdr:temporalReportingInterval>
+															<wmdr:timeStampMeaning xlink:type="simple"/>
+															<wmdr:dataPolicy>
+																<wmdr:DataPolicy>
+																	<wmdr:dataPolicy xlink:type="simple"/>
+																	<wmdr:attribution>
+																		<wmdr:Attribution>
+																			<wmdr:originator>
+																				<gmd:CI_ResponsibleParty>
+																					<gmd:role/>
+																				</gmd:CI_ResponsibleParty>
+																			</wmdr:originator>
+																		</wmdr:Attribution>
+																	</wmdr:attribution>
+																</wmdr:DataPolicy>
+															</wmdr:dataPolicy>
+															<wmdr:referenceTimeSource xlink:type="simple"/>
+															<wmdr:levelOfData xlink:type="simple"/>
+															<wmdr:dataFormat xlink:type="simple"/>
+															<wmdr:timeliness>PT10M</wmdr:timeliness>
+														</wmdr:Reporting>
+													</wmdr:reporting>
+												</wmdr:DataGeneration>
+											</wmdr:dataGeneration>
+											<wmdr:validPeriod xlink:type="simple">
+												<gml:TimePeriod>
+													<gml:beginPosition>2016-04-29T00:00:00Z</gml:beginPosition>
+													<gml:endPosition/>
+												</gml:TimePeriod>
+											</wmdr:validPeriod>
+											<wmdr:heightAboveLocalReferenceSurface uom="m">2.0</wmdr:heightAboveLocalReferenceSurface>
+											<wmdr:localReferenceSurface xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/ReferenceSurfaceType/localGround"/>
+											<wmdr:applicationArea xlink:type="simple"/>
+											<wmdr:sourceOfObservation xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/SourceOfObservation/manualReading"/>
+											<wmdr:exposure xlink:type="simple"/>
+											<wmdr:representativeness xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/Representativeness/toposcale"/>
+										</wmdr:Deployment>
+									</wmdr:deployment>
+								</wmdr:Process>
+							</om:procedure>
+							<om:observedProperty xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/ObservedVariableAtmosphere/251"/>
+							<om:featureOfInterest xsi:nil="true"/>
+							<om:result xlink:type="simple">
+								<wmdr:ResultSet>
+									<wmdr:distributionInfo>
+										<gmd:MD_Distribution>
+											<gmd:distributor xlink:type="simple">
+												<gmd:MD_Distributor>
+													<gmd:distributorContact xlink:type="simple">
+														<gmd:CI_ResponsibleParty>
+															<gmd:role/>
+														</gmd:CI_ResponsibleParty>
+													</gmd:distributorContact>
+												</gmd:MD_Distributor>
+											</gmd:distributor>
+										</gmd:MD_Distribution>
+									</wmdr:distributionInfo>
+								</wmdr:ResultSet>
+							</om:result>
+						</om:OM_Observation>
+					</wmdr:observation>
+				</wmdr:ObservingCapability>
+			</wmdr:observation>
+			<wmdr:observation xlink:type="simple">
+				<wmdr:ObservingCapability>
+					<gml:boundedBy xsi:nil="true"/>
+					<wmdr:facility xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/0-20000-0-96749"/>
+					<wmdr:programAffiliation xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/ProgramAffiliation/RBSNst"/>
+					<wmdr:programAffiliation xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/ProgramAffiliation/GBON"/>
+					<wmdr:programAffiliation xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/ProgramAffiliation/RBON"/>
+					<wmdr:observation xlink:type="simple">
+						<om:OM_Observation>
+							<gml:boundedBy xsi:nil="true"/>
+							<om:type xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/Geometry/verticalProfile"/>
+							<om:metadata xlink:type="simple">
+								<gmd:MD_Metadata>
+									<gmd:contact xlink:type="simple">
+										<gmd:CI_ResponsibleParty>
+											<gmd:role/>
+										</gmd:CI_ResponsibleParty>
+									</gmd:contact>
+									<gmd:dateStamp>
+										<gco:Date xsi:nil="true"/>
+									</gmd:dateStamp>
+									<gmd:identificationInfo xlink:type="simple"/>
+								</gmd:MD_Metadata>
+							</om:metadata>
+							<om:phenomenonTime xlink:type="simple"/>
+							<om:resultTime xlink:type="simple"/>
+							<om:procedure xlink:type="simple">
+								<wmdr:Process>
+									<gml:boundedBy xsi:nil="true"/>
+									<wmdr:deployment xlink:type="simple">
+										<wmdr:Deployment gml:id="id_da22b131-bc0a-4506-a540-658cfbb09fc6">
+											<gml:boundedBy xsi:nil="true"/>
+											<wmdr:deployedEquipment xlink:type="simple">
+												<wmdr:Equipment>
+													<gml:identifier codeSpace="http://codes.wmo.int/wmdr/ObservedVariableAtmosphere/256"/>
+													<gml:boundedBy xsi:nil="true"/>
+													<wmdr:responsibleParty>
+														<wmdr:ResponsibleParty>
+															<wmdr:responsibleParty>
+																<gmd:CI_ResponsibleParty>
+																	<gmd:role/>
+																</gmd:CI_ResponsibleParty>
+															</wmdr:responsibleParty>
+														</wmdr:ResponsibleParty>
+													</wmdr:responsibleParty>
+													<wmdr:observingMethod xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/ObservingMethodAtmosphere/331"/>
+													<wmdr:equipmentLog xlink:type="simple">
+														<wmdr:EquipmentLog>
+															<gml:boundedBy xsi:nil="true"/>
+															<wmdr:equipment xlink:type="simple"/>
+														</wmdr:EquipmentLog>
+													</wmdr:equipmentLog>
+												</wmdr:Equipment>
+											</wmdr:deployedEquipment>
+											<wmdr:dataGeneration xlink:type="simple">
+												<wmdr:DataGeneration gml:id="id_1de2cfa2-2e92-4d38-b42a-c38a3d637358">
+													<gml:boundedBy xsi:nil="true"/>
+													<wmdr:validPeriod xlink:type="simple">
+														<gml:TimePeriod>
+															<gml:beginPosition>2020-05-16T00:00:00Z</gml:beginPosition>
+															<gml:endPosition/>
+														</gml:TimePeriod>
+													</wmdr:validPeriod>
+													<wmdr:schedule>
+														<wmdr:Schedule>
+															<wmdr:startMonth>1</wmdr:startMonth>
+															<wmdr:endMonth>12</wmdr:endMonth>
+															<wmdr:startWeekday>1</wmdr:startWeekday>
+															<wmdr:endWeekday>7</wmdr:endWeekday>
+															<wmdr:startHour>0</wmdr:startHour>
+															<wmdr:endHour>23</wmdr:endHour>
+															<wmdr:startMinute>0</wmdr:startMinute>
+															<wmdr:endMinute>59</wmdr:endMinute>
+														</wmdr:Schedule>
+													</wmdr:schedule>
+													<wmdr:sampling>
+														<wmdr:Sampling/>
+													</wmdr:sampling>
+													<wmdr:reporting>
+														<wmdr:Reporting>
+															<wmdr:internationalExchange>true</wmdr:internationalExchange>
+															<wmdr:uom xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/unit/degC"/>
+															<wmdr:temporalReportingInterval>PT12H</wmdr:temporalReportingInterval>
+															<wmdr:timeStampMeaning xlink:type="simple"/>
+															<wmdr:dataPolicy>
+																<wmdr:DataPolicy>
+																	<wmdr:dataPolicy xlink:type="simple"/>
+																	<wmdr:attribution>
+																		<wmdr:Attribution>
+																			<wmdr:originator>
+																				<gmd:CI_ResponsibleParty>
+																					<gmd:role/>
+																				</gmd:CI_ResponsibleParty>
+																			</wmdr:originator>
+																		</wmdr:Attribution>
+																	</wmdr:attribution>
+																</wmdr:DataPolicy>
+															</wmdr:dataPolicy>
+															<wmdr:referenceTimeSource xlink:type="simple"/>
+															<wmdr:levelOfData xlink:type="simple"/>
+															<wmdr:dataFormat xlink:type="simple"/>
+														</wmdr:Reporting>
+													</wmdr:reporting>
+												</wmdr:DataGeneration>
+											</wmdr:dataGeneration>
+											<wmdr:validPeriod xlink:type="simple">
+												<gml:TimePeriod>
+													<gml:beginPosition>2020-05-16T00:00:00Z</gml:beginPosition>
+													<gml:endPosition/>
+												</gml:TimePeriod>
+											</wmdr:validPeriod>
+											<wmdr:localReferenceSurface xlink:type="simple"/>
+											<wmdr:applicationArea xlink:type="simple"/>
+											<wmdr:sourceOfObservation xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/SourceOfObservation/humanObservation"/>
+											<wmdr:exposure xlink:type="simple"/>
+											<wmdr:representativeness xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/Representativeness/mesoscale"/>
+										</wmdr:Deployment>
+									</wmdr:deployment>
+								</wmdr:Process>
+							</om:procedure>
+							<om:observedProperty xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/ObservedVariableAtmosphere/256"/>
+							<om:featureOfInterest xsi:nil="true"/>
+							<om:result xlink:type="simple">
+								<wmdr:ResultSet>
+									<wmdr:distributionInfo>
+										<gmd:MD_Distribution>
+											<gmd:distributor xlink:type="simple">
+												<gmd:MD_Distributor>
+													<gmd:distributorContact xlink:type="simple">
+														<gmd:CI_ResponsibleParty>
+															<gmd:role/>
+														</gmd:CI_ResponsibleParty>
+													</gmd:distributorContact>
+												</gmd:MD_Distributor>
+											</gmd:distributor>
+										</gmd:MD_Distribution>
+									</wmdr:distributionInfo>
+								</wmdr:ResultSet>
+							</om:result>
+						</om:OM_Observation>
+					</wmdr:observation>
+				</wmdr:ObservingCapability>
+			</wmdr:observation>
+			<wmdr:observation xlink:type="simple">
+				<wmdr:ObservingCapability>
+					<gml:boundedBy xsi:nil="true"/>
+					<wmdr:facility xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/0-20000-0-96749"/>
+					<wmdr:programAffiliation xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/ProgramAffiliation/RBSNst"/>
+					<wmdr:programAffiliation xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/ProgramAffiliation/RBON"/>
+					<wmdr:observation xlink:type="simple">
+						<om:OM_Observation>
+							<gml:boundedBy xsi:nil="true"/>
+							<om:type xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/Geometry/point"/>
+							<om:metadata xlink:type="simple">
+								<gmd:MD_Metadata>
+									<gmd:contact xlink:type="simple">
+										<gmd:CI_ResponsibleParty>
+											<gmd:role/>
+										</gmd:CI_ResponsibleParty>
+									</gmd:contact>
+									<gmd:dateStamp>
+										<gco:Date xsi:nil="true"/>
+									</gmd:dateStamp>
+									<gmd:identificationInfo xlink:type="simple"/>
+								</gmd:MD_Metadata>
+							</om:metadata>
+							<om:phenomenonTime xlink:type="simple"/>
+							<om:resultTime xlink:type="simple"/>
+							<om:procedure xlink:type="simple">
+								<wmdr:Process>
+									<gml:boundedBy xsi:nil="true"/>
+									<wmdr:deployment xlink:type="simple">
+										<wmdr:Deployment gml:id="id_aca45daa-0170-4a5a-a461-959261c377f4">
+											<gml:boundedBy xsi:nil="true"/>
+											<wmdr:deployedEquipment xlink:type="simple">
+												<wmdr:Equipment>
+													<gml:identifier codeSpace="http://codes.wmo.int/wmdr/ObservedVariableAtmosphere/265"/>
+													<gml:boundedBy xsi:nil="true"/>
+													<wmdr:responsibleParty>
+														<wmdr:ResponsibleParty>
+															<wmdr:responsibleParty>
+																<gmd:CI_ResponsibleParty>
+																	<gmd:role/>
+																</gmd:CI_ResponsibleParty>
+															</wmdr:responsibleParty>
+														</wmdr:ResponsibleParty>
+													</wmdr:responsibleParty>
+													<wmdr:geospatialLocation>
+														<wmdr:GeospatialLocation>
+															<wmdr:geoLocation xlink:type="simple">
+																<gml:Point>
+																	<gml:pos>-6.1166666667 106.65</gml:pos>
+																</gml:Point>
+															</wmdr:geoLocation>
+															<wmdr:validPeriod xlink:type="simple">
+																<gml:TimePeriod gml:id="id_b074e827-06f6-7937-e053-148ef98d6de4">
+																	<gml:beginPosition/>
+																	<gml:endPosition/>
+																</gml:TimePeriod>
+															</wmdr:validPeriod>
+														</wmdr:GeospatialLocation>
+													</wmdr:geospatialLocation>
+													<wmdr:manufacturer>(unknown)</wmdr:manufacturer>
+													<wmdr:model>unknown</wmdr:model>
+													<wmdr:observingMethod xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/unknown"/>
+													<wmdr:equipmentLog xlink:type="simple">
+														<wmdr:EquipmentLog>
+															<gml:boundedBy xsi:nil="true"/>
+															<wmdr:equipment xlink:type="simple"/>
+														</wmdr:EquipmentLog>
+													</wmdr:equipmentLog>
+												</wmdr:Equipment>
+											</wmdr:deployedEquipment>
+											<wmdr:dataGeneration xlink:type="simple">
+												<wmdr:DataGeneration gml:id="id_ebc1cfaf-f091-4acf-95fe-178afdd5de9a">
+													<gml:boundedBy xsi:nil="true"/>
+													<wmdr:validPeriod xlink:type="simple">
+														<gml:TimePeriod>
+															<gml:beginPosition>2016-04-29T00:00:00Z</gml:beginPosition>
+															<gml:endPosition/>
+														</gml:TimePeriod>
+													</wmdr:validPeriod>
+													<wmdr:schedule>
+														<wmdr:Schedule>
+															<wmdr:startMonth>1</wmdr:startMonth>
+															<wmdr:endMonth>12</wmdr:endMonth>
+															<wmdr:startWeekday>1</wmdr:startWeekday>
+															<wmdr:endWeekday>7</wmdr:endWeekday>
+															<wmdr:startHour>0</wmdr:startHour>
+															<wmdr:endHour>23</wmdr:endHour>
+															<wmdr:startMinute>0</wmdr:startMinute>
+															<wmdr:endMinute>59</wmdr:endMinute>
+															<wmdr:diurnalBaseTime>00:00:00Z</wmdr:diurnalBaseTime>
+														</wmdr:Schedule>
+													</wmdr:schedule>
+													<wmdr:sampling>
+														<wmdr:Sampling/>
+													</wmdr:sampling>
+													<wmdr:reporting>
+														<wmdr:Reporting>
+															<wmdr:internationalExchange>true</wmdr:internationalExchange>
+															<wmdr:uom xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/unit/unknown"/>
+															<wmdr:temporalReportingInterval>PT3H</wmdr:temporalReportingInterval>
+															<wmdr:timeStampMeaning xlink:type="simple"/>
+															<wmdr:dataPolicy>
+																<wmdr:DataPolicy>
+																	<wmdr:dataPolicy xlink:type="simple"/>
+																	<wmdr:attribution>
+																		<wmdr:Attribution>
+																			<wmdr:originator>
+																				<gmd:CI_ResponsibleParty>
+																					<gmd:role/>
+																				</gmd:CI_ResponsibleParty>
+																			</wmdr:originator>
+																		</wmdr:Attribution>
+																	</wmdr:attribution>
+																</wmdr:DataPolicy>
+															</wmdr:dataPolicy>
+															<wmdr:referenceTimeSource xlink:type="simple"/>
+															<wmdr:levelOfData xlink:type="simple"/>
+															<wmdr:dataFormat xlink:type="simple"/>
+															<wmdr:timeliness>PT1H</wmdr:timeliness>
+														</wmdr:Reporting>
+													</wmdr:reporting>
+												</wmdr:DataGeneration>
+											</wmdr:dataGeneration>
+											<wmdr:validPeriod xlink:type="simple">
+												<gml:TimePeriod>
+													<gml:beginPosition>2016-04-29T00:00:00Z</gml:beginPosition>
+													<gml:endPosition/>
+												</gml:TimePeriod>
+											</wmdr:validPeriod>
+											<wmdr:localReferenceSurface xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/ReferenceSurfaceType/localGround"/>
+											<wmdr:applicationArea xlink:type="simple"/>
+											<wmdr:sourceOfObservation xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/SourceOfObservation/humanObservation"/>
+											<wmdr:exposure xlink:type="simple"/>
+											<wmdr:representativeness xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/Representativeness/toposcale"/>
+										</wmdr:Deployment>
+									</wmdr:deployment>
+								</wmdr:Process>
+							</om:procedure>
+							<om:observedProperty xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/ObservedVariableAtmosphere/265"/>
+							<om:featureOfInterest xsi:nil="true"/>
+							<om:result xlink:type="simple">
+								<wmdr:ResultSet>
+									<wmdr:distributionInfo>
+										<gmd:MD_Distribution>
+											<gmd:distributor xlink:type="simple">
+												<gmd:MD_Distributor>
+													<gmd:distributorContact xlink:type="simple">
+														<gmd:CI_ResponsibleParty>
+															<gmd:role/>
+														</gmd:CI_ResponsibleParty>
+													</gmd:distributorContact>
+												</gmd:MD_Distributor>
+											</gmd:distributor>
+										</gmd:MD_Distribution>
+									</wmdr:distributionInfo>
+								</wmdr:ResultSet>
+							</om:result>
+						</om:OM_Observation>
+					</wmdr:observation>
+				</wmdr:ObservingCapability>
+			</wmdr:observation>
+			<wmdr:observation xlink:type="simple">
+				<wmdr:ObservingCapability>
+					<gml:boundedBy xsi:nil="true"/>
+					<wmdr:facility xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/0-20000-0-96749"/>
+					<wmdr:programAffiliation xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/ProgramAffiliation/RBSNst"/>
+					<wmdr:programAffiliation xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/ProgramAffiliation/RBON"/>
+					<wmdr:observation xlink:type="simple">
+						<om:OM_Observation>
+							<gml:boundedBy xsi:nil="true"/>
+							<om:type xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/Geometry/point"/>
+							<om:metadata xlink:type="simple">
+								<gmd:MD_Metadata>
+									<gmd:contact xlink:type="simple">
+										<gmd:CI_ResponsibleParty>
+											<gmd:role/>
+										</gmd:CI_ResponsibleParty>
+									</gmd:contact>
+									<gmd:dateStamp>
+										<gco:Date xsi:nil="true"/>
+									</gmd:dateStamp>
+									<gmd:identificationInfo xlink:type="simple"/>
+								</gmd:MD_Metadata>
+							</om:metadata>
+							<om:phenomenonTime xlink:type="simple"/>
+							<om:resultTime xlink:type="simple"/>
+							<om:procedure xlink:type="simple">
+								<wmdr:Process>
+									<gml:boundedBy xsi:nil="true"/>
+									<wmdr:deployment xlink:type="simple">
+										<wmdr:Deployment gml:id="id_45aca9ff-7c3f-4fa1-8111-a6a25ed4bed9">
+											<gml:boundedBy xsi:nil="true"/>
+											<wmdr:deployedEquipment xlink:type="simple">
+												<wmdr:Equipment>
+													<gml:identifier codeSpace="http://codes.wmo.int/wmdr/ObservedVariableAtmosphere/266"/>
+													<gml:boundedBy xsi:nil="true"/>
+													<wmdr:responsibleParty>
+														<wmdr:ResponsibleParty>
+															<wmdr:responsibleParty>
+																<gmd:CI_ResponsibleParty>
+																	<gmd:role/>
+																</gmd:CI_ResponsibleParty>
+															</wmdr:responsibleParty>
+														</wmdr:ResponsibleParty>
+													</wmdr:responsibleParty>
+													<wmdr:geospatialLocation>
+														<wmdr:GeospatialLocation>
+															<wmdr:geoLocation xlink:type="simple">
+																<gml:Point>
+																	<gml:pos>-6.1166666667 106.65</gml:pos>
+																</gml:Point>
+															</wmdr:geoLocation>
+															<wmdr:validPeriod xlink:type="simple">
+																<gml:TimePeriod gml:id="id_b074e826-3d9a-7937-e053-148ef98d6de4">
+																	<gml:beginPosition/>
+																	<gml:endPosition/>
+																</gml:TimePeriod>
+															</wmdr:validPeriod>
+														</wmdr:GeospatialLocation>
+													</wmdr:geospatialLocation>
+													<wmdr:manufacturer>(unknown)</wmdr:manufacturer>
+													<wmdr:model>unknown</wmdr:model>
+													<wmdr:observingMethod xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/unknown"/>
+													<wmdr:equipmentLog xlink:type="simple">
+														<wmdr:EquipmentLog>
+															<gml:boundedBy xsi:nil="true"/>
+															<wmdr:equipment xlink:type="simple"/>
+														</wmdr:EquipmentLog>
+													</wmdr:equipmentLog>
+												</wmdr:Equipment>
+											</wmdr:deployedEquipment>
+											<wmdr:dataGeneration xlink:type="simple">
+												<wmdr:DataGeneration gml:id="id_cb60bb91-f935-4d83-8b09-fc8cd3143da2">
+													<gml:boundedBy xsi:nil="true"/>
+													<wmdr:validPeriod xlink:type="simple">
+														<gml:TimePeriod>
+															<gml:beginPosition>2016-04-29T00:00:00Z</gml:beginPosition>
+															<gml:endPosition/>
+														</gml:TimePeriod>
+													</wmdr:validPeriod>
+													<wmdr:schedule>
+														<wmdr:Schedule>
+															<wmdr:startMonth>1</wmdr:startMonth>
+															<wmdr:endMonth>12</wmdr:endMonth>
+															<wmdr:startWeekday>1</wmdr:startWeekday>
+															<wmdr:endWeekday>7</wmdr:endWeekday>
+															<wmdr:startHour>0</wmdr:startHour>
+															<wmdr:endHour>23</wmdr:endHour>
+															<wmdr:startMinute>0</wmdr:startMinute>
+															<wmdr:endMinute>59</wmdr:endMinute>
+															<wmdr:diurnalBaseTime>00:00:00Z</wmdr:diurnalBaseTime>
+														</wmdr:Schedule>
+													</wmdr:schedule>
+													<wmdr:sampling>
+														<wmdr:Sampling/>
+													</wmdr:sampling>
+													<wmdr:reporting>
+														<wmdr:Reporting>
+															<wmdr:internationalExchange>true</wmdr:internationalExchange>
+															<wmdr:uom xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/unit/unknown"/>
+															<wmdr:temporalReportingInterval>PT3H</wmdr:temporalReportingInterval>
+															<wmdr:timeStampMeaning xlink:type="simple"/>
+															<wmdr:dataPolicy>
+																<wmdr:DataPolicy>
+																	<wmdr:dataPolicy xlink:type="simple"/>
+																	<wmdr:attribution>
+																		<wmdr:Attribution>
+																			<wmdr:originator>
+																				<gmd:CI_ResponsibleParty>
+																					<gmd:role/>
+																				</gmd:CI_ResponsibleParty>
+																			</wmdr:originator>
+																		</wmdr:Attribution>
+																	</wmdr:attribution>
+																</wmdr:DataPolicy>
+															</wmdr:dataPolicy>
+															<wmdr:referenceTimeSource xlink:type="simple"/>
+															<wmdr:levelOfData xlink:type="simple"/>
+															<wmdr:dataFormat xlink:type="simple"/>
+															<wmdr:timeliness>PT10M</wmdr:timeliness>
+														</wmdr:Reporting>
+													</wmdr:reporting>
+												</wmdr:DataGeneration>
+											</wmdr:dataGeneration>
+											<wmdr:validPeriod xlink:type="simple">
+												<gml:TimePeriod>
+													<gml:beginPosition>2016-04-29T00:00:00Z</gml:beginPosition>
+													<gml:endPosition/>
+												</gml:TimePeriod>
+											</wmdr:validPeriod>
+											<wmdr:localReferenceSurface xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/ReferenceSurfaceType/localGround"/>
+											<wmdr:applicationArea xlink:type="simple"/>
+											<wmdr:sourceOfObservation xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/SourceOfObservation/humanObservation"/>
+											<wmdr:exposure xlink:type="simple"/>
+											<wmdr:representativeness xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/Representativeness/toposcale"/>
+										</wmdr:Deployment>
+									</wmdr:deployment>
+								</wmdr:Process>
+							</om:procedure>
+							<om:observedProperty xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/ObservedVariableAtmosphere/266"/>
+							<om:featureOfInterest xsi:nil="true"/>
+							<om:result xlink:type="simple">
+								<wmdr:ResultSet>
+									<wmdr:distributionInfo>
+										<gmd:MD_Distribution>
+											<gmd:distributor xlink:type="simple">
+												<gmd:MD_Distributor>
+													<gmd:distributorContact xlink:type="simple">
+														<gmd:CI_ResponsibleParty>
+															<gmd:role/>
+														</gmd:CI_ResponsibleParty>
+													</gmd:distributorContact>
+												</gmd:MD_Distributor>
+											</gmd:distributor>
+										</gmd:MD_Distribution>
+									</wmdr:distributionInfo>
+								</wmdr:ResultSet>
+							</om:result>
+						</om:OM_Observation>
+					</wmdr:observation>
+				</wmdr:ObservingCapability>
+			</wmdr:observation>
+			<wmdr:observation xlink:type="simple">
+				<wmdr:ObservingCapability>
+					<gml:boundedBy xsi:nil="true"/>
+					<wmdr:facility xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/0-20000-0-96749"/>
+					<wmdr:programAffiliation xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/ProgramAffiliation/CLIMATc"/>
+					<wmdr:programAffiliation xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/ProgramAffiliation/RBSNst"/>
+					<wmdr:programAffiliation xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/ProgramAffiliation/RBON"/>
+					<wmdr:observation xlink:type="simple">
+						<om:OM_Observation>
+							<gml:boundedBy xsi:nil="true"/>
+							<om:type xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/Geometry/point"/>
+							<om:metadata xlink:type="simple">
+								<gmd:MD_Metadata>
+									<gmd:contact xlink:type="simple">
+										<gmd:CI_ResponsibleParty>
+											<gmd:role/>
+										</gmd:CI_ResponsibleParty>
+									</gmd:contact>
+									<gmd:dateStamp>
+										<gco:Date xsi:nil="true"/>
+									</gmd:dateStamp>
+									<gmd:identificationInfo xlink:type="simple"/>
+								</gmd:MD_Metadata>
+							</om:metadata>
+							<om:phenomenonTime xlink:type="simple"/>
+							<om:resultTime xlink:type="simple"/>
+							<om:procedure xlink:type="simple">
+								<wmdr:Process>
+									<gml:boundedBy xsi:nil="true"/>
+									<wmdr:deployment xlink:type="simple">
+										<wmdr:Deployment gml:id="id_fa793db0-9b4c-4e01-b48a-c6fea1fccae1">
+											<gml:boundedBy xsi:nil="true"/>
+											<wmdr:deployedEquipment xlink:type="simple">
+												<wmdr:Equipment>
+													<gml:identifier codeSpace="http://codes.wmo.int/wmdr/ObservedVariableAtmosphere/270"/>
+													<gml:boundedBy xsi:nil="true"/>
+													<wmdr:responsibleParty>
+														<wmdr:ResponsibleParty>
+															<wmdr:responsibleParty>
+																<gmd:CI_ResponsibleParty>
+																	<gmd:role/>
+																</gmd:CI_ResponsibleParty>
+															</wmdr:responsibleParty>
+														</wmdr:ResponsibleParty>
+													</wmdr:responsibleParty>
+													<wmdr:observingMethod xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/ObservingMethodAtmosphere/198"/>
+													<wmdr:equipmentLog xlink:type="simple">
+														<wmdr:EquipmentLog>
+															<gml:boundedBy xsi:nil="true"/>
+															<wmdr:equipment xlink:type="simple"/>
+														</wmdr:EquipmentLog>
+													</wmdr:equipmentLog>
+												</wmdr:Equipment>
+											</wmdr:deployedEquipment>
+											<wmdr:dataGeneration xlink:type="simple">
+												<wmdr:DataGeneration gml:id="id_16ce21bc-cb71-49be-bbd4-eecfd14895ce">
+													<gml:boundedBy xsi:nil="true"/>
+													<wmdr:validPeriod xlink:type="simple">
+														<gml:TimePeriod>
+															<gml:beginPosition/>
+															<gml:endPosition/>
+														</gml:TimePeriod>
+													</wmdr:validPeriod>
+													<wmdr:schedule>
+														<wmdr:Schedule>
+															<wmdr:startMonth>1</wmdr:startMonth>
+															<wmdr:endMonth>12</wmdr:endMonth>
+															<wmdr:startWeekday>1</wmdr:startWeekday>
+															<wmdr:endWeekday>7</wmdr:endWeekday>
+															<wmdr:startHour>0</wmdr:startHour>
+															<wmdr:endHour>23</wmdr:endHour>
+															<wmdr:startMinute>0</wmdr:startMinute>
+															<wmdr:endMinute>59</wmdr:endMinute>
+														</wmdr:Schedule>
+													</wmdr:schedule>
+													<wmdr:sampling>
+														<wmdr:Sampling/>
+													</wmdr:sampling>
+													<wmdr:reporting>
+														<wmdr:Reporting>
+															<wmdr:internationalExchange>true</wmdr:internationalExchange>
+															<wmdr:uom xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/unit/m"/>
+															<wmdr:temporalReportingInterval>PT3H</wmdr:temporalReportingInterval>
+															<wmdr:timeStampMeaning xlink:type="simple"/>
+															<wmdr:dataPolicy>
+																<wmdr:DataPolicy>
+																	<wmdr:dataPolicy xlink:type="simple"/>
+																	<wmdr:attribution>
+																		<wmdr:Attribution>
+																			<wmdr:originator>
+																				<gmd:CI_ResponsibleParty>
+																					<gmd:role/>
+																				</gmd:CI_ResponsibleParty>
+																			</wmdr:originator>
+																		</wmdr:Attribution>
+																	</wmdr:attribution>
+																</wmdr:DataPolicy>
+															</wmdr:dataPolicy>
+															<wmdr:referenceTimeSource xlink:type="simple"/>
+															<wmdr:levelOfData xlink:type="simple"/>
+															<wmdr:dataFormat xlink:type="simple"/>
+															<wmdr:timeliness>PT10M</wmdr:timeliness>
+														</wmdr:Reporting>
+													</wmdr:reporting>
+												</wmdr:DataGeneration>
+											</wmdr:dataGeneration>
+											<wmdr:validPeriod xlink:type="simple">
+												<gml:TimePeriod>
+													<gml:beginPosition/>
+													<gml:endPosition/>
+												</gml:TimePeriod>
+											</wmdr:validPeriod>
+											<wmdr:localReferenceSurface xlink:type="simple"/>
+											<wmdr:applicationArea xlink:type="simple"/>
+											<wmdr:sourceOfObservation xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/SourceOfObservation/manualReading"/>
+											<wmdr:exposure xlink:type="simple"/>
+											<wmdr:representativeness xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/Representativeness/toposcale"/>
+										</wmdr:Deployment>
+									</wmdr:deployment>
+								</wmdr:Process>
+							</om:procedure>
+							<om:observedProperty xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/ObservedVariableAtmosphere/270"/>
+							<om:featureOfInterest xsi:nil="true"/>
+							<om:result xlink:type="simple">
+								<wmdr:ResultSet>
+									<wmdr:distributionInfo>
+										<gmd:MD_Distribution>
+											<gmd:distributor xlink:type="simple">
+												<gmd:MD_Distributor>
+													<gmd:distributorContact xlink:type="simple">
+														<gmd:CI_ResponsibleParty>
+															<gmd:role/>
+														</gmd:CI_ResponsibleParty>
+													</gmd:distributorContact>
+												</gmd:MD_Distributor>
+											</gmd:distributor>
+										</gmd:MD_Distribution>
+									</wmdr:distributionInfo>
+								</wmdr:ResultSet>
+							</om:result>
+						</om:OM_Observation>
+					</wmdr:observation>
+				</wmdr:ObservingCapability>
+			</wmdr:observation>
+			<wmdr:observation xlink:type="simple">
+				<wmdr:ObservingCapability>
+					<gml:boundedBy xsi:nil="true"/>
+					<wmdr:facility xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/0-20000-0-96749"/>
+					<wmdr:programAffiliation xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/ProgramAffiliation/RBSNst"/>
+					<wmdr:programAffiliation xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/ProgramAffiliation/RBON"/>
+					<wmdr:observation xlink:type="simple">
+						<om:OM_Observation>
+							<gml:boundedBy xsi:nil="true"/>
+							<om:type xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/Geometry/verticalProfile"/>
+							<om:metadata xlink:type="simple">
+								<gmd:MD_Metadata>
+									<gmd:contact xlink:type="simple">
+										<gmd:CI_ResponsibleParty>
+											<gmd:role/>
+										</gmd:CI_ResponsibleParty>
+									</gmd:contact>
+									<gmd:dateStamp>
+										<gco:Date xsi:nil="true"/>
+									</gmd:dateStamp>
+									<gmd:identificationInfo xlink:type="simple"/>
+								</gmd:MD_Metadata>
+							</om:metadata>
+							<om:phenomenonTime xlink:type="simple"/>
+							<om:resultTime xlink:type="simple"/>
+							<om:procedure xlink:type="simple">
+								<wmdr:Process>
+									<gml:boundedBy xsi:nil="true"/>
+									<wmdr:deployment xlink:type="simple">
+										<wmdr:Deployment gml:id="id_ba563904-e772-40eb-8ec5-845799df9c82">
+											<gml:boundedBy xsi:nil="true"/>
+											<wmdr:deployedEquipment xlink:type="simple">
+												<wmdr:Equipment>
+													<gml:identifier codeSpace="http://codes.wmo.int/wmdr/ObservedVariableAtmosphere/310"/>
+													<gml:boundedBy xsi:nil="true"/>
+													<wmdr:responsibleParty>
+														<wmdr:ResponsibleParty>
+															<wmdr:responsibleParty>
+																<gmd:CI_ResponsibleParty>
+																	<gmd:role/>
+																</gmd:CI_ResponsibleParty>
+															</wmdr:responsibleParty>
+														</wmdr:ResponsibleParty>
+													</wmdr:responsibleParty>
+													<wmdr:observingMethod xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/ObservingMethodAtmosphere/331"/>
+													<wmdr:equipmentLog xlink:type="simple">
+														<wmdr:EquipmentLog>
+															<gml:boundedBy xsi:nil="true"/>
+															<wmdr:equipment xlink:type="simple"/>
+														</wmdr:EquipmentLog>
+													</wmdr:equipmentLog>
+												</wmdr:Equipment>
+											</wmdr:deployedEquipment>
+											<wmdr:dataGeneration xlink:type="simple">
+												<wmdr:DataGeneration gml:id="id_d3adf0a2-609f-46d2-a68a-af91bd6c225c">
+													<gml:boundedBy xsi:nil="true"/>
+													<wmdr:validPeriod xlink:type="simple">
+														<gml:TimePeriod>
+															<gml:beginPosition>2020-05-16T00:00:00Z</gml:beginPosition>
+															<gml:endPosition/>
+														</gml:TimePeriod>
+													</wmdr:validPeriod>
+													<wmdr:schedule>
+														<wmdr:Schedule>
+															<wmdr:startMonth>1</wmdr:startMonth>
+															<wmdr:endMonth>12</wmdr:endMonth>
+															<wmdr:startWeekday>1</wmdr:startWeekday>
+															<wmdr:endWeekday>7</wmdr:endWeekday>
+															<wmdr:startHour>0</wmdr:startHour>
+															<wmdr:endHour>23</wmdr:endHour>
+															<wmdr:startMinute>0</wmdr:startMinute>
+															<wmdr:endMinute>59</wmdr:endMinute>
+														</wmdr:Schedule>
+													</wmdr:schedule>
+													<wmdr:sampling>
+														<wmdr:Sampling/>
+													</wmdr:sampling>
+													<wmdr:reporting>
+														<wmdr:Reporting>
+															<wmdr:internationalExchange>true</wmdr:internationalExchange>
+															<wmdr:uom xlink:type="simple"/>
+															<wmdr:temporalReportingInterval>PT12H</wmdr:temporalReportingInterval>
+															<wmdr:timeStampMeaning xlink:type="simple"/>
+															<wmdr:dataPolicy>
+																<wmdr:DataPolicy>
+																	<wmdr:dataPolicy xlink:type="simple"/>
+																	<wmdr:attribution>
+																		<wmdr:Attribution>
+																			<wmdr:originator>
+																				<gmd:CI_ResponsibleParty>
+																					<gmd:role/>
+																				</gmd:CI_ResponsibleParty>
+																			</wmdr:originator>
+																		</wmdr:Attribution>
+																	</wmdr:attribution>
+																</wmdr:DataPolicy>
+															</wmdr:dataPolicy>
+															<wmdr:referenceTimeSource xlink:type="simple"/>
+															<wmdr:levelOfData xlink:type="simple"/>
+															<wmdr:dataFormat xlink:type="simple"/>
+														</wmdr:Reporting>
+													</wmdr:reporting>
+												</wmdr:DataGeneration>
+											</wmdr:dataGeneration>
+											<wmdr:validPeriod xlink:type="simple">
+												<gml:TimePeriod>
+													<gml:beginPosition>2020-05-16T00:00:00Z</gml:beginPosition>
+													<gml:endPosition/>
+												</gml:TimePeriod>
+											</wmdr:validPeriod>
+											<wmdr:localReferenceSurface xlink:type="simple"/>
+											<wmdr:applicationArea xlink:type="simple"/>
+											<wmdr:sourceOfObservation xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/SourceOfObservation/automaticReading"/>
+											<wmdr:exposure xlink:type="simple"/>
+											<wmdr:representativeness xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/Representativeness/mesoscale"/>
+										</wmdr:Deployment>
+									</wmdr:deployment>
+								</wmdr:Process>
+							</om:procedure>
+							<om:observedProperty xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/ObservedVariableAtmosphere/310"/>
+							<om:featureOfInterest xsi:nil="true"/>
+							<om:result xlink:type="simple">
+								<wmdr:ResultSet>
+									<wmdr:distributionInfo>
+										<gmd:MD_Distribution>
+											<gmd:distributor xlink:type="simple">
+												<gmd:MD_Distributor>
+													<gmd:distributorContact xlink:type="simple">
+														<gmd:CI_ResponsibleParty>
+															<gmd:role/>
+														</gmd:CI_ResponsibleParty>
+													</gmd:distributorContact>
+												</gmd:MD_Distributor>
+											</gmd:distributor>
+										</gmd:MD_Distribution>
+									</wmdr:distributionInfo>
+								</wmdr:ResultSet>
+							</om:result>
+						</om:OM_Observation>
+					</wmdr:observation>
+				</wmdr:ObservingCapability>
+			</wmdr:observation>
+			<wmdr:observation xlink:type="simple">
+				<wmdr:ObservingCapability>
+					<gml:boundedBy xsi:nil="true"/>
+					<wmdr:facility xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/0-20000-0-96749"/>
+					<wmdr:programAffiliation xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/ProgramAffiliation/RBSNst"/>
+					<wmdr:programAffiliation xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/ProgramAffiliation/RBON"/>
+					<wmdr:observation xlink:type="simple">
+						<om:OM_Observation>
+							<gml:boundedBy xsi:nil="true"/>
+							<om:type xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/Geometry/point"/>
+							<om:metadata xlink:type="simple">
+								<gmd:MD_Metadata>
+									<gmd:contact xlink:type="simple">
+										<gmd:CI_ResponsibleParty>
+											<gmd:role/>
+										</gmd:CI_ResponsibleParty>
+									</gmd:contact>
+									<gmd:dateStamp>
+										<gco:Date xsi:nil="true"/>
+									</gmd:dateStamp>
+									<gmd:identificationInfo xlink:type="simple"/>
+								</gmd:MD_Metadata>
+							</om:metadata>
+							<om:phenomenonTime xlink:type="simple"/>
+							<om:resultTime xlink:type="simple"/>
+							<om:procedure xlink:type="simple">
+								<wmdr:Process>
+									<gml:boundedBy xsi:nil="true"/>
+									<wmdr:deployment xlink:type="simple">
+										<wmdr:Deployment gml:id="id_591ee2a1-a8d5-43a3-aa37-f8dc15b1e3e7">
+											<gml:boundedBy xsi:nil="true"/>
+											<wmdr:deployedEquipment xlink:type="simple">
+												<wmdr:Equipment>
+													<gml:identifier codeSpace="http://codes.wmo.int/wmdr/ObservedVariableAtmosphere/531"/>
+													<gml:boundedBy xsi:nil="true"/>
+													<wmdr:responsibleParty>
+														<wmdr:ResponsibleParty>
+															<wmdr:responsibleParty>
+																<gmd:CI_ResponsibleParty>
+																	<gmd:role/>
+																</gmd:CI_ResponsibleParty>
+															</wmdr:responsibleParty>
+														</wmdr:ResponsibleParty>
+													</wmdr:responsibleParty>
+													<wmdr:geospatialLocation>
+														<wmdr:GeospatialLocation>
+															<wmdr:geoLocation xlink:type="simple">
+																<gml:Point>
+																	<gml:pos>-6.1166666667 106.65</gml:pos>
+																</gml:Point>
+															</wmdr:geoLocation>
+															<wmdr:validPeriod xlink:type="simple">
+																<gml:TimePeriod gml:id="id_b074e825-d7b5-7937-e053-148ef98d6de4">
+																	<gml:beginPosition/>
+																	<gml:endPosition/>
+																</gml:TimePeriod>
+															</wmdr:validPeriod>
+														</wmdr:GeospatialLocation>
+													</wmdr:geospatialLocation>
+													<wmdr:manufacturer>(unknown)</wmdr:manufacturer>
+													<wmdr:model>unknown</wmdr:model>
+													<wmdr:observingMethod xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/ObservingMethodAtmosphere/24"/>
+													<wmdr:equipmentLog xlink:type="simple">
+														<wmdr:EquipmentLog>
+															<gml:boundedBy xsi:nil="true"/>
+															<wmdr:equipment xlink:type="simple"/>
+														</wmdr:EquipmentLog>
+													</wmdr:equipmentLog>
+												</wmdr:Equipment>
+											</wmdr:deployedEquipment>
+											<wmdr:dataGeneration xlink:type="simple">
+												<wmdr:DataGeneration gml:id="id_458b76f2-16e1-42cc-afc5-ad8a7a425d9f">
+													<gml:boundedBy xsi:nil="true"/>
+													<wmdr:validPeriod xlink:type="simple">
+														<gml:TimePeriod>
+															<gml:beginPosition>2016-04-29T00:00:00Z</gml:beginPosition>
+															<gml:endPosition/>
+														</gml:TimePeriod>
+													</wmdr:validPeriod>
+													<wmdr:schedule>
+														<wmdr:Schedule>
+															<wmdr:startMonth>1</wmdr:startMonth>
+															<wmdr:endMonth>12</wmdr:endMonth>
+															<wmdr:startWeekday>1</wmdr:startWeekday>
+															<wmdr:endWeekday>7</wmdr:endWeekday>
+															<wmdr:startHour>0</wmdr:startHour>
+															<wmdr:endHour>23</wmdr:endHour>
+															<wmdr:startMinute>0</wmdr:startMinute>
+															<wmdr:endMinute>59</wmdr:endMinute>
+															<wmdr:diurnalBaseTime>00:00:00Z</wmdr:diurnalBaseTime>
+														</wmdr:Schedule>
+													</wmdr:schedule>
+													<wmdr:sampling>
+														<wmdr:Sampling/>
+													</wmdr:sampling>
+													<wmdr:reporting>
+														<wmdr:Reporting>
+															<wmdr:internationalExchange>true</wmdr:internationalExchange>
+															<wmdr:uom xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/unit/m"/>
+															<wmdr:temporalReportingInterval>PT3H</wmdr:temporalReportingInterval>
+															<wmdr:timeStampMeaning xlink:type="simple"/>
+															<wmdr:dataPolicy>
+																<wmdr:DataPolicy>
+																	<wmdr:dataPolicy xlink:type="simple"/>
+																	<wmdr:attribution>
+																		<wmdr:Attribution>
+																			<wmdr:originator>
+																				<gmd:CI_ResponsibleParty>
+																					<gmd:role/>
+																				</gmd:CI_ResponsibleParty>
+																			</wmdr:originator>
+																		</wmdr:Attribution>
+																	</wmdr:attribution>
+																</wmdr:DataPolicy>
+															</wmdr:dataPolicy>
+															<wmdr:referenceTimeSource xlink:type="simple"/>
+															<wmdr:levelOfData xlink:type="simple"/>
+															<wmdr:dataFormat xlink:type="simple"/>
+															<wmdr:timeliness>PT10M</wmdr:timeliness>
+														</wmdr:Reporting>
+													</wmdr:reporting>
+												</wmdr:DataGeneration>
+											</wmdr:dataGeneration>
+											<wmdr:validPeriod xlink:type="simple">
+												<gml:TimePeriod>
+													<gml:beginPosition>2016-04-29T00:00:00Z</gml:beginPosition>
+													<gml:endPosition/>
+												</gml:TimePeriod>
+											</wmdr:validPeriod>
+											<wmdr:localReferenceSurface xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/ReferenceSurfaceType/localGround"/>
+											<wmdr:applicationArea xlink:type="simple"/>
+											<wmdr:sourceOfObservation xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/SourceOfObservation/humanObservation"/>
+											<wmdr:exposure xlink:type="simple"/>
+											<wmdr:representativeness xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/Representativeness/toposcale"/>
+										</wmdr:Deployment>
+									</wmdr:deployment>
+								</wmdr:Process>
+							</om:procedure>
+							<om:observedProperty xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/ObservedVariableAtmosphere/531"/>
+							<om:featureOfInterest xsi:nil="true"/>
+							<om:result xlink:type="simple">
+								<wmdr:ResultSet>
+									<wmdr:distributionInfo>
+										<gmd:MD_Distribution>
+											<gmd:distributor xlink:type="simple">
+												<gmd:MD_Distributor>
+													<gmd:distributorContact xlink:type="simple">
+														<gmd:CI_ResponsibleParty>
+															<gmd:role/>
+														</gmd:CI_ResponsibleParty>
+													</gmd:distributorContact>
+												</gmd:MD_Distributor>
+											</gmd:distributor>
+										</gmd:MD_Distribution>
+									</wmdr:distributionInfo>
+								</wmdr:ResultSet>
+							</om:result>
+						</om:OM_Observation>
+					</wmdr:observation>
+				</wmdr:ObservingCapability>
+			</wmdr:observation>
+			<wmdr:observation xlink:type="simple">
+				<wmdr:ObservingCapability>
+					<gml:boundedBy xsi:nil="true"/>
+					<wmdr:facility xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/0-20000-0-96749"/>
+					<wmdr:programAffiliation xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/ProgramAffiliation/RBSNst"/>
+					<wmdr:programAffiliation xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/ProgramAffiliation/RBON"/>
+					<wmdr:observation xlink:type="simple">
+						<om:OM_Observation>
+							<gml:boundedBy xsi:nil="true"/>
+							<om:type xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/Geometry/point"/>
+							<om:metadata xlink:type="simple">
+								<gmd:MD_Metadata>
+									<gmd:contact xlink:type="simple">
+										<gmd:CI_ResponsibleParty>
+											<gmd:role/>
+										</gmd:CI_ResponsibleParty>
+									</gmd:contact>
+									<gmd:dateStamp>
+										<gco:Date xsi:nil="true"/>
+									</gmd:dateStamp>
+									<gmd:identificationInfo xlink:type="simple"/>
+								</gmd:MD_Metadata>
+							</om:metadata>
+							<om:phenomenonTime xlink:type="simple"/>
+							<om:resultTime xlink:type="simple"/>
+							<om:procedure xlink:type="simple">
+								<wmdr:Process>
+									<gml:boundedBy xsi:nil="true"/>
+									<wmdr:deployment xlink:type="simple">
+										<wmdr:Deployment gml:id="id_eadce2d4-b12a-4b15-b925-86fdc021083b">
+											<gml:boundedBy xsi:nil="true"/>
+											<wmdr:deployedEquipment xlink:type="simple">
+												<wmdr:Equipment>
+													<gml:identifier codeSpace="http://codes.wmo.int/wmdr/ObservedVariableAtmosphere/550"/>
+													<gml:boundedBy xsi:nil="true"/>
+													<wmdr:responsibleParty>
+														<wmdr:ResponsibleParty>
+															<wmdr:responsibleParty>
+																<gmd:CI_ResponsibleParty>
+																	<gmd:role/>
+																</gmd:CI_ResponsibleParty>
+															</wmdr:responsibleParty>
+														</wmdr:ResponsibleParty>
+													</wmdr:responsibleParty>
+													<wmdr:geospatialLocation>
+														<wmdr:GeospatialLocation>
+															<wmdr:geoLocation xlink:type="simple">
+																<gml:Point>
+																	<gml:pos>-6.1166666667 106.65</gml:pos>
+																</gml:Point>
+															</wmdr:geoLocation>
+															<wmdr:validPeriod xlink:type="simple">
+																<gml:TimePeriod gml:id="id_b074e827-05a5-7937-e053-148ef98d6de4">
+																	<gml:beginPosition/>
+																	<gml:endPosition/>
+																</gml:TimePeriod>
+															</wmdr:validPeriod>
+														</wmdr:GeospatialLocation>
+													</wmdr:geospatialLocation>
+													<wmdr:manufacturer>(unknown)</wmdr:manufacturer>
+													<wmdr:model>unknown</wmdr:model>
+													<wmdr:observingMethod xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/ObservingMethodAtmosphere/24"/>
+													<wmdr:equipmentLog xlink:type="simple">
+														<wmdr:EquipmentLog>
+															<gml:boundedBy xsi:nil="true"/>
+															<wmdr:equipment xlink:type="simple"/>
+														</wmdr:EquipmentLog>
+													</wmdr:equipmentLog>
+												</wmdr:Equipment>
+											</wmdr:deployedEquipment>
+											<wmdr:dataGeneration xlink:type="simple">
+												<wmdr:DataGeneration gml:id="id_353c3fa5-884c-48a2-9a0c-468d1255cfac">
+													<gml:boundedBy xsi:nil="true"/>
+													<wmdr:validPeriod xlink:type="simple">
+														<gml:TimePeriod>
+															<gml:beginPosition>2016-04-29T00:00:00Z</gml:beginPosition>
+															<gml:endPosition/>
+														</gml:TimePeriod>
+													</wmdr:validPeriod>
+													<wmdr:schedule>
+														<wmdr:Schedule>
+															<wmdr:startMonth>1</wmdr:startMonth>
+															<wmdr:endMonth>12</wmdr:endMonth>
+															<wmdr:startWeekday>1</wmdr:startWeekday>
+															<wmdr:endWeekday>7</wmdr:endWeekday>
+															<wmdr:startHour>0</wmdr:startHour>
+															<wmdr:endHour>23</wmdr:endHour>
+															<wmdr:startMinute>0</wmdr:startMinute>
+															<wmdr:endMinute>59</wmdr:endMinute>
+															<wmdr:diurnalBaseTime>00:00:00Z</wmdr:diurnalBaseTime>
+														</wmdr:Schedule>
+													</wmdr:schedule>
+													<wmdr:sampling>
+														<wmdr:Sampling/>
+													</wmdr:sampling>
+													<wmdr:reporting>
+														<wmdr:Reporting>
+															<wmdr:internationalExchange>true</wmdr:internationalExchange>
+															<wmdr:uom xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/unit/unknown"/>
+															<wmdr:temporalReportingInterval>PT3H</wmdr:temporalReportingInterval>
+															<wmdr:timeStampMeaning xlink:type="simple"/>
+															<wmdr:dataPolicy>
+																<wmdr:DataPolicy>
+																	<wmdr:dataPolicy xlink:type="simple"/>
+																	<wmdr:attribution>
+																		<wmdr:Attribution>
+																			<wmdr:originator>
+																				<gmd:CI_ResponsibleParty>
+																					<gmd:role/>
+																				</gmd:CI_ResponsibleParty>
+																			</wmdr:originator>
+																		</wmdr:Attribution>
+																	</wmdr:attribution>
+																</wmdr:DataPolicy>
+															</wmdr:dataPolicy>
+															<wmdr:referenceTimeSource xlink:type="simple"/>
+															<wmdr:levelOfData xlink:type="simple"/>
+															<wmdr:dataFormat xlink:type="simple"/>
+															<wmdr:timeliness>PT10M</wmdr:timeliness>
+														</wmdr:Reporting>
+													</wmdr:reporting>
+												</wmdr:DataGeneration>
+											</wmdr:dataGeneration>
+											<wmdr:validPeriod xlink:type="simple">
+												<gml:TimePeriod>
+													<gml:beginPosition>2016-04-29T00:00:00Z</gml:beginPosition>
+													<gml:endPosition/>
+												</gml:TimePeriod>
+											</wmdr:validPeriod>
+											<wmdr:localReferenceSurface xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/ReferenceSurfaceType/localGround"/>
+											<wmdr:applicationArea xlink:type="simple"/>
+											<wmdr:sourceOfObservation xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/SourceOfObservation/humanObservation"/>
+											<wmdr:exposure xlink:type="simple"/>
+											<wmdr:representativeness xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/Representativeness/toposcale"/>
+										</wmdr:Deployment>
+									</wmdr:deployment>
+								</wmdr:Process>
+							</om:procedure>
+							<om:observedProperty xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/ObservedVariableAtmosphere/550"/>
+							<om:featureOfInterest xsi:nil="true"/>
+							<om:result xlink:type="simple">
+								<wmdr:ResultSet>
+									<wmdr:distributionInfo>
+										<gmd:MD_Distribution>
+											<gmd:distributor xlink:type="simple">
+												<gmd:MD_Distributor>
+													<gmd:distributorContact xlink:type="simple">
+														<gmd:CI_ResponsibleParty>
+															<gmd:role/>
+														</gmd:CI_ResponsibleParty>
+													</gmd:distributorContact>
+												</gmd:MD_Distributor>
+											</gmd:distributor>
+										</gmd:MD_Distribution>
+									</wmdr:distributionInfo>
+								</wmdr:ResultSet>
+							</om:result>
+						</om:OM_Observation>
+					</wmdr:observation>
+				</wmdr:ObservingCapability>
+			</wmdr:observation>
+			<wmdr:observation xlink:type="simple">
+				<wmdr:ObservingCapability>
+					<gml:boundedBy xsi:nil="true"/>
+					<wmdr:facility xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/0-20000-0-96749"/>
+					<wmdr:programAffiliation xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/ProgramAffiliation/RBSNst"/>
+					<wmdr:programAffiliation xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/ProgramAffiliation/GBON"/>
+					<wmdr:programAffiliation xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/ProgramAffiliation/RBON"/>
+					<wmdr:observation xlink:type="simple">
+						<om:OM_Observation>
+							<gml:boundedBy xsi:nil="true"/>
+							<om:type xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/Geometry/verticalProfile"/>
+							<om:metadata xlink:type="simple">
+								<gmd:MD_Metadata>
+									<gmd:contact xlink:type="simple">
+										<gmd:CI_ResponsibleParty>
+											<gmd:role/>
+										</gmd:CI_ResponsibleParty>
+									</gmd:contact>
+									<gmd:dateStamp>
+										<gco:Date xsi:nil="true"/>
+									</gmd:dateStamp>
+									<gmd:identificationInfo xlink:type="simple"/>
+								</gmd:MD_Metadata>
+							</om:metadata>
+							<om:phenomenonTime xlink:type="simple"/>
+							<om:resultTime xlink:type="simple"/>
+							<om:procedure xlink:type="simple">
+								<wmdr:Process>
+									<gml:boundedBy xsi:nil="true"/>
+									<wmdr:deployment xlink:type="simple">
+										<wmdr:Deployment gml:id="id_6c190bdc-55d0-4594-9362-e49a2370c749">
+											<gml:boundedBy xsi:nil="true"/>
+											<wmdr:deployedEquipment xlink:type="simple">
+												<wmdr:Equipment>
+													<gml:identifier codeSpace="http://codes.wmo.int/wmdr/ObservedVariableAtmosphere/12000"/>
+													<gml:boundedBy xsi:nil="true"/>
+													<wmdr:responsibleParty>
+														<wmdr:ResponsibleParty>
+															<wmdr:responsibleParty>
+																<gmd:CI_ResponsibleParty>
+																	<gmd:role/>
+																</gmd:CI_ResponsibleParty>
+															</wmdr:responsibleParty>
+														</wmdr:ResponsibleParty>
+													</wmdr:responsibleParty>
+													<wmdr:observingMethod xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/ObservingMethodAtmosphere/331"/>
+													<wmdr:equipmentLog xlink:type="simple">
+														<wmdr:EquipmentLog>
+															<gml:boundedBy xsi:nil="true"/>
+															<wmdr:equipment xlink:type="simple"/>
+														</wmdr:EquipmentLog>
+													</wmdr:equipmentLog>
+												</wmdr:Equipment>
+											</wmdr:deployedEquipment>
+											<wmdr:dataGeneration xlink:type="simple">
+												<wmdr:DataGeneration gml:id="id_301d3e90-efde-44f3-8883-7ead70f84d14">
+													<gml:boundedBy xsi:nil="true"/>
+													<wmdr:validPeriod xlink:type="simple">
+														<gml:TimePeriod>
+															<gml:beginPosition>2020-05-16T00:00:00Z</gml:beginPosition>
+															<gml:endPosition/>
+														</gml:TimePeriod>
+													</wmdr:validPeriod>
+													<wmdr:schedule>
+														<wmdr:Schedule>
+															<wmdr:startMonth>1</wmdr:startMonth>
+															<wmdr:endMonth>12</wmdr:endMonth>
+															<wmdr:startWeekday>1</wmdr:startWeekday>
+															<wmdr:endWeekday>7</wmdr:endWeekday>
+															<wmdr:startHour>0</wmdr:startHour>
+															<wmdr:endHour>23</wmdr:endHour>
+															<wmdr:startMinute>0</wmdr:startMinute>
+															<wmdr:endMinute>59</wmdr:endMinute>
+														</wmdr:Schedule>
+													</wmdr:schedule>
+													<wmdr:sampling>
+														<wmdr:Sampling/>
+													</wmdr:sampling>
+													<wmdr:reporting>
+														<wmdr:Reporting>
+															<wmdr:internationalExchange>true</wmdr:internationalExchange>
+															<wmdr:uom xlink:type="simple"/>
+															<wmdr:temporalReportingInterval>PT12H</wmdr:temporalReportingInterval>
+															<wmdr:timeStampMeaning xlink:type="simple"/>
+															<wmdr:dataPolicy>
+																<wmdr:DataPolicy>
+																	<wmdr:dataPolicy xlink:type="simple"/>
+																	<wmdr:attribution>
+																		<wmdr:Attribution>
+																			<wmdr:originator>
+																				<gmd:CI_ResponsibleParty>
+																					<gmd:role/>
+																				</gmd:CI_ResponsibleParty>
+																			</wmdr:originator>
+																		</wmdr:Attribution>
+																	</wmdr:attribution>
+																</wmdr:DataPolicy>
+															</wmdr:dataPolicy>
+															<wmdr:referenceTimeSource xlink:type="simple"/>
+															<wmdr:levelOfData xlink:type="simple"/>
+															<wmdr:dataFormat xlink:type="simple"/>
+														</wmdr:Reporting>
+													</wmdr:reporting>
+												</wmdr:DataGeneration>
+											</wmdr:dataGeneration>
+											<wmdr:validPeriod xlink:type="simple">
+												<gml:TimePeriod>
+													<gml:beginPosition>2020-05-16T00:00:00Z</gml:beginPosition>
+													<gml:endPosition/>
+												</gml:TimePeriod>
+											</wmdr:validPeriod>
+											<wmdr:localReferenceSurface xlink:type="simple"/>
+											<wmdr:applicationArea xlink:type="simple"/>
+											<wmdr:sourceOfObservation xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/SourceOfObservation/automaticReading"/>
+											<wmdr:exposure xlink:type="simple"/>
+											<wmdr:representativeness xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/Representativeness/mesoscale"/>
+										</wmdr:Deployment>
+									</wmdr:deployment>
+								</wmdr:Process>
+							</om:procedure>
+							<om:observedProperty xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/ObservedVariableAtmosphere/12000"/>
+							<om:featureOfInterest xsi:nil="true"/>
+							<om:result xlink:type="simple">
+								<wmdr:ResultSet>
+									<wmdr:distributionInfo>
+										<gmd:MD_Distribution>
+											<gmd:distributor xlink:type="simple">
+												<gmd:MD_Distributor>
+													<gmd:distributorContact xlink:type="simple">
+														<gmd:CI_ResponsibleParty>
+															<gmd:role/>
+														</gmd:CI_ResponsibleParty>
+													</gmd:distributorContact>
+												</gmd:MD_Distributor>
+											</gmd:distributor>
+										</gmd:MD_Distribution>
+									</wmdr:distributionInfo>
+								</wmdr:ResultSet>
+							</om:result>
+						</om:OM_Observation>
+					</wmdr:observation>
+				</wmdr:ObservingCapability>
+			</wmdr:observation>
+			<wmdr:observation xlink:type="simple">
+				<wmdr:ObservingCapability>
+					<gml:boundedBy xsi:nil="true"/>
+					<wmdr:facility xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/0-20000-0-96749"/>
+					<wmdr:programAffiliation xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/ProgramAffiliation/RBSNst"/>
+					<wmdr:programAffiliation xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/ProgramAffiliation/GBON"/>
+					<wmdr:programAffiliation xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/ProgramAffiliation/RBON"/>
+					<wmdr:observation xlink:type="simple">
+						<om:OM_Observation>
+							<gml:boundedBy xsi:nil="true"/>
+							<om:type xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/Geometry/point"/>
+							<om:metadata xlink:type="simple">
+								<gmd:MD_Metadata>
+									<gmd:contact xlink:type="simple">
+										<gmd:CI_ResponsibleParty>
+											<gmd:role/>
+										</gmd:CI_ResponsibleParty>
+									</gmd:contact>
+									<gmd:dateStamp>
+										<gco:Date xsi:nil="true"/>
+									</gmd:dateStamp>
+									<gmd:identificationInfo xlink:type="simple"/>
+								</gmd:MD_Metadata>
+							</om:metadata>
+							<om:phenomenonTime xlink:type="simple"/>
+							<om:resultTime xlink:type="simple"/>
+							<om:procedure xlink:type="simple">
+								<wmdr:Process>
+									<gml:boundedBy xsi:nil="true"/>
+									<wmdr:deployment xlink:type="simple">
+										<wmdr:Deployment gml:id="id_ac247c7d-e8a3-4d08-8b34-00eda9734865">
+											<gml:boundedBy xsi:nil="true"/>
+											<wmdr:deployedEquipment xlink:type="simple">
+												<wmdr:Equipment>
+													<gml:identifier codeSpace="http://codes.wmo.int/wmdr/ObservedVariableAtmosphere/12005"/>
+													<gml:boundedBy xsi:nil="true"/>
+													<wmdr:responsibleParty>
+														<wmdr:ResponsibleParty>
+															<wmdr:responsibleParty>
+																<gmd:CI_ResponsibleParty>
+																	<gmd:role/>
+																</gmd:CI_ResponsibleParty>
+															</wmdr:responsibleParty>
+														</wmdr:ResponsibleParty>
+													</wmdr:responsibleParty>
+													<wmdr:geospatialLocation>
+														<wmdr:GeospatialLocation>
+															<wmdr:geoLocation xlink:type="simple">
+																<gml:Point>
+																	<gml:pos>-6.1166666667 106.65</gml:pos>
+																</gml:Point>
+															</wmdr:geoLocation>
+															<wmdr:validPeriod xlink:type="simple">
+																<gml:TimePeriod gml:id="id_b074e825-ebda-7937-e053-148ef98d6de4">
+																	<gml:beginPosition/>
+																	<gml:endPosition/>
+																</gml:TimePeriod>
+															</wmdr:validPeriod>
+														</wmdr:GeospatialLocation>
+													</wmdr:geospatialLocation>
+													<wmdr:manufacturer>(unknown)</wmdr:manufacturer>
+													<wmdr:model>unknown</wmdr:model>
+													<wmdr:observingMethod xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/ObservingMethodAtmosphere/65"/>
+													<wmdr:equipmentLog xlink:type="simple">
+														<wmdr:EquipmentLog>
+															<gml:boundedBy xsi:nil="true"/>
+															<wmdr:equipment xlink:type="simple"/>
+														</wmdr:EquipmentLog>
+													</wmdr:equipmentLog>
+												</wmdr:Equipment>
+											</wmdr:deployedEquipment>
+											<wmdr:dataGeneration xlink:type="simple">
+												<wmdr:DataGeneration gml:id="id_9e09fc90-d711-4728-bb3d-5cc2d1f8f2ed">
+													<gml:boundedBy xsi:nil="true"/>
+													<wmdr:validPeriod xlink:type="simple">
+														<gml:TimePeriod>
+															<gml:beginPosition>2016-04-29T00:00:00Z</gml:beginPosition>
+															<gml:endPosition/>
+														</gml:TimePeriod>
+													</wmdr:validPeriod>
+													<wmdr:schedule>
+														<wmdr:Schedule>
+															<wmdr:startMonth>1</wmdr:startMonth>
+															<wmdr:endMonth>12</wmdr:endMonth>
+															<wmdr:startWeekday>1</wmdr:startWeekday>
+															<wmdr:endWeekday>7</wmdr:endWeekday>
+															<wmdr:startHour>0</wmdr:startHour>
+															<wmdr:endHour>23</wmdr:endHour>
+															<wmdr:startMinute>0</wmdr:startMinute>
+															<wmdr:endMinute>59</wmdr:endMinute>
+															<wmdr:diurnalBaseTime>00:00:00Z</wmdr:diurnalBaseTime>
+														</wmdr:Schedule>
+													</wmdr:schedule>
+													<wmdr:sampling>
+														<wmdr:Sampling/>
+													</wmdr:sampling>
+													<wmdr:reporting>
+														<wmdr:Reporting>
+															<wmdr:internationalExchange>true</wmdr:internationalExchange>
+															<wmdr:uom xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/unit/kt"/>
+															<wmdr:temporalReportingInterval>PT3H</wmdr:temporalReportingInterval>
+															<wmdr:timeStampMeaning xlink:type="simple"/>
+															<wmdr:dataPolicy>
+																<wmdr:DataPolicy>
+																	<wmdr:dataPolicy xlink:type="simple"/>
+																	<wmdr:attribution>
+																		<wmdr:Attribution>
+																			<wmdr:originator>
+																				<gmd:CI_ResponsibleParty>
+																					<gmd:role/>
+																				</gmd:CI_ResponsibleParty>
+																			</wmdr:originator>
+																		</wmdr:Attribution>
+																	</wmdr:attribution>
+																</wmdr:DataPolicy>
+															</wmdr:dataPolicy>
+															<wmdr:referenceTimeSource xlink:type="simple"/>
+															<wmdr:levelOfData xlink:type="simple"/>
+															<wmdr:dataFormat xlink:type="simple"/>
+															<wmdr:timeliness>PT10M</wmdr:timeliness>
+														</wmdr:Reporting>
+													</wmdr:reporting>
+												</wmdr:DataGeneration>
+											</wmdr:dataGeneration>
+											<wmdr:validPeriod xlink:type="simple">
+												<gml:TimePeriod>
+													<gml:beginPosition>2016-04-29T00:00:00Z</gml:beginPosition>
+													<gml:endPosition/>
+												</gml:TimePeriod>
+											</wmdr:validPeriod>
+											<wmdr:heightAboveLocalReferenceSurface uom="m">10.0</wmdr:heightAboveLocalReferenceSurface>
+											<wmdr:localReferenceSurface xlink:type="simple"/>
+											<wmdr:applicationArea xlink:type="simple"/>
+											<wmdr:sourceOfObservation xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/SourceOfObservation/automaticReading"/>
+											<wmdr:exposure xlink:type="simple"/>
+											<wmdr:representativeness xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/Representativeness/toposcale"/>
+										</wmdr:Deployment>
+									</wmdr:deployment>
+								</wmdr:Process>
+							</om:procedure>
+							<om:observedProperty xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/ObservedVariableAtmosphere/12005"/>
+							<om:featureOfInterest xsi:nil="true"/>
+							<om:result xlink:type="simple">
+								<wmdr:ResultSet>
+									<wmdr:distributionInfo>
+										<gmd:MD_Distribution>
+											<gmd:distributor xlink:type="simple">
+												<gmd:MD_Distributor>
+													<gmd:distributorContact xlink:type="simple">
+														<gmd:CI_ResponsibleParty>
+															<gmd:role/>
+														</gmd:CI_ResponsibleParty>
+													</gmd:distributorContact>
+												</gmd:MD_Distributor>
+											</gmd:distributor>
+										</gmd:MD_Distribution>
+									</wmdr:distributionInfo>
+								</wmdr:ResultSet>
+							</om:result>
+						</om:OM_Observation>
+					</wmdr:observation>
+				</wmdr:ObservingCapability>
+			</wmdr:observation>
+			<wmdr:observation xlink:type="simple">
+				<wmdr:ObservingCapability>
+					<gml:boundedBy xsi:nil="true"/>
+					<wmdr:facility xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/0-20000-0-96749"/>
+					<wmdr:programAffiliation xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/ProgramAffiliation/RBSNst"/>
+					<wmdr:programAffiliation xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/ProgramAffiliation/GBON"/>
+					<wmdr:programAffiliation xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/ProgramAffiliation/RBON"/>
+					<wmdr:observation xlink:type="simple">
+						<om:OM_Observation>
+							<gml:boundedBy xsi:nil="true"/>
+							<om:type xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/Geometry/point"/>
+							<om:metadata xlink:type="simple">
+								<gmd:MD_Metadata>
+									<gmd:contact xlink:type="simple">
+										<gmd:CI_ResponsibleParty>
+											<gmd:role/>
+										</gmd:CI_ResponsibleParty>
+									</gmd:contact>
+									<gmd:dateStamp>
+										<gco:Date xsi:nil="true"/>
+									</gmd:dateStamp>
+									<gmd:identificationInfo xlink:type="simple"/>
+								</gmd:MD_Metadata>
+							</om:metadata>
+							<om:phenomenonTime xlink:type="simple"/>
+							<om:resultTime xlink:type="simple"/>
+							<om:procedure xlink:type="simple">
+								<wmdr:Process>
+									<gml:boundedBy xsi:nil="true"/>
+									<wmdr:deployment xlink:type="simple">
+										<wmdr:Deployment gml:id="cca8c9b3-303c-23ea-e053-148ef98d1a71">
+											<gml:boundedBy xsi:nil="true"/>
+											<wmdr:deployedEquipment xlink:type="simple">
+												<wmdr:Equipment>
+													<gml:identifier codeSpace="http://codes.wmo.int/wmdr/ObservedVariableAtmosphere/12006"/>
+													<gml:boundedBy xsi:nil="true"/>
+													<wmdr:responsibleParty>
+														<wmdr:ResponsibleParty>
+															<wmdr:responsibleParty>
+																<gmd:CI_ResponsibleParty>
+																	<gmd:role/>
+																</gmd:CI_ResponsibleParty>
+															</wmdr:responsibleParty>
+														</wmdr:ResponsibleParty>
+													</wmdr:responsibleParty>
+													<wmdr:geospatialLocation>
+														<wmdr:GeospatialLocation>
+															<wmdr:geoLocation xlink:type="simple">
+																<gml:Point>
+																	<gml:pos>-6.1166666667 106.65</gml:pos>
+																</gml:Point>
+															</wmdr:geoLocation>
+															<wmdr:validPeriod xlink:type="simple">
+																<gml:TimePeriod gml:id="shared2_id_b074e825-ebda-7937-e053-148ef98d6de4">
+																	<gml:beginPosition/>
+																	<gml:endPosition/>
+																</gml:TimePeriod>
+															</wmdr:validPeriod>
+														</wmdr:GeospatialLocation>
+													</wmdr:geospatialLocation>
+													<wmdr:manufacturer>(unknown)</wmdr:manufacturer>
+													<wmdr:model>unknown</wmdr:model>
+													<wmdr:observingMethod xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/ObservingMethodAtmosphere/65"/>
+													<wmdr:equipmentLog xlink:type="simple">
+														<wmdr:EquipmentLog>
+															<gml:boundedBy xsi:nil="true"/>
+															<wmdr:equipment xlink:type="simple"/>
+														</wmdr:EquipmentLog>
+													</wmdr:equipmentLog>
+												</wmdr:Equipment>
+											</wmdr:deployedEquipment>
+											<wmdr:dataGeneration xlink:type="simple">
+												<wmdr:DataGeneration gml:id="cca8c9b3-303d-23ea-e053-148ef98d1a71">
+													<gml:boundedBy xsi:nil="true"/>
+													<wmdr:validPeriod xlink:type="simple">
+														<gml:TimePeriod>
+															<gml:beginPosition>2016-04-29T00:00:00Z</gml:beginPosition>
+															<gml:endPosition/>
+														</gml:TimePeriod>
+													</wmdr:validPeriod>
+													<wmdr:schedule>
+														<wmdr:Schedule>
+															<wmdr:startMonth>1</wmdr:startMonth>
+															<wmdr:endMonth>12</wmdr:endMonth>
+															<wmdr:startWeekday>1</wmdr:startWeekday>
+															<wmdr:endWeekday>7</wmdr:endWeekday>
+															<wmdr:startHour>0</wmdr:startHour>
+															<wmdr:endHour>23</wmdr:endHour>
+															<wmdr:startMinute>0</wmdr:startMinute>
+															<wmdr:endMinute>59</wmdr:endMinute>
+															<wmdr:diurnalBaseTime>00:00:00Z</wmdr:diurnalBaseTime>
+														</wmdr:Schedule>
+													</wmdr:schedule>
+													<wmdr:sampling>
+														<wmdr:Sampling/>
+													</wmdr:sampling>
+													<wmdr:reporting>
+														<wmdr:Reporting>
+															<wmdr:internationalExchange>true</wmdr:internationalExchange>
+															<wmdr:uom xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/unit/kt"/>
+															<wmdr:temporalReportingInterval>PT3H</wmdr:temporalReportingInterval>
+															<wmdr:timeStampMeaning xlink:type="simple"/>
+															<wmdr:dataPolicy>
+																<wmdr:DataPolicy>
+																	<wmdr:dataPolicy xlink:type="simple"/>
+																	<wmdr:attribution>
+																		<wmdr:Attribution>
+																			<wmdr:originator>
+																				<gmd:CI_ResponsibleParty>
+																					<gmd:role/>
+																				</gmd:CI_ResponsibleParty>
+																			</wmdr:originator>
+																		</wmdr:Attribution>
+																	</wmdr:attribution>
+																</wmdr:DataPolicy>
+															</wmdr:dataPolicy>
+															<wmdr:referenceTimeSource xlink:type="simple"/>
+															<wmdr:levelOfData xlink:type="simple"/>
+															<wmdr:dataFormat xlink:type="simple"/>
+															<wmdr:timeliness>PT10M</wmdr:timeliness>
+														</wmdr:Reporting>
+													</wmdr:reporting>
+												</wmdr:DataGeneration>
+											</wmdr:dataGeneration>
+											<wmdr:validPeriod xlink:type="simple">
+												<gml:TimePeriod>
+													<gml:beginPosition>2016-04-29T00:00:00Z</gml:beginPosition>
+													<gml:endPosition/>
+												</gml:TimePeriod>
+											</wmdr:validPeriod>
+											<wmdr:heightAboveLocalReferenceSurface uom="m">10.0</wmdr:heightAboveLocalReferenceSurface>
+											<wmdr:localReferenceSurface xlink:type="simple"/>
+											<wmdr:applicationArea xlink:type="simple"/>
+											<wmdr:sourceOfObservation xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/SourceOfObservation/automaticReading"/>
+											<wmdr:exposure xlink:type="simple"/>
+											<wmdr:representativeness xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/Representativeness/toposcale"/>
+										</wmdr:Deployment>
+									</wmdr:deployment>
+								</wmdr:Process>
+							</om:procedure>
+							<om:observedProperty xlink:type="simple" xlink:href="http://codes.wmo.int/wmdr/ObservedVariableAtmosphere/12006"/>
+							<om:featureOfInterest xsi:nil="true"/>
+							<om:result xlink:type="simple">
+								<wmdr:ResultSet>
+									<wmdr:distributionInfo>
+										<gmd:MD_Distribution>
+											<gmd:distributor xlink:type="simple">
+												<gmd:MD_Distributor>
+													<gmd:distributorContact xlink:type="simple">
+														<gmd:CI_ResponsibleParty>
+															<gmd:role/>
+														</gmd:CI_ResponsibleParty>
+													</gmd:distributorContact>
+												</gmd:MD_Distributor>
+											</gmd:distributor>
+										</gmd:MD_Distribution>
+									</wmdr:distributionInfo>
+								</wmdr:ResultSet>
+							</om:result>
+						</om:OM_Observation>
+					</wmdr:observation>
+				</wmdr:ObservingCapability>
+			</wmdr:observation>
+		</wmdr:ObservingFacility>
+	</wmdr:facility>
+</wmdr:WIGOSMetadataRecord>

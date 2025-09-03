@@ -1,0 +1,31 @@
+name: 'ClimateZone List'
+description: |-
+
+  APIs for viewing clim_zone_types list
+endpoints:
+  -
+    httpMethods:
+      - GET
+    uri: api/lists/types/climate-zones
+    metadata:
+      title: 'Display a listing of the resource.'
+      description: ''
+      authenticated: false
+      custom: []
+    headers:
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters: []
+    queryParameters: []
+    bodyParameters: []
+    responses:
+      -
+        status: 200
+        content: '{"environment":{"application_name":"Sistem Metadata","laravel_version":"9.38.0","php_version":"8.1.11","composer_version":"2.4.3","environment":"local","debug_mode":"ENABLED","url":"localhost:${APP_PORT}","maintenance_mode":"OFF"},"cache":{"config":"CACHED","events":"NOT CACHED","routes":"CACHED","views":"NOT CACHED"},"drivers":{"broadcasting":"log","cache":"redis","database":"pgsql","logs":"stack \/ daily","mail":"smtp","octane":"swoole","queue":"redis","session":"redis"}}'
+        headers:
+          cache-control: 'no-cache, private'
+          content-type: application/json
+          vary: Origin
+          set-cookie: 'XSRF-TOKEN=eyJpdiI6IngrWDZ0a1lvYzZmYUcwQVlMWDhlZWc9PSIsInZhbHVlIjoiUWRaOEUvUkg0M3FuWE5keVU4b3d5VzlOUFg3aUs2V01Zd1FoUjk3amRORTZVUjFWajlhUUJHTHJKOHZDMVVwaFFYSUkzT1dWTFk2QW9aYkdoUkNlcEpNTkdhK3dYNkhia25sQ1NhOUdwY3k4QzI5WDN1MHRENDFLYis3ZzdoSy8iLCJtYWMiOiJlMmQ0MmQ3MGU0YjY4NGVjNTNkM2U4NTMzYTkxYmEyODVmMGFlZDYxZTMxZmE4OGRkMDE4N2Q2YjlkNTBjOThjIiwidGFnIjoiIn0%3D; expires=Wed, 02 Nov 2022 12:22:24 GMT; Max-Age=7200; path=/; domain=localhost; samesite=lax; sistem_metadata_session=eyJpdiI6ImpQVEZoakhxRjZFZWgyK1FrazZpSFE9PSIsInZhbHVlIjoiaXQ2cTl6V205QjVOdlhqS1pQUDlVdGxZcStxcGNBTzF3WDE4QnlPU2JyWFl1a3VscXgreTUvRjZoSXZheDgrd2lUdC9nNXRJa1BWUnA0ZzdUNHZXYU4remJySFhuZVFBMEVCQUNubFlzZXIzVGNwc2ttVW9IRkNxTVRBQUh0YUciLCJtYWMiOiJhOGM1MWJhYWUyOTIxZTI0YWUzN2MyNGVhOTJlNTJiMWRmYTcwMmJjZTM3NGI1ODAzYzM1ZDkzOTIxZjZmN2YwIiwidGFnIjoiIn0%3D; expires=Wed, 02 Nov 2022 12:22:24 GMT; Max-Age=7200; path=/; domain=localhost; httponly; samesite=lax'
+        description: null
+    responseFields: []

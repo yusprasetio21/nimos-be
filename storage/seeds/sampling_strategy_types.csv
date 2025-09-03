@@ -1,0 +1,6 @@
+notation,name.en,name.id,description.en,description.id
+continuous,Continuous,Kontinu,"Sampling is done continuously, but not necessarily at regular time intervals. Sampling is integrating, i.e., none of the medium escapes observations.","Pengambilan sampel dilakukan secara terus menerus, tetapi tidak harus pada interval waktu yang teratur. Pengambilan sampel terintegrasi, yaitu tidak ada media yang lolos dari pengamatan."
+discrete,Discrete,Diskrit,"Sampling is done at regular time intervals for certain sampling periods that are smaller than the time interval. Sampling is not integrating, i.e., parts of the medium escape observation. ","Pengambilan sampel dilakukan pada selang waktu yang teratur untuk periode pengambilan sampel tertentu yang lebih kecil dari selang waktu tersebut. Pengambilan sampel tidak terintegrasi, yaitu, bagian dari pengamatan pelepasan medium."
+event,Event,Peristiwa,Sampling is done at irregular time intervals.,Pengambilan sampel dilakukan pada interval waktu yang tidak teratur.
+inapplicable,inapplicable,tidak dapat diterapkan,None of the codes in the table are applicable in the context of this particular observation.,Tak satu pun dari kode dalam tabel yang berlaku dalam konteks pengamatan khusus ini.
+unknown,unknown,tidak diketahui,The sampling strategy is unknown.,Strategi pengambilan sampel tidak diketahui.

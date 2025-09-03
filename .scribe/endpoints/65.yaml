@@ -1,0 +1,31 @@
+name: 'SurfaceCoverClassification List'
+description: |-
+
+  APIs for viewing surface_cover_classifications list
+endpoints:
+  -
+    httpMethods:
+      - GET
+    uri: api/lists/types/surface-cover-classifications
+    metadata:
+      title: 'Display a listing of the resource.'
+      description: ''
+      authenticated: false
+      custom: []
+    headers:
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters: []
+    queryParameters: []
+    bodyParameters: []
+    responses:
+      -
+        status: 200
+        content: '{"environment":{"application_name":"Sistem Metadata","laravel_version":"9.38.0","php_version":"8.1.11","composer_version":"2.4.3","environment":"local","debug_mode":"ENABLED","url":"localhost:${APP_PORT}","maintenance_mode":"OFF"},"cache":{"config":"CACHED","events":"NOT CACHED","routes":"CACHED","views":"NOT CACHED"},"drivers":{"broadcasting":"log","cache":"redis","database":"pgsql","logs":"stack \/ daily","mail":"smtp","octane":"swoole","queue":"redis","session":"redis"}}'
+        headers:
+          cache-control: 'no-cache, private'
+          content-type: application/json
+          vary: Origin
+          set-cookie: 'XSRF-TOKEN=eyJpdiI6IkhSVENiejBiRUxoMnlFdnlEemNvYUE9PSIsInZhbHVlIjoiVXE1MXN6SjVzQXhKNHB4VGVGeDZpdG9xZE0yUXc3dzhkU1ZZREg2RzhzV0NBU2xlNG5iNkxZQnZOb05YNkpCWU1CbnBvelRGeGFuWGNIY2pBNXRMU3gyL2V0MjdyWFdLSmtVTm5DMW41QWFRejNIYno4UVpXTnJXc3FpYXVWVmMiLCJtYWMiOiJhYzIzZmE2NTEwNTBiOWQxZGY0ZjBlZWQ2OTk3NGYxNDhlYWYxMjJlNzUwYjdlYmFhYWY2MTFmYjBiOTA2NTg1IiwidGFnIjoiIn0%3D; expires=Wed, 02 Nov 2022 12:25:50 GMT; Max-Age=7200; path=/; domain=localhost; samesite=lax; sistem_metadata_session=eyJpdiI6InI5YUR3RTNiNEZTVWcxWEtrME9oSVE9PSIsInZhbHVlIjoiUEkxc3czZktONUxVdFZJdzlxR0pZdDN5ZkJVR3cwbk9SSFBkYW5lK2E2WUlydngzL3QwRUEwenFNOHlVR0FOUm1iVTF0U211Tk4vRXBBcEVCeGtkdW95MFptNUs5TDFhYStOMHY5Rk9zckIwczhZbnhhNTUrT3BWcHY1M3Mwak0iLCJtYWMiOiIzNjhhNGE1NDU5OWNiNWFmMTNhNzk4NTRmNGIxNDQ4MjE3MTZkODVmNGI3NTJmMzBlZDgxNGNmNzNiZDU2NDhlIiwidGFnIjoiIn0%3D; expires=Wed, 02 Nov 2022 12:25:50 GMT; Max-Age=7200; path=/; domain=localhost; httponly; samesite=lax'
+        description: null
+    responseFields: []

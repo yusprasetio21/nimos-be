@@ -1,0 +1,6 @@
+notation,name.en,name.id,description.en,description.id
+unknown,no changes (calibration unknown),tidak ada perubahan (kalibrasi tidak diketahui),Instrument visited but calibration could not be carried out,Instrumen dikunjungi tetapi kalibrasi tidak dapat dilakukan
+inCalibration,no changes (in calibration),tidak ada perubahan (dikalibrasi),Instrument verified and found to be in calibration; no changes to calibration function,Instrumen diverifikasi dan ditemukan dalam kalibrasi; tidak ada perubahan pada fungsi kalibrasi
+outOfCalibration,no changes (out of calibration),tidak ada perubahan (tidak dikalibrasi),Instrument checked and found to be out of calibration; no changes to calibration function,Instrumen diperiksa dan ditemukan tidak dikalibrasi; tidak ada perubahan pada fungsi kalibrasi
+recalibrated,recalibrated (in calibration),dikalibrasi ulang,Instrument checked and found to be out of calibration; instrument recalibrated (calibration function changed),Instrumen diperiksa dan ditemukan tidak kalibrasi; instrumen dikalibrasi ulang (fungsi kalibrasi diubah)
+inapplicable,inapplicable,tidak dapat diterapkan ,None of the codes in the table are applicable in the context of this particular observation,Tidak satu pun dari daftar ini yang berlaku dalam konteks pengamatan khusus ini

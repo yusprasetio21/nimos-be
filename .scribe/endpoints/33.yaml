@@ -1,0 +1,31 @@
+name: 'Manufacturer List'
+description: |-
+
+  APIs for viewing manufacturers list
+endpoints:
+  -
+    httpMethods:
+      - GET
+    uri: api/lists/types/manufacturers
+    metadata:
+      title: 'Display a listing of the resource.'
+      description: ''
+      authenticated: false
+      custom: []
+    headers:
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters: []
+    queryParameters: []
+    bodyParameters: []
+    responses:
+      -
+        status: 200
+        content: '{"environment":{"application_name":"Sistem Metadata","laravel_version":"9.38.0","php_version":"8.1.11","composer_version":"2.4.3","environment":"local","debug_mode":"ENABLED","url":"localhost:${APP_PORT}","maintenance_mode":"OFF"},"cache":{"config":"CACHED","events":"NOT CACHED","routes":"CACHED","views":"NOT CACHED"},"drivers":{"broadcasting":"log","cache":"redis","database":"pgsql","logs":"stack \/ daily","mail":"smtp","octane":"swoole","queue":"redis","session":"redis"}}'
+        headers:
+          cache-control: 'no-cache, private'
+          content-type: application/json
+          vary: Origin
+          set-cookie: 'XSRF-TOKEN=eyJpdiI6Ijh4dTV0azRub21RSWdhbWlERGhBT1E9PSIsInZhbHVlIjoiZFpPeU5pZERXNGU3Z2Nkd0RrWHJOazVzYnkwU3Q1ODlSME5nWFdENXN4N3lKSWFnNVhOa3NBUXhnMG1QbGZKM0c3WWxxRVFOM2NObjlCOTM0T0RTT0pSZVgzcTlZUWlENXVzYlVQRGwwcGlHK3ZpZURwMVJUdEhuYjhENW5aUjUiLCJtYWMiOiJmN2EzNDk1YTU0Y2YxODg3YTA2MDhjZjg5ZTg4M2RkYTUzZjM2YmNjN2EwYTA3YjkxYTE5MTEwZWNjYjA5ODQ4IiwidGFnIjoiIn0%3D; expires=Wed, 02 Nov 2022 12:24:06 GMT; Max-Age=7200; path=/; domain=localhost; samesite=lax; sistem_metadata_session=eyJpdiI6InRER2RzT1ROMnR3cGgzaFM4blRXOXc9PSIsInZhbHVlIjoicmtEOWErTmNackpod3dUT2gwaFRibHB6K3VWN29HZ1NYc3dqT2phdVVMK0hQZGpKQ1B4RHRQeW04Y1pPN1JRd3ZZQ2p4OHptWjRKNUhFWVJoREJEaVAyNWNweGNHNmI2QkNiSkZDQVlmTk0vMkxadTZ6ekR0YU5qRmcvOU0rZFMiLCJtYWMiOiJiMDFhZWNkNTgzYzY4MTY3Y2JhMmRjMDFiMzg3NzFkM2JjY2I3MTJkM2E1MDFmMjBjNTQxZmU4NTA5ZDMwNWRiIiwidGFnIjoiIn0%3D; expires=Wed, 02 Nov 2022 12:24:06 GMT; Max-Age=7200; path=/; domain=localhost; httponly; samesite=lax'
+        description: null
+    responseFields: []

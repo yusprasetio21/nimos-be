@@ -1,0 +1,31 @@
+name: 'TopographicContext List'
+description: |-
+
+  APIs for viewing topographic_contexts list
+endpoints:
+  -
+    httpMethods:
+      - GET
+    uri: api/lists/types/topographic-contexts
+    metadata:
+      title: 'Display a listing of the resource.'
+      description: ''
+      authenticated: false
+      custom: []
+    headers:
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters: []
+    queryParameters: []
+    bodyParameters: []
+    responses:
+      -
+        status: 200
+        content: '{"environment":{"application_name":"Sistem Metadata","laravel_version":"9.38.0","php_version":"8.1.11","composer_version":"2.4.3","environment":"local","debug_mode":"ENABLED","url":"localhost:${APP_PORT}","maintenance_mode":"OFF"},"cache":{"config":"CACHED","events":"NOT CACHED","routes":"CACHED","views":"NOT CACHED"},"drivers":{"broadcasting":"log","cache":"redis","database":"pgsql","logs":"stack \/ daily","mail":"smtp","octane":"swoole","queue":"redis","session":"redis"}}'
+        headers:
+          cache-control: 'no-cache, private'
+          content-type: application/json
+          vary: Origin
+          set-cookie: 'XSRF-TOKEN=eyJpdiI6ImZTZTU3T1hhWHp6OVVjeGNYcVRHTHc9PSIsInZhbHVlIjoiMExDSFYvcXV4T2ZLa1dpa1FRWHBKY2N2TDIzTm82REROR016dkpWQWNtTy9FR3ZEUUM5TEFIamh2NmhrTzZJWStjdEl1SGtOeUtDRklPNUF6bEN0VG9haksyM21uK0UyZWoyMThFbVNhMUE3WXlPaW1TT3N1UGI3Y0l0WWcxeW0iLCJtYWMiOiIzYWQxZDg1OGFlOGNhN2M5ODAyOWZjYTJiM2U1NzYyOWY5MDY2OWExNDE2MDZiYmQyMDRjYmM1MzEwNDZmMjdhIiwidGFnIjoiIn0%3D; expires=Wed, 02 Nov 2022 12:26:30 GMT; Max-Age=7200; path=/; domain=localhost; samesite=lax; sistem_metadata_session=eyJpdiI6ImorQ3BSdzdHRUR1RHpPdDV2L1o5Rmc9PSIsInZhbHVlIjoicUF3aTloWDA3Y004WjQreVJ2c09rbk1MNkgzcWlhcGdVbUlnQldPMTltWTZtWHNmVGNVeTE3YUQ5NTZ6L0tEa3RjTEhqaFhxdDBzVVhPNzRHSDA4OXEwdUhsc2pDNmN4dmlpa3B6cHpLQnRDNWY2aTBweGhvV1pXUDF4clU3L3YiLCJtYWMiOiI1YTMzZjJiZGU5NmFhYWM2ZjFkOTNiZjY5NDA3NTdkNjhhMWM2YzYyMzFkOWQ5NWU5Nzg2MTIzNTg5NjRjYjM5IiwidGFnIjoiIn0%3D; expires=Wed, 02 Nov 2022 12:26:30 GMT; Max-Age=7200; path=/; domain=localhost; httponly; samesite=lax'
+        description: null
+    responseFields: []

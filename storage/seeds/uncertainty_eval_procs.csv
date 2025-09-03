@@ -1,0 +1,5 @@
+notation,name.en,name.id,description.en,description.id
+gum,GUM,GUM,Guide for the Expression of Uncertainty in Measurement (JCGM 100:2008),Panduan untuk Ekspresi Ketidakpastian dalam Pengukuran (JCGM 100:2008)
+other,other,lainnya,Uncertainty estimates derived by other means,Estimasi ketidakpastian diperoleh dengan cara lain
+inapplicable,inapplicable,tidak dapat diterapkan,Inapplicable,Tidak dapat diterapkan
+unknown,unknown,tidak diketahui,Procedure used to estimate uncertainty is unknown.,Prosedur yang digunakan untuk memperkirakan ketidakpastian tidak diketahui.

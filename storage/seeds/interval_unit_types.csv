@@ -1,0 +1,8 @@
+value,description.en,description.id
+s,(second),(detik)
+min,(minute),(menit)
+h,(hour),(jam)
+d,(day),(hari)
+week,,
+mon,(month),(bulan)
+a,(year),(tahun)

@@ -1,0 +1,6 @@
+notation,name.en,name.id,description.en,description.id
+humanObservation,Human observation,Pengamatan langsung,"Human, non-instrumented observation","Manusia, pengamatan tanpa menggunakan alat"
+automaticReading,Instrumental automatic reading,Pembacaan alat otomatis,Automatically produced measurement result,Hasil pengukuran yang dihasilkan secara otomatis
+manualReading,Instrumental manual reading,Pembacaan alat manual,"Manual reading of instrument, both analog and digital outputs","Pembacaan instrumen secara manual, baik peralatan analog maupun digital"
+unknown,unknown,tidak diketahui,Procedure used to obtain result is unknown,Prosedur pengamatan tidak diketahui
+inapplicable,inapplicable,tidak dapat diterapkan,None of the codes in the table are applicable in the context of this particular observation,Prosedur pengamatan tidak terdapat dalam pilihan

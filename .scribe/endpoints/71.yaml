@@ -1,0 +1,31 @@
+name: 'Topography List'
+description: |-
+
+  APIs for viewing clim_zone_types list
+endpoints:
+  -
+    httpMethods:
+      - GET
+    uri: api/lists/types/topographies
+    metadata:
+      title: 'Display a listing of the resource.'
+      description: ''
+      authenticated: false
+      custom: []
+    headers:
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters: []
+    queryParameters: []
+    bodyParameters: []
+    responses:
+      -
+        status: 200
+        content: '{"environment":{"application_name":"Sistem Metadata","laravel_version":"9.38.0","php_version":"8.1.11","composer_version":"2.4.3","environment":"local","debug_mode":"ENABLED","url":"localhost:${APP_PORT}","maintenance_mode":"OFF"},"cache":{"config":"CACHED","events":"NOT CACHED","routes":"CACHED","views":"NOT CACHED"},"drivers":{"broadcasting":"log","cache":"redis","database":"pgsql","logs":"stack \/ daily","mail":"smtp","octane":"swoole","queue":"redis","session":"redis"}}'
+        headers:
+          cache-control: 'no-cache, private'
+          content-type: application/json
+          vary: Origin
+          set-cookie: 'XSRF-TOKEN=eyJpdiI6Ii9la3ljSXk2Y1FJZFlyMFRtaGtuYkE9PSIsInZhbHVlIjoiT1c0UnhxTG9sblZLV0ZvaHYzY05tV1F1WGN4c3FOL21QQnZRQnMyNURLdkhRSTNETy9WeHAvQ2l0bkRXREM0ZCtsMi83YkJEaE1GcDNUZXY1UHVOdHA3VkdrRzRQVmlETDdlZm0yRVdRYk45cGJ1bStrMHVGVDdVL1hmUSswVWEiLCJtYWMiOiJlYTI5YjRlODMzY2I0MzIxOGQ1NWU0MTgzNDg4OTBiMjNiODc2MzY2NjZkZTE1NTdmOTllMDZiNjk1ZTlkOTFmIiwidGFnIjoiIn0%3D; expires=Wed, 02 Nov 2022 12:26:38 GMT; Max-Age=7200; path=/; domain=localhost; samesite=lax; sistem_metadata_session=eyJpdiI6ImM4emZBem1DdXh6RXVRS0FuMmJxZFE9PSIsInZhbHVlIjoidWtmMmZmcTI3eU9kYnRjWDkxNjRvNGVvaEF4eHhBMUR5OVFoMUcwOW1IUmljd3hkeldWd0hLK210ZU56eDZoQ2dxR0htd1V0dVI4MDV5T3RSeVV6SHI0WVZQMG0xc1BpZ0lGTlVyWldhaVRNdmJINWdUTi9rTjAvTkZjK09MUVYiLCJtYWMiOiIwOTk4ZjlmYWY1MzI4ZDg5Y2NjODU2MzRmNzM4ZDViZTk2YTI4YWUxOTA1NzhjZjVjNWIxNmViOGY1OTRhNzlhIiwidGFnIjoiIn0%3D; expires=Wed, 02 Nov 2022 12:26:38 GMT; Max-Age=7200; path=/; domain=localhost; httponly; samesite=lax'
+        description: null
+    responseFields: []

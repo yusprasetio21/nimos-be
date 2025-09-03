@@ -1,0 +1,191 @@
+name: 'Coordinate Management'
+description: |-
+
+  APIs for managing coordinates
+endpoints:
+  -
+    httpMethods:
+      - GET
+    uri: api/coordinates
+    metadata:
+      title: 'Display a listing of the resource.'
+      description: ''
+      authenticated: true
+      custom: []
+    headers:
+      Authorization: 'Bearer {YOUR_AUTH_KEY}'
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters: []
+    queryParameters: []
+    bodyParameters: []
+    responses:
+      -
+        status: 200
+        content: '{"environment":{"application_name":"Sistem Metadata","laravel_version":"9.38.0","php_version":"8.1.11","composer_version":"2.4.3","environment":"local","debug_mode":"ENABLED","url":"localhost:${APP_PORT}","maintenance_mode":"OFF"},"cache":{"config":"CACHED","events":"NOT CACHED","routes":"CACHED","views":"NOT CACHED"},"drivers":{"broadcasting":"log","cache":"redis","database":"pgsql","logs":"stack \/ daily","mail":"smtp","octane":"swoole","queue":"redis","session":"redis"}}'
+        headers:
+          cache-control: 'no-cache, private'
+          content-type: application/json
+          vary: Origin
+          set-cookie: 'XSRF-TOKEN=eyJpdiI6InJJSElyaW43YkVCeUhXOG56VU5BU3c9PSIsInZhbHVlIjoiem9vcGxoSDE1QUx2VGJRS3NRYVlCb2dGWkxUREw5NGR1WnFIUEFPc2xmOWdxaGxQZ3VhcnhxVDI2Q2hkbEpjcWhjbFI2Y3FuRllZUVNqOGZJYWYvTk41ckF1QTI3QUMvYkkwMmlVaW1PdzJSMDBEVVJRVU96SEZOUkViOWdhU00iLCJtYWMiOiIxYjc0Y2NiODA5ODZhNDc0YzJlMTZiM2E1YzI2MDc0MjNkM2RkNTJlODM4ZDE3OGEwZWM5ZDZhOWZiYWIxMjI1IiwidGFnIjoiIn0%3D; expires=Wed, 02 Nov 2022 12:20:55 GMT; Max-Age=7200; path=/; domain=localhost; samesite=lax; sistem_metadata_session=eyJpdiI6ImJHYlQ4OS9Md1lOUXdmclZZNnZraHc9PSIsInZhbHVlIjoiWXpKYXc1cXpob0Z2U1BPdElLSjZUTk9lTVBOQmhaMEsxa3hsZ3ZZUFFpQWY3WGZwdFZtamxPaU1qYThiOTZ0YW05eDBlVi9XT0xIN1VqMTE4blpmWWlYOXRYY0FyZVNsSUJtRXREWUVrUnpsQTJQbnorelg5Y1pKMmtFZUhFNmsiLCJtYWMiOiJkY2I4YWZhMmFhODUyZTk1OTVlOWU3ZjQ4OTlhYmU0ZDA2Y2NhMmRiYmM3MWZhZWYzZDUyNTIwMThiMzVmNjZhIiwidGFnIjoiIn0%3D; expires=Wed, 02 Nov 2022 12:20:55 GMT; Max-Age=7200; path=/; domain=localhost; httponly; samesite=lax'
+        description: null
+    responseFields: []
+  -
+    httpMethods:
+      - POST
+    uri: api/coordinates
+    metadata:
+      title: 'Store a newly created resource in storage.'
+      description: ''
+      authenticated: true
+      custom: []
+    headers:
+      Authorization: 'Bearer {YOUR_AUTH_KEY}'
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters: []
+    queryParameters: []
+    bodyParameters:
+      geo_location:
+        name: geo_location
+        description: 'The value format is invalid.'
+        required: true
+        example: 8.79)
+        type: string
+        custom: []
+      elevation:
+        name: elevation
+        description: 'Must be between 0 and 9999.99.'
+        required: true
+        example: 4905
+        type: number
+        custom: []
+      geopositioning_method_id:
+        name: geopositioning_method_id
+        description: ''
+        required: true
+        example: a
+        type: string
+        custom: []
+      from:
+        name: from
+        description: ''
+        required: false
+        example: null
+        type: string
+        custom: []
+    responses: []
+    responseFields: []
+  -
+    httpMethods:
+      - GET
+    uri: 'api/coordinates/{id}'
+    metadata:
+      title: 'Display the specified resource.'
+      description: ''
+      authenticated: true
+      custom: []
+    headers:
+      Authorization: 'Bearer {YOUR_AUTH_KEY}'
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters:
+      id:
+        name: id
+        description: 'The ID of the coordinate.'
+        required: true
+        example: 1
+        type: integer
+        custom: []
+    queryParameters: []
+    bodyParameters: []
+    responses:
+      -
+        status: 200
+        content: '{"environment":{"application_name":"Sistem Metadata","laravel_version":"9.38.0","php_version":"8.1.11","composer_version":"2.4.3","environment":"local","debug_mode":"ENABLED","url":"localhost:${APP_PORT}","maintenance_mode":"OFF"},"cache":{"config":"CACHED","events":"NOT CACHED","routes":"CACHED","views":"NOT CACHED"},"drivers":{"broadcasting":"log","cache":"redis","database":"pgsql","logs":"stack \/ daily","mail":"smtp","octane":"swoole","queue":"redis","session":"redis"}}'
+        headers:
+          cache-control: 'no-cache, private'
+          content-type: application/json
+          vary: Origin
+          set-cookie: 'XSRF-TOKEN=eyJpdiI6Im54V0R1VjZjT1VZM2ZCVFIzSnN2WlE9PSIsInZhbHVlIjoiNG80dHpoV2NpN1BqaVlHeFRiUHcrcnNoQ3BuaEhqZ2xRcmZWRmpMOEdOT05pYmdxYVlqbUVLNmJFM2RReTkveGJRdUU0NzIxRTRKSGE3Z2NmYnZQWHV3UG1teEU1clh2d3I4eExLU2s5STRWMmN3emdxTVlORGlZK2FZcDNYbEIiLCJtYWMiOiIwM2Y4NjQ1MDE3NDQwMjI1OTU5YWRlMDYyYjI3M2JkYzc0MDY4NGIxYzg4YzVmOWY1OGRkYmM3NjMxOGI5NDg1IiwidGFnIjoiIn0%3D; expires=Wed, 02 Nov 2022 12:20:57 GMT; Max-Age=7200; path=/; domain=localhost; samesite=lax; sistem_metadata_session=eyJpdiI6IkJoV2hXTllIVys1dWZTMEgzeXlBb3c9PSIsInZhbHVlIjoiZllYalRsRnIxblpJY2swZWNTaGtoWXNGTlYzMFc4M1NEamFmNFZpeWxZUGtVcFh1RjdQNEhYSmhwUjFyUHJPdFQ4YVNYSTV0ZDZMQ2l0THZ6Q09tR08yU3NJUTNzZHU3bGRWTU4rTVZLRjBLRmVKMm1VOFRSVjhoZ2huRGZQODkiLCJtYWMiOiIxYTc4ZGFjM2Y3NWVkMzlhZDIxZTI2OTM3N2Q0ZDlkNWIyNjEzZTNjMTc0YmVmMjIwMDI3YjVlOTU2NzlhYjhmIiwidGFnIjoiIn0%3D; expires=Wed, 02 Nov 2022 12:20:57 GMT; Max-Age=7200; path=/; domain=localhost; httponly; samesite=lax'
+        description: null
+    responseFields: []
+  -
+    httpMethods:
+      - PUT
+      - PATCH
+    uri: 'api/coordinates/{id}'
+    metadata:
+      title: 'Update the specified resource in storage.'
+      description: ''
+      authenticated: true
+      custom: []
+    headers:
+      Authorization: 'Bearer {YOUR_AUTH_KEY}'
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters:
+      id:
+        name: id
+        description: 'The ID of the coordinate.'
+        required: true
+        example: 1
+        type: integer
+        custom: []
+    queryParameters: []
+    bodyParameters:
+      geo_location:
+        name: geo_location
+        description: 'The value format is invalid.'
+        required: false
+        example: 4.452)
+        type: string
+        custom: []
+      elevation:
+        name: elevation
+        description: 'Must be between 0 and 9999.99.'
+        required: false
+        example: 3597
+        type: number
+        custom: []
+      geopositioning_method_id:
+        name: geopositioning_method_id
+        description: ''
+        required: false
+        example: null
+        type: string
+        custom: []
+      from:
+        name: from
+        description: ''
+        required: false
+        example: null
+        type: string
+        custom: []
+    responses: []
+    responseFields: []
+  -
+    httpMethods:
+      - DELETE
+    uri: 'api/coordinates/{id}'
+    metadata:
+      title: 'Remove the specified resource from storage.'
+      description: ''
+      authenticated: true
+      custom: []
+    headers:
+      Authorization: 'Bearer {YOUR_AUTH_KEY}'
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters:
+      id:
+        name: id
+        description: 'The ID of the coordinate.'
+        required: true
+        example: 1
+        type: integer
+        custom: []
+    queryParameters: []
+    bodyParameters: []
+    responses: []
+    responseFields: []

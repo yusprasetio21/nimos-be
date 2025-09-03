@@ -1,0 +1,31 @@
+name: 'RelativeElevation List'
+description: |-
+
+  APIs for viewing clim_zone_types list
+endpoints:
+  -
+    httpMethods:
+      - GET
+    uri: api/lists/types/relative-elevations
+    metadata:
+      title: 'Display a listing of the resource.'
+      description: ''
+      authenticated: false
+      custom: []
+    headers:
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters: []
+    queryParameters: []
+    bodyParameters: []
+    responses:
+      -
+        status: 200
+        content: '{"environment":{"application_name":"Sistem Metadata","laravel_version":"9.38.0","php_version":"8.1.11","composer_version":"2.4.3","environment":"local","debug_mode":"ENABLED","url":"localhost:${APP_PORT}","maintenance_mode":"OFF"},"cache":{"config":"CACHED","events":"NOT CACHED","routes":"CACHED","views":"NOT CACHED"},"drivers":{"broadcasting":"log","cache":"redis","database":"pgsql","logs":"stack \/ daily","mail":"smtp","octane":"swoole","queue":"redis","session":"redis"}}'
+        headers:
+          cache-control: 'no-cache, private'
+          content-type: application/json
+          vary: Origin
+          set-cookie: 'XSRF-TOKEN=eyJpdiI6Im1vSk1jT2ZtVHladjNZdmVZQ0d0RUE9PSIsInZhbHVlIjoiejlPWHNTMU5SZktPMGpDZ3pUbVh6VWhYY0JOWTFRS3F4NyswcEJlNDNBMXR1V2toa1NMampJVnVpZFhpVlI0Q0xUYXlrNVlEbmg4NXB3K2JDSGpTenZvUGdXbEtBYXR4OTlEMVg5V2VSVWZ1cG91ZkxORDFwTnlmaEsrRjJubUIiLCJtYWMiOiJmYzVjYjVkOTk5MzZjY2IwMmI5OGE2ZmE5Mzk2NTA3YjAwOTA3NGZmMGU2MThmODFjNWI2MzdiYjk1MjYwZDQ5IiwidGFnIjoiIn0%3D; expires=Wed, 02 Nov 2022 12:24:53 GMT; Max-Age=7200; path=/; domain=localhost; samesite=lax; sistem_metadata_session=eyJpdiI6Imkvdk9OY1JOQWU1M2w2VFBxZFcyNGc9PSIsInZhbHVlIjoiRmpMWWZieUdhd0szQ3ZmRkFDdVBtVmpRZDlHQzI1WjRUcHNjeXhxN3lsNjJVVll6MXc0dEF6VTliaEJ2M3dqTTRobFc2WW5QeWxUNlBDeC9CbmdLanMxcFpaMm9HdENrK2QzWXVXTmYwZ0h2aVplcTRHaEJFeFhsV0tpTVZFdHQiLCJtYWMiOiIyYWNhZmEwZmQzMjE2OWY3N2M0YmFhMzAyNzNkNDhmODFhOTY3NGI1M2Y0MzJhNmUyNTBjMjMyYWYxY2Y2NmIzIiwidGFnIjoiIn0%3D; expires=Wed, 02 Nov 2022 12:24:53 GMT; Max-Age=7200; path=/; domain=localhost; httponly; samesite=lax'
+        description: null
+    responseFields: []

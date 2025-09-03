@@ -1,0 +1,15 @@
+notation,name.en,name.id,description.en,description.id
+airFixed,Air (fixed),Udara (fixed),"Airborne station/platform, at fixed position","Stasiun/platform udara, pada posisi tetap"
+airMobile,Air (mobile),Udara (mobile),"Airborne station/platform, moving around","Stasiun/platform udara, bergerak di sekitar"
+lakeRiverFixed,Lake/River (fixed),Danau/Sungai (fixed),"Station/platform at lake/river surface, at fixed position","Stasiun/platform di permukaan danau/sungai, pada posisi tetap"
+lakeRiverMobile,Lake/River (mobile),Danau/Sungai (mobile),"station/platform at lake/river surface, moving around","stasiun/platform di permukaan danau/sungai, bergerak-gerak"
+landFixed,Land (fixed),Tanah (fixed),"Station/platform on solid terrain, at fixed position","Stasiun/platform di medan padat, pada posisi tetap"
+landMobile,Land (mobile),Darat (mobile),"Station/platform on solid terrain, moving around","Stasiun / platform di medan padat, bergerak"
+landOnIce,Land (on ice),Tanah (di atas es),"Station/platform on ice-covered ground, moving with the ice","Stasiun/platform di tanah yang tertutup es, bergerak dengan es"
+seaFixed,Sea (fixed),Laut (fixed),"Station/platform at sea surface, at fixed position","Stasiun/platform di permukaan laut, pada posisi tetap"
+seaMobile,Sea (mobile),Laut (mobile),"Station/platform at sea surface, moving around","Stasiun/platform di permukaan laut, bergerak di sekitar"
+seaOnIce,Sea (on ice),Laut (di atas es),"Station/platform on floating ice, moving with the ice","Stasiun/platform di atas es yang mengapung, bergerak dengan es"
+spaceBased,Space-based,Berbasis luar angkasa,Satellite platform in orbit,Platform satelit di orbit
+underwaterFixed,Underwater (fixed),Bawah air (fixed),"Station/platform under water, at fixed horizontal position","Stasiun/platform di bawah air, pada posisi horizontal tetap"
+underwaterMobile,Underwater (mobile),Bawah air (mobile),"Station/platform under water, moving around also horizontally","Stasiun / platform di bawah air, bergerak juga secara horizontal"
+unknown,unknown,tidak dikenal,The station/platform type is unknown.,Jenis stasiun/platform tidak diketahui.

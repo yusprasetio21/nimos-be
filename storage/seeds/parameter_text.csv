@@ -1,0 +1,237 @@
+no,code,parameter.en,parameter.id,tooltip.en,tooltip.id,is_calculated,classname,column_name,is_mandatory,is_visible,is_basic,is_geophysic,module
+1,NAME,Name,Nama,"Official name of the station/platform [see WMDS 3-03, Station/platform name","Nama resmi stasiun/platform [lihat WMDS 3-03, Nama stasiun/platform",1,Station,name,*,1,0,0,station
+2,NAME_ALIAS,Station Alias,Alias Stasiun,,,,Station,stationAliases,,1,0,0,station
+,NAME_ALIAS_ADD,Add Station Alias,Tambahkan Alias Stasiun,,,,,,,1,,0,station
+,NAME_ALIAS_NAME,Name,Nama,,,,,,,1,,0,station
+,NAME_ALIAS_SAVE,Save Station Alias,Simpan Alias Stasiun,,,,,,,1,,0,station
+3,DATE_ESTABLISHED,Date Established,Tanggal Ditetapkan,The date when the first measurement is carried out at the station. Can be set to a past date. Other date fields will be pre-populated with this value,Tanggal saat pengukuran pertama dilakukan di stasiun. Dapat diatur ke tanggal yang lalu. Bidang tanggal lainnya akan diisi sebelumnya dengan nilai ini,1,Station,date_established,*,1,,0,station
+4,DATE_CLOSED,Date Closed,Tanggal Tutup,,,,Station,date_closed,,1,,0,station
+5,TYPE,Station Type,Jenis Stasiun,Type of station. See dropdown for possible values. This field corresponds to element 3-04 (Station/platform type) in the WIGOS Metadata Standard.,Jenis stasiun. Lihat dropdown untuk kemungkinan nilai. Kolom ini sesuai dengan elemen 3-04 (Tipe Stasiun/platform) di Standar Metadata WIGOS.,1,,station_type_id,*,1,,0,station
+6,USAGE,Station Usage,Stasiun Penggunaan,,,1,,stationUsages,,1,,0,station
+,USAGE_ADD,Add Station Usage,Tambahkan Stasiun Penggunaan,,,0,,,,1,,0,station
+,USAGE_NAME,Station Usage,Stasiun Penggunaan,,,0,,,,1,,0,station
+,USAGE_SAVE,Save Station Usage,Simpan Stasiun Penggunaan,,,,,,,,,0,station
+7,COORDINATOR,Coordinator,Koordinator,,,,Station,stationCoordinators,,1,,0,station
+8,COUNTRY,Country / territory,Negara / wilayah,"Specify the country in which the observing facility is located. For mobile platforms, specify the country of the responsible organization.","Tentukan negara tempat fasilitas observasi berada. Untuk platform seluler, tentukan negara organisasi yang bertanggung jawab.",1,StationCountry,country_id,*,0,1,0,station
+,COUNTRY_ADD,Add Country / Territory,Tambahkan Negara / Wilayah,,,,,,,1,,0,station
+,COUNTRY_NAME,Name,Nama,"Name of organization who owns the observation. [see WMDS 9-01, Supervising organization]","Nama organisasi yang memiliki observasi. [lihat WMDS 9-01, Organisasi pengawas]",,,,*,1,,0,station
+,COUNTRY_FROM,From,Sejak,Set this field to the date at which the change occurred,Setel bidang ini ke tanggal terjadinya perubahan,,StationCountry,from,*,1,,0,station
+9,ID_STATION,ID Station,Stasiun ID,,,1,Station,identifier,,1,0,0,station
+10,WIGOS_ID,WIGOS Station Identifier(s),Pengenal Stasiun WIGOS,"Globally unique identifier for station, following the rules of WIGOS IDs. See glossary entry on ""WIGOS ID"" for guidance. Check the 'primary' checkbox for the WIGOS ID used for international data exchange. Program/network-specific IDs can be assigned under Program/network affiliation.","Pengidentifikasi unik global untuk stasiun, mengikuti aturan ID WIGOS. Lihat entri glosarium di ""WIGOS ID"" untuk panduan. Centang kotak 'utama' untuk ID WIGOS yang digunakan untuk pertukaran data internasional. ID khusus program/jaringan dapat ditetapkan di bawah Program/jaringan afiliasi.",1,Station,wigos_id,*,1,0,0,station
+11,COORDINATES,Coordinates,Koordinat,"Position in space defining the location of the environmental monitoring station/platform at the time of observation. All coordinates must be expressed in the EGM96 WGS-84 format. [see WMDS 3-07, Geospatial location]","Posisi dalam ruang yang menentukan lokasi stasiun/platform pemantauan lingkungan pada saat pengamatan. Semua koordinat harus dinyatakan dalam format EGM96 WGS-84. [lihat WMDS 3-07, Lokasi geospasial]",1,Coordinate,geo_location,*,1,0,0,station
+,COORDINATES_ADD,Add latitude / longitude / elevation,Tambahkan lintang / bujur / elevasi,,,,,,,1,,0,station
+,COORDINATES_LATITUDE,Latitude,Garis Lintang,"Specify negative values for the southern hemisphere and 4 decimals precision (e.g., -23.1234). The valid range is -90.0000 to +90.0000. [see WMDS 3-07, Geospatial location]","Tentukan nilai negatif untuk belahan bumi selatan dan presisi 4 desimal (mis., -23,1234). Kisaran yang valid adalah -90.0000 hingga +90.0000. [lihat WMDS 3-07, Lokasi geospasial]",,,,*,1,,0,station
+,COORDINATES_LONGITUDE,Longitude,Garis Bujur,"Specify negative values for western longitudes and 4 decimals precision (e.g. -143.4567). The valid range is -180.0000 to +180.0000. [see WMDS 3-07, Geospatial location]","Tentukan nilai negatif untuk bujur barat dan presisi 4 desimal (mis. -143,4567). Kisaran yang valid adalah -180.0000 hingga +180.0000. [lihat WMDS 3-07, Lokasi geospasial]",,,,*,1,,0,station
+,COORDINATES_STATION_ELEVATION,Station Elevation (meter),Elevasi Stasiun (meter),Elevation of the station (height above mean sea level),Ketinggian stasiun (ketinggian di atas permukaan laut rata-rata),,Coordinate,elevation,*,1,,0,station
+,COORDINATES_GEOPOSITIONING_METHOD,Geopositioning Method,Metode Geoposisi,Method/instrument used to determine the coordinates of the station.,Metode/alat yang digunakan untuk menentukan koordinat stasiun.,,,,**,1,,0,station
+,COORDINATES_FROM,From,Sejak,Set this field to the date at which the change occurred.,Setel bidang ini ke tanggal terjadinya perubahan.,,Coordinate,from,*,1,,0,station
+,COORDINATES_SAVE,Save Coordinates,Simpan Koordinat,,,,,,,,,0,station
+12,WMO_REGION,WMO Region,Wilayah WMO,WMO Region [see WMDS 3-01],Wilayah WMO [lihat WMDS 3-01],1,Station,wmo_region_type_id,*,0,1,0,station
+13,TIMEZONE,Time Zone,Zona Waktu,,,1,StationTimezone,timezone_id,**,1,0,0,station
+,TIMEZONE_ADD,Add time zone,Tambahkan zona waktu,,,,,,,1,,0,station
+,TIMEZONE_TIMEZONE,Time Zone,Zona Waktu,,,,,,*,1,,0,station
+,TIMEZONE_FROM,From,Sejak,Set this field to the date at which the change occurred.,Setel bidang ini ke tanggal terjadinya perubahan.,,StationTimezone,from,*,1,,0,station
+,TIMEZONE_SAVE,Save Time Zone,Simpan Zona Waktu,,,,,,,,,0,station
+14,SUP_ORGANIZATION,Supervising Organization,Organisasi Pengawas,,,1,StationSupervisingOrganization,supervising_organization_id,**,1,0,0,station
+,SUP_ORGANIZATION_ADD,add list supervising organization,tambahkan daftar organisasi pengawas,,,,,,,1,,0,station
+,SUP_ORGANIZATION_NAME,Name,Nama,"Name of organization who owns the observation. [see WMDS 9-01, Supervising organization]","Nama organisasi yang memiliki observasi. [lihat WMDS 9-01, Organisasi pengawas]",,,,*,1,,0,station
+,SUP_ORGANIZATION_FROM,From,Sejak,Set this field to the date at which the change occurred.,Setel bidang ini ke tanggal terjadinya perubahan.,,StationSupervisingOrganization,from,*,1,,0,station
+,SUP_ORGANIZATION_SAVE,Save Supervising Organization,Simpan Organisasi Pengawas,,,,,,,,,0,station
+15,URL,Station URL,URL Stasiun,,,,Station,station_url,,1,,0,station
+16,OTHER_LINK,Other Link (URL),Tautan Lain (URL),,,,Station,other_url,,1,,0,station
+17,SITE_DESCRIPTION,Site Description,Deskripsi Situs,,,1,Station,stationSiteDescriptions,,1,,0,station
+,SITE_DESCRIPTION_ADD,Add Site Description,Tambahkan Deskripsi Situs,,,,,,,,,0,station
+,SITE_DESCRIPTION_NAME,Site Description,Deskripsi Situs,,,,,,,,,0,station
+,SITE_DESCRIPTION_FROM,From,Sejak,,,,,,,,,0,station
+,SITE_DESCRIPTION_SAVE,Save Site Description,Simpan Deskripsi Situs,,,,,,,,,0,station
+18,CLIMATE_ZONE,Climate Zone,Zona Iklim,,,1,,stationClimateZones,,1,0,0,station
+,CLIMATE_ZONE_ADD,Add climate zone,Tambahkan zona iklim,,,,,,,1,,0,station
+,CLIMATE_ZONE_CLIMATE_ZONE,Climate Zone,Zona Iklim,Köppen climate classification of the region where the station is located. Default value is based on a gridded data set of Köppen climate zones. [see WMDS 4-05 Site information / Environment.],Klasifikasi iklim Köppen untuk wilayah tempat stasiun berada. Nilai default didasarkan pada kumpulan data grid dari zona iklim Köppen. [lihat WMDS 4-05 Informasi situs / Lingkungan.],,,,*,1,,0,station
+,CLIMATE_ZONE_FROM,From,Sejak,Set this field to the date at which the change occurred.,Setel bidang ini ke tanggal terjadinya perubahan.,,,,*,1,,0,station
+,CLIMATE_ZONE_SAVE,Save Climate Zone,Simpan Zona Iklim,,,,,,,,,0,station
+19,PREDOMINANT_SURFACE_COVER,Predominant Surface Cover,Penutup Permukaan yang Dominan,Description of the environment around the station. This element is part of the WMDS 4-01 / Environment.,Deskripsi lingkungan sekitar stasiun. Elemen ini merupakan bagian dari WMDS 4-01 / Lingkungan.,,,,,1,0,0,station
+,PREDOMINANT_SURFACE_COVER_ADD,Add predominant surface cover,Tambahkan dominan tutupan lahan,,,,,,,1,,0,station
+,PREDOMINANT_SURFACE_COVER_CLASSIFICATION_SCHEME,Surface Cover Classification Scheme,Skema Klasifikasi Tutupan Lahan,"Select a surface cover classification scheme [see WMDS 4-02, Surface cover classification scheme]","Pilih skema klasifikasi tutupan lahan [lihat WMDS 4-02, Skema klasifikasi tutupan lahan]",,,,*,1,,0,station
+,PREDOMINANT_SURFACE_COVER_SURFACE_COVER,Surface Cover,Tutupan Lahan,,,,,,,1,,0,station
+,PREDOMINANT_SURFACE_COVER_FROM,From,Dari,Set this field to the date at which the change occurred.,Setel bidang ini ke tanggal terjadinya perubahan.,,,,*,1,,0,station
+,PREDOMINANT_SURFACE_COVER_SAVE,Save Predominant Surface Cover,Simpan Penutup Permukaan yang Dominan,,,,,,,,,0,station
+20,SURFACE_ROUGHNESS,Surface Roughness,Kekasaran Permukaan,Description of the environment around the station. This element is part of the WMDS 4-01 / Environment.,Deskripsi lingkungan sekitar stasiun. Elemen ini merupakan bagian dari WMDS 4-01 / Lingkungan.,1,Station,stationSurfaceRoughnessTypes,,1,,0,station
+,SURFACE_ROUGHNESS_ADD,Add surface roughness,Tambahkan kekasaran permukaan,,,,,,,1,,0,station
+,SURFACE_ROUGHNESS_SURFACE_ROUGHNESS,Surface Roughness,Kekasaran Permukaan,Description of the environment around the station. This element is part of the WMDS 4-01 / Environment.,Deskripsi lingkungan sekitar stasiun. Elemen ini merupakan bagian dari WMDS 4-01 / Lingkungan.,,,,*,1,,0,station
+,SURFACE_ROUGHNESS_FROM,From,Sejak,Set this field to the date at which the change occurred.,Setel bidang ini ke tanggal terjadinya perubahan.,,,,*,1,,0,station
+,SURFACE_ROUGHNESS_SAVE,Save Surface Roughness,Simpan Kekasaran Permukaan,,,,,,,,,0,station
+21,TOPOGRAPHY,Topography or Bathymetry,Topografi atau Batimetri,"Description of the shape of the surrounding topography, or subsurface for marine observations. The description consists of four elements that need to be selected: ""local topography"", ""relative elevation"", ""topographic context"", and ""altitude/depth"". The values can be determined analytically by spatial analysis in a Geographical Information System. [see WMDS 4-03, Topography or bathymetry]","Deskripsi bentuk topografi sekitarnya, atau bawah permukaan untuk pengamatan laut. Deskripsi terdiri dari empat elemen yang perlu dipilih: ""topografi lokal"", ""ketinggian relatif"", ""konteks topografi"", dan ""ketinggian/kedalaman"". Nilai-nilai tersebut dapat ditentukan secara analitis dengan analisis spasial dalam Sistem Informasi Geografis. [lihat WMDS 4-03, Topografi atau batimetri]",,,,,1,,0,station
+,TOPOGRAPHY_ADD,Add topography or bathymetry,Tambahkan topografi atau batimetri,,,,,,,1,,0,station
+,TOPOGRAPHY_LOCAL_TOPOGRAPHY,Local Topography (based on Speight 2009),Topografi Lokal (berdasarkan Speight 2009),"The shape or configuration of a geographical feature, represented on a map by contour lines. [see WMDS 4-03, Topography or bathymetry]","Bentuk atau konfigurasi fitur geografis, yang ditunjukkan pada peta dengan garis kontur. [lihat WMDS 4-03, Topografi atau batimetri]",,,,*,1,,0,station
+,TOPOGRAPHY_RELATIVE_ELEVATION,Relative Elevation,Ketinggian Relatif,,,,,,*,1,,0,station
+,TOPOGRAPHY_TOPOGRAPHIC_CONTEXT,Topographic Context (based on Hammond 1954),Konteks Topografi (berdasarkan Hammond 1954),,,,,,*,1,,0,station
+,TOPOGRAPHY_ALTITUDE,Altitude,Ketinggian,,,,,,*,1,,0,station
+,TOPOGRAPHY_FROM,From,Sejak,Set this field to the date at which the change occurred.,Setel bidang ini ke tanggal terjadinya perubahan.,,StationTopographyBathymetry,from,*,1,,0,station
+,TOPOGRAPHY_SAVE,Save Topography or Bathymetry,Simpan Topografi atau Batimetri,,,,,,,,,0,station
+22,POPULATION,Population in 10km / 50km (in thousands),Populasi dalam 10km / 50km (dalam ribuan),Number of people living in proximity of the station.,Jumlah orang yang tinggal di sekitar stasiun.,1,,,,1,,0,station
+,POPULATION_ADD,Add population,Tambahkan populasi,,,,,,,1,,0,station
+,POPULATION_IN_10_KM,Population in 10km (in thousands),Populasi dalam 10km (dalam ribuan),Number of people living within a 10km radius (in thousand).,Jumlah orang yang tinggal dalam radius 10 km (dalam ribuan).,,,,*,1,,0,station
+,POPULATION_IN_50_KM,Population in 50km (in thousands,Populasi dalam 50km (dalam ribuan,Number of people living within a 50km radius (in thousand).,Jumlah orang yang tinggal dalam radius 50 km (dalam ribuan).,,,,*,1,,0,station
+,POPULATION_FROM,From,Sejak,Set this field to the date at which the change occurred.,Setel bidang ini ke tanggal terjadinya perubahan.,,,,*,1,,0,station
+,POPULATION_SAVE,Save Population,Simpan Populasi,,,,,,,,,0,station
+23,LOGBOOK,Station / Platform Event Logbook,Catatan Stasiun / Platform,"A list of events, such as outages or repairs at the station, with date and decsription.","Daftar kejadian, seperti pemadaman atau perbaikan di stasiun, dengan tanggal dan deskripsi.",,,,,1,,0,station
+,LOGBOOK_ADD,Add station / platform event log entry,Tambahkan entri log peristiwa stasiun/platform,,,,,,,1,,0,station
+,LOGBOOK_FROM,From,Sejak,,,,,,*,1,,0,station
+,LOGBOOK_TO,To,Hingga,,,,,,,1,,0,station
+,LOGBOOK_EVENT,Event,Kegiatan,,,,,,*,1,,0,station
+,LOGBOOK_DESCRIPTION,Description,Keterangan,,,,,,,1,,0,station
+,LOGBOOK_AUTHOR,Author,Pengarang,,,,,,,1,,0,station
+,LOGBOOK_ONLINE_PREFERENCE,Online Reference,Referensi Online,,,,,,,1,,0,station
+,LOGBOOK_SAVE,Save Station / Platform Event Logbook,Simpan Catatan Stasiun / Platform,,,,,,,,,0,station
+24,PHOTO_GALLERY,Photo Gallery,Galeri Foto,"Non-formalized information about the location and its surroundings at which an observation is made and that may influence it. [wmds 4-05, Site information]","Informasi nonformal tentang lokasi dan sekitarnya di mana pengamatan dilakukan dan yang dapat mempengaruhinya. [wmds 4-05, Informasi situs]",1,Station,photo_gallery,,1,,0,station
+,PHOTO_GALLERY_ADD,Add photo,Tambahkan Foto,,,,,,,1,,0,station
+,PHOTO_UPLOAD_NEW_PHOTO,Upload New Photo,Unggah Foto Baru,Upload a photo depicting the station and/or its surroundings,Unggah foto yang menggambarkan stasiun dan/atau sekitarnya,,,,*,1,,0,station
+,PHOTO_ADD_PHOTO_CAPTION,Add Photo Caption,- Tambahkan Keterangan Foto,Describe what is depicted in the photo,Jelaskan apa yang digambarkan dalam foto,,,,*,1,,0,station
+,PHOTO_DATE_PHOTO,Date Photo was Taken,Tanggal Foto diambil,Date when the photo was takenl,Tanggal saat foto diambill,,,,*,1,,0,station
+,PHOTO_DIRECTION,Direction of View,Arah Pandang,Indicate toward which cardinal point the middle of the photo is oriented,Tunjukkan arah mata angin mana yang menjadi orientasi tengah foto,,,,*,1,,0,station
+,PHOTO_ANGLE,Angle of View (focal length),Sudut Pandang (panjang fokus),,,,,,,1,,0,station
+,PHOTO_PHOTOGRAPHER,Photographer or Owner of the Photo,Fotografer atau Pemilik Foto,Name the owner of the photo,Sebutkan nama pemilik foto tersebut,,,,*,1,,0,station
+,PHOTO_GALLERY_SAVE,Save Photo Gallery,Simpan Galeri Foto,,,,,,,,,0,station
+25,PROGRAMS,Programs / Network Affiliations,Program / Afiliasi Jaringan,Add here a list of programs/networks a station/platform is affiliated to. This list will be available when observations are specified later in the work flow. Programs/networks that are not associated with any observation will be discarded.,Tambahkan di sini daftar program/jaringan yang berafiliasi dengan stasiun/platform. Daftar ini akan tersedia saat pengamatan ditentukan nanti dalam alur kerja. Program/jaringan yang tidak terkait dengan observasi apa pun akan dibuang.,1,Station,programs,,1,0,0,station
+,PROGRAMS_ADD,Add program / network affiliation,Tambahkan afiliasi program/jaringan,,,,,,,1,,0,station
+,PROGRAMS_PROGRAM,Program Type,Tipe Program,"The global, regional or national program/network(s) that the station/platform is associated with. [see WMDS 2-02, Program/Network affiliation]","Program/jaringan global, regional, atau nasional yang terkait dengan stasiun/platform. [lihat WMDS 2-02, Afiliasi Program/Jaringan]",,,,*,1,,0,station
+,PROGRAMS_PROGRAM_SPEC_ID,Program Specific ID,ID Khusus Program,"Specify the program/network affiliation specific identifier, if existing","Tentukan pengenal khusus afiliasi program/jaringan, jika ada",,,,,1,,0,station
+,PROGRAMS_DECLARED_STATUS,Declared Status,Status yang Diumumkan,,,,,,**,1,,0,station
+,PROGRAMS_OBSERVATION,-Observation/Measurement,-Observasi/Pengukuran,,,,,,,1,,0,station
+,PROGRAMS_SAVE,Save Programs / Network Affiliations,Simpan Program / Afiliasi Jaringan,,,,,,,,,0,station
+27,PROVINCE,Province,Propinsi,,,,Station,province,,1,0,0,station
+28,CITY,City,Kabupaten,,,,Station,city,,1,0,0,station
+29,DISTRICT,District,Kecamatan,,,,Station,district,,1,0,0,station
+30,VILLAGE,Village,Kelurahan,,,,Station,village,,1,0,0,station
+31,ADDRESS,Address,Alamat,,,,Station,address,,1,0,0,station
+32,USAGE_TYPE,Usage Type,Jenis Penggunaan,,,,Station,Usage_type,*,1,,0,station
+33,LOCAL_TYPE,Local Type,Jenis lokal,,,,Station,local_type,*,1,,0,station
+,VARIABLE_OBSERVATION,Variable,Variabel,"Variable intended to be measured or observed or derived, including the biogeophysical context [see WMDS 1-01]","Variabel dimaksudkan untuk diukur atau diamati atau diturunkan, termasuk konteks biogeofisika [lihat WMDS 1-01]",1,,,*,1,1,0,observation
+,GEOMETRY_OBSERVATION,Geometry,Geometri,"Typical spatial georeferenced volume covered by the observations, can be a zero-, one-, two-, or three-dimentional feature [see WMDS 1-04, Spatial extend]","Spatial georeferenced yang mencakup pengamatan, dapat berupa zero-, one-, two-, atau three- fitur dimensi [lihat WMDS 1-04, Perluasan spasial]",1,,,*,1,1,0,observation
+,PROGRAM_OBSERVATION,Program / network affiliation,Jaringan /  Afiliasi Program,Affiliate this station with your program of responsibility,Afiliasi stasiun ini dengan program tanggung jawab Anda,1,,,*,1,1,0,observation
+,PROGRAM_OBSERVATION_DESC,,,List the programs to which the observations contribute. At least one program must be selected. Note that some programs are subject to approval.,Sebutkan program-program yang berkontribusi pada pengamatan. Setidaknya satu program harus dipilih. ,,,,,1,,0,observation
+,OBSERVE_SINCE,Observe Since,Pengamatan sejak tanggal,,,,,,,1,,0,observation
+,OBSERVING_METHODE,Observing Methode,Metode Pengamatan,,,,,,,1,,0,observation
+,FROM_GENERAL_INFO,Deployment made (Period auto-generated based on maximum extent of existing data generations),Deployment dibuat (Periode berdasarkan awal data diamati),"A deployment has a start and end date, during which the variable was observed repeatedly (often quasi-continously) and under similar conditions. If no end date is given the deployment is ongoing. A deployment also has a schedule and instrument information.","Deployment memiliki tanggal mulai dan tanggal berakhir, yang menunjukkan variabel diamati secara terus menerus dan dalam kondisi yang sama. Jika tidak ada tanggal akhir yang diberikan, deployment sedang berlangsung. Deployment juga memiliki jadwal dan informasi instrumen.",1,,,*,1,1,0,generalInfo
+,TO_GENERAL_INFO,To,sampai dengan,,,,,,,1,1,0,generalInfo
+,SOURCE_OBSERVATION,Source of observation,Sumber observasi,"The source of the dataset described by the metadata [wmds 5-01, Source of observation]","Sumber dataset dijelaskan oleh metadata [wmds 5-01, Sumber observasi]",1,,,**,1,1,0,generalInfo
+,DISTANCE_SUREFACE,Distance from reference surface (m),Jarak dari permukaan referensi (m),"The vertical distance of the sensor from a reference surface (e.g. local ground, or deck of a marine platform). [see WMDS 5-05, Vertical distance of sensor]","Jarak vertikal sensor dari permukaan referensi (misalnya tanah lokal, atau dek platform laut). [lihat WMDS 5-05, Jarak vertikal sensor]",1,,,**,1,1,0,generalInfo
+,TYPE_REFERENCE_SURFACE,Type of reference surface,Jenis permukaan referensi,,,1,,,**,1,1,0,generalInfo
+,APLICATION_AREAS,Application area(s),Area aplikasi,List all intended WMO Application Areas,Cantumkan semua Area Aplikasi WMO yang dimaksud,1,,,,1,,0,generalInfo
+,EXPOSURE_INSTRUMENT,Exposure of instrument,Paparan terhadap instrumen,"The CIMO classification for exposure of instruments. WMO-No.8, Annex 1.B SITING CLASSIFICATIONS FOR SURFACE OBSERVING STATIONS ON LAND [see WMDS 5-15, Exposure of instruments]","Klasifikasi CIMO untuk paparan terhadap instrumen. WMO-No.8, Lampiran 1.B KLASIFIKASI TEMPAT UNTUK STASIUN PENGAMATAN PERMUKAAN DI DARAT [lihat WMDS 5-15, Paparan instrumen]",1,,,**,1,1,0,generalInfo
+,CONFIGURATOIN_INSTRUMENT,Configuration of instrument,Konfigurasi instrumen,"Description of any customization of instrument, coupling with other instruments, etc. that goes beyond the standard configuration","Deskripsi penyesuaian instrumen, digabungkan dengan instrumen lain, dll. yang melampaui konfigurasi standar",,,,,1,0,0,generalInfo
+,REPRESENTATIVENESS_OBSERVATION,Representativeness of observation,Cakupan pengamatan,"Spatial extent of the region around the observation for which it is representative. [see WMDS 1-05, Representativeness]","Luas spasial wilayah di sekitar pengamatan yang mewakilinya. [lihat WMDS 1-05, Keterwakilan]",1,,,,1,0,0,generalInfo
+,MEASUREMENT_LEADER,Measurement leader / principal investigator,Penanggungjawab pengamatan,Responsible person for a specific observation at the station.,Orang yang bertanggung jawab untuk pengamatan khusus di stasiun.,1,,,,1,0,0,generalInfo
+,ORGANIZATION_GENRAL_INFORMATION,Organization,Organisasi,"Name of organization who owns the observation. [see WMDS 9-01, Supervising organization]","Nama organisasi yang memiliki kegiatan observasi. [lihat WMDS 9-01, Organisasi pengawas]",1,,,,1,0,0,generalInfo
+,NEAR_REAL_TIME,Near Real Time,Near Real Time,"Specify if the data are available for use in near-real time, e.g., via the GTS/ WIS, or other means.","Apakah data digunakansecara realtime, misalnya melalui GTS/WIS, atau cara lainnya.",,,,,1,0,0,generalInfo
+,NEAR_REAL_TIME_URL,Near Real Time URL,Near Real Time URL,Insert a URL from which near-real-time observational data may be retrieved,Sisipkan URL tempat data observasi real-time dapat diambil,,,,,1,0,0,generalInfo
+,DATA_CENTRE,Data centre,Data center,Name of the data centre from which observational data can be retrieved,Nama pusat data dimana data pengamatan dapat diambil,,,,,1,0,0,generalInfo
+,DATA_URL,Data URL,URL Data,Specify the URLs at which the data are made available.,Tentukan URL tempat data disediakan.,,,,,1,0,0,generalInfo
+,DATA_COMUNICATION_METHOD,Data communication method,Metode komunikasi data,"Data communication method between the station/platform and some central facility for the observed variable. [see WMDS 3-08, Data communication method]","Metode komunikasi data antara stasiun/platform dan beberapa fasilitas pusat untuk variabel yang diamati. [lihat WMDS 3-08, Metode komunikasi data]",1,,,,1,0,0,generalInfo
+,INSTRUMENT_QAQC,Instrument QA/QC schedule,Jadwal QA/QC instrumen,,,1,,,,1,0,0,generalInfo
+,MAINTENANCE_SHCEDULE,Maintenance schedule,Jadwal pemeliharaan,,,1,,,,1,0,0,generalInfo
+,CERTIFIED_OBSERVATION,Certified observation,Pengamatan bersertifikat,Indicate whether or not the observation is certified by an independent body,Tunjukkan apakah pengamatan tersebut disertifikasi oleh badan independen atau tidak,1,,,,1,0,0,generalInfo
+,COMMENT_GENERAL_INFO,Comments,Komentar,,,,,,,0,1,0,generalInfo
+,PHOTO_GENERAL_INFO,Photo,Foto,Allowed formats: PNG,Format yang diizinkan: PNG,1,,,,1,0,0,generalInfo
+,PHOTO_NEW,Upload new photo,Unggah foto baru,Upload a photo depicting the station and/or its surroundings,Unggah foto yang menggambarkan stasiun dan/atau sekitarnya,,,,*,1,,0,generalInfo
+,PHOTO_ADD,Add photo caption,Tambahkan keterangan foto,Describe what is depicted in the photo,Jelaskan apa yang digambarkan dalam foto,,,,*,1,,0,generalInfo
+,PHOTO_DATE,Date photo was taken,Foto tanggal diambil,Date when the photo was taken,Tanggal saat foto diambil,,,,*,1,,0,generalInfo
+,DIRECTION_OF_VIEW,Direction of view,Arah pandang,Indicate toward which cardinal point the middle of the photo is oriented,Tunjukkan arah mata angin mana yang menjadi orientasi tengah foto,,,,*,1,,0,generalInfo
+,ANGLE_VIEW,Angle of view (focal length),Sudut pandang,"Angle of view is a measure of how much of a scene or subject a camera and lens can take in. The angle of view can be measured horizontally, vertically or diagonally across an image and is expressed in degrees. [Source: https://www.techradar.com]. The focal length (in mm) is given in parentethis.","Sudut pandang adalah ukuran seberapa banyak pemandangan atau subjek yang dapat diambil oleh kamera dan lensa. Sudut pandang dapat diukur secara horizontal, vertikal, atau diagonal pada gambar dan dinyatakan dalam derajat. [Sumber: https://www.techradar.com]. Panjang fokus (dalam mm) diberikan dalam tanda kurung.",,,,,1,,0,generalInfo
+,PHOTOGRAPHER,Photographer or owner of the photo,Fotografer atau pemilik foto,Name the owner of the photo,Pemilik foto,,,,*,1,,0,generalInfo
+,ADD_PHOTO,"By pressing the ""Add"" button, I declare that:","Dengan menekan tombol ""Tambah"", saya menyatakan bahwa:",,,,,,,1,,0,generalInfo
+,ENITTLED_PHOTO,v I am entitled to upload this photo.,v Saya berhak mengunggah foto ini.,,,,,,,1,,0,generalInfo
+,AGREE_PHOTO,v I agree to make this photo publicly available for non-commercial use through this web site.,v Saya setuju untuk membuat foto ini tersedia untuk umum untuk penggunaan non-komersial melalui situs web ini.,,,,,,,1,,0,generalInfo
+,INSTRUMENT,Instrument,,,,,,,,1,1,0,instrument
+,MANUFACTURER,Manufacturer,Pabrikan,,,1,,,,1,1,0,instrument
+,MODEL,Model,Model,,,1,,,,1,1,0,instrument
+,SERIAL_NUMBER,Serial Number,Nomor Serial,,,1,,,,1,1,0,instrument
+,OBSERVING_METHOD,Observing method,Metode Pengamatan,"The method of measurement/ observation used [see WMDS 5-02, Measurement/observing method]","Metode pengukuran/pengamatan yang digunakan [lihat WMDS 5-02, Metode pengukuran/pengamatan]",1,,,*,1,1,0,instrument
+,METHOD_DETAIL,Method details,Detail Metode,Additional information concerning the observing method.,Informasi tambahan mengenai metode observasi.,,,,,1,0,0,instrument
+,METHOD_COMMENT,Method comments,Catatan Metode,,,,,,,0,1,0,instrument
+,COORDINATES,Coordinates,Koordinat,"Geospatial location of instrument/sensor [see WMDS 5-12, Geospatial location]","Lokasi geospasial instrumen/sensor [lihat WMDS 5-12, Lokasi geospasial]",1,,,**,1,0,0,coordinate
+,LATITUDE,latitude,Lintang,Specify negative values for southern hemisphere. For example -23.1234 . Use 4 decimals precision.,Nilai latitude. Misalnya -23.1234 . Gunakan presisi 4 desimal.,,,,*,,,0,coordinate
+,LONGITUDE,longitude,Bujur,Specify negative values for western longitudes. For example -43.4567 . Use 4 decimals precision.,Nilai longitude. Misalnya -43.4567 . Gunakan presisi 4 desimal.,,,,*,,,0,coordinate
+,GEOPOSITION_METHOD,geoposition method,Metode geoposisi,Method/instrument used to determine the coordinates of the instrument,Metode/instrumen yang digunakan untuk menentukan koordinat instrumen,,,,**,,,0,coordinate
+,FROM,from,dari,Set this field to the date at which the change occurred.,Tanggal terjadinya perubahan.,,,,*,,,0,coordinate
+,ELEVATION,elevation,Ketinggian,Elevation of the instrument.,Ketinggian alat,,,,*,,,0,coordinate
+,INSTRUMENT_STATUS,Instrument operating status,Status operasi alat,,,1,,,,1,1,0,status
+,STATUS,status,Status,,,,,,*,,,0,status
+,FROM,from,dari,,,,,,*,,,0,status
+,TO,to,sampai,,,,,,,,,0,status
+,FIRMWARE_VERSION,Firmware version,Versi firmware,,,,,,,1,0,0,instrument
+,SPECIFICATION,Instrument specifications,Spesifikasi alat,,,1,,,,1,0,0,instrument
+,OBSERVABLE,Observable range,Rentang yang dapat diamati,,,,,,,1,,0,instrument
+,RELATIVE,Relative uncertainty,Ketidakpastian Relative,"Specify a reasonable estimate (e.g., the median) of the relative uncertainty of the observations. [see WMDS 8-01, Uncertainty of measurement, and 8-02, Procedure used to estimate uncertainty]","Perkiraan yang dapat diterima (misalnya, median) dari ketidakpastian relatif pengamatan. [lihat WMDS 8-01, Ketidakpastian pengukuran, dan 8-02, Prosedur yang digunakan untuk menentukan ketidakpastian]",,,,,1,,0,instrument
+,ABSOLUTE,Absolute uncertainty,Ketidakpastian Absolute,,,,,,,1,,0,instrument
+,DRIFT,Drift per unit time,Drift per satuan waktu,,,,,,,1,,0,instrument
+,SPEC_URL,Specification URL:,URL Spesifikasi:,,,,,,,1,,0,instrument
+,UNCERTAINTY,Uncertainty evaluation procedure:,Prosedur evaluasi ketidakpastian,"Briefly describe the procedures involved in analyzing a sample. [see WMDS 6-01, Sampling procedures]","Penjelasan singkat prosedur dalam menganalisis sampel. [lihat WMDS 6-01, Prosedur pengambilan sampel]",,,,,1,,0,instrument
+,FREQ,Frequency,Frekuensi,,,,,,,1,,0,frequency
+,OBSERVATION,Observation frequency and polarization:,Frekuensi pengamatan dan polarisasi,,,,,,,1,0,0,frequency
+,FREQUENCY,Frequency,Frekuensi,Applies only to instruments making observations using electromagnetic waves,Berlaku hanya untuk instrumen yang melakukan pengamatan menggunakan gelombang elektromagnetik,,,,*,1,0,0,frequency
+,USE_FREQUENCY,use of frequency,penggunaan frekuensi,,,,,,*,,,0,frequency
+,BANDWIDTH,Bandwith,Bandwith,Applies only to instruments making observations using electromagnetic waves,Berlaku hanya untuk instrumen yang melakukan pengamatan menggunakan gelombang elektromagnetik,,,,,,,0,frequency
+,TRANSMISSION,Transmission mode,Mode Transmisi,,,,,,,,,0,frequency
+,POLARIZATION,polarization,Polarisasi,Applies only to instruments making observations using electromagnetic waves,Berlaku hanya untuk instrumen yang melakukan pengamatan menggunakan gelombang elektromagnetik,,,,,,,0,frequency
+,TELECOMMUNICATION,Telecommunication frequency,Frekuensi telekomunikasi,Communication frequencies of the instrument.,Frekuensi komunikasi instrumen.,,,,,1,0,0,frequency
+,COMMENT,Comments,Catatan,,,,,,,0,1,0,instrument
+,LOGBOOK,Maintenance logbook,Catatan Pemeliharaan,"A description of schedule maintenance that is performed on an instrument [see WMDS 5-10, Instrument routine maintenance]","Penjelasan pemeliharaan rutin yang dilakukan pada instrumen [lihat WMDS 5-10, Pemeliharaan rutin instrumen]",1,,,,1,0,0,maintenance
+,DATE,maintenance date,Tanggal pemeliharaan,Date when maintenance was performed,Tanggal saat pemeliharaan dilakukan,,,,*,,,0,maintenance
+,PARTY,maintenance party,Pihak pemeliharaan,"Identifier of the organization or individual who performed the maintenance activity [see WMDS 5-11, Maintenance party]","Organisasi atau individu yang melakukan aktivitas pemeliharaan [lihat WMDS 5-11, Maintenance party]",,,,,,,0,maintenance
+,INDIVIDUAL,individual,Individu,,,,,,,,,0,maintenance
+,DESC,description,Keterangan,,,,,,*,,,0,maintenance
+,AUTHOR,author,Penulis,,,,,,,,,0,maintenance
+,DOC_URL,documentation URL,Alamat URL dokumentasi,,,,,,,,,0,maintenance
+,ASSURANCE,Quality assurance logbook,Catatan penjaminan mutu,"Specify the quality assurance of your instrument [see WMDS 5-08, Instrument control result]","Berisi jaminan kualitas instrumen [lihat WMDS 5-08, Instrument control result]",1,,,,1,0,0,assurance
+,LOCATION,location,lokasi,,,,,,**,,,0,assurance
+,DATE,activity date,tanggal kegiatan,Date of the QA application,Tanggal dilakukan QA,,,,*,,,0,assurance
+,TYPE,standard type,tipe standar,,,,,,**,,,0,assurance
+,NAME,standard name,nama standar,Name the applied standard,Nama standar yang diterapkan,,,,,,,0,assurance
+,SERIAL_NUMBER,standard serial number,nomor serial standar,Give the standards serial number,Standar serial number,,,,,,,0,assurance
+,RESULT,activity result,hasil kegiatan,,,,,,,,,0,assurance
+,DOC_URL,documentation url,Alamat URL dokumentasi,Provide a direct link to quality assurace documentation supporting the quality assurance activity,Tautan ke dokumentasi penjaminan mutu,,,,,,,0,assurance
+,AUTHOR,author,Penulis,,,,,,,,,0,assurance
+,PRIOD_FROM,Period covered-From,Periode tercakup-Dari,,,1,,,*,1,1,0,dataGeneration
+,PRIOD_TO,Period covered-To,Periode tercakup-Sampai,,,1,,,,1,1,0,dataGeneration
+,SAMPLING,Sampling,Contoh,,,,,,,1,,0,sampling
+,STRATEGY,Sampling strategy,Strategi pengambilan sampel,"Indicate wich strategy is used to obseve the variable (continuous, discrete or event based). [see WMDS 6-03, Sampling strategy]","Tunjukkan strategi yang digunakan untuk mengamati variabel (kontinyu, diskrit, atau berdasarkan peristiwa). [lihat WMDS 6-03, Strategi pengambilan sampel]",,,,,1,1,0,sampling
+,INTERVAL,Sampling interval,Interval pengambilan sampel,"The time interval (e.g. seconds) between the beginning of consecutive sampling events. [see WMDS 6-06, Temporal sampling interval]","Interval waktu (misalnya detik) antara awal kejadian pengambilan sampel berurutan. [lihat WMDS 6-06, Interval pengambilan sampel temporal]",,,,,1,1,0,sampling
+,PRIOD,Sampling period,Periode pengambilan sampel,"The time period (e.g. seconds) over wich a measurements is taken or a sample is collected during each sampling interval. For integral sampling stategies, this is the same as the sampling interval. [see WMDS 6-04, Sampling time period]","Periode waktu (misalnya detik) di mana pengukuran dilakukan atau sampel dikumpulkan selama setiap interval pengambilan sampel. Untuk strategi pengambilan sampel integral, ini sama dengan interval pengambilan sampel. [lihat WMDS 6-04, Periode waktu pengambilan sampel]",,,,,0,1,0,sampling
+,RESOLUTION,Spatial sampling resolution (m),Resolusi pengambilan sampel spasial (m),"Only applicable to remote sensing observations and mobile platforms in general. For most remote sensing observations, this will be strongly correlated with ""Temporal sampling interval""(WMDS 6-05). Specify a representative value (e.g. the median square root of a pixel area), dimension is length","Hanya berlaku untuk pengamatan penginderaan jauh dan platform seluler secara umum. Untuk sebagian besar pengamatan penginderaan jauh, ini akan sangat berkorelasi dengan ""Interval pengambilan sampel temporal"" (WMDS 6-05). Tentukan nilai perwakilan (misalnya akar kuadrat median dari area piksel), dimensi adalah panjang",,,,,0,1,0,sampling
+,PROCEDURE,Samplling procedure,Prosedur pengambilan sampel,"Procedures involved in obtaining a sample [see WMDS 6-01, Sampling procedures]","Prosedur yang terlibat dalam memperoleh sampel [lihat WMDS 6-01, Prosedur pengambilan sampel]",,,,,0,1,0,sampling
+,PROCEDURE_DESC,Sampling procedure description,Deskripsi prosedur pengambilan sampel,,,,,,,1,,0,sampling
+,TREATMENT,Sample treatment,Perlakuan sampel,"Briefly describe the chemical or physical treatment of sample prior to analysis [see WMDS 6-02, Sample treatment]","Jelaskan secara singkat perlakuan kimia atau fisika sampel sebelum analisis [lihat WMDS 6-02, Perlakuan sampel]",,,,,1,,0,sampling
+,PROCESSING,Processing,Pengolahan,,,,,,,1,,0,processing
+,PROCESSING_PRIOD,Aggregation period,Periode agregasi,,,,,,,1,1,0,processing
+,PROCESSING_METHOD,Data processing method,Metode pemrosesan data,"Briefly describe what data processing/algorithms are used to generate the reported values of an observed or derived variable. A publicly available reference to a description of the procedures used is acceptable. [see WMDS 7-01, Data processing methods and algorithms]","Jelaskan secara singkat pemrosesan/algoritma data apa yang digunakan untuk menghasilkan nilai yang dilaporkan dari variabel yang diamati atau diturunkan. Referensi yang tersedia untuk umum untuk deskripsi prosedur yang digunakan dapat diterima. [lihat WMDS 7-01, Metode dan algoritma pemrosesan data]",,,,,1,,0,processing
+,PROCESSING_VERSION,Software / processor and version,Perangkat lunak / prosesor dan versi,"Name and version of the software or processor utilized to derive the element value. [see WMDS 7-05, Software/processor and version]","Nama dan versi perangkat lunak atau prosesor yang digunakan untuk memperoleh nilai elemen. [lihat WMDS 7-05, Perangkat Lunak/prosesor dan versi]",,,,,1,,0,processing
+,PROCESSING_URL,Software / source code repository URL,URL repositori perangkat lunak / kode sumber,Specify the URL at wich the source is made available,Tentukan URL tempat sumber tersedia,,,,,1,,0,processing
+,PROCESSING_ANALYSIS,Processing / analysis centre,Pusat pemrosesan / analisis,,,,,,,1,,0,processing
+,REPORTING,Reporting,Pelaporan,,,,,,,1,,0,reporting
+,SCHE_INT,Schedule-Used for International reporting,Jadwal - Digunakan untuk pelaporan Internasional,,,1,,,,1,1,0,reporting
+,SCHE_INTERVAL,Schedule-Reporting interval,Jadwal - Interval Pelaporan,"The time interval (e.g. in hours) at which the observed variable is reported / transmitted. [see WMDS 7-03, Temporal reporting period]","Interval waktu (misalnya dalam jam) saat variabel yang diamati dilaporkan/ditransmisikan. [lihat WMDS 7-03, Periode pelaporan sementara]",1,,,*,1,1,0,reporting
+,SCHE_PRIOD,Schedule-Period of reporting,Jadwal - Periode pelaporan,,,1,,,*,1,1,0,reporting
+,SCHE_TIME,Schedule-Time (UTC),Jadwal - Waktu (UTC),"Specifies the timestamps in UTC for the first and last report on observations in a day, respectively. If the 'To' time is inconsistent with the 'From' time and the specified reporting interval, it will be considered as a limit of the period only","Menentukan stempel waktu dalam UTC untuk laporan pengamatan pertama dan terakhir dalam satu hari. Jika waktu 'Ke' tidak sesuai dengan waktu 'Dari' dan interval pelaporan yang ditentukan, itu akan dianggap sebagai batas periode saja",1,,,*,1,1,0,reporting
+,SCHE_DAY,Schedule-Day,Jadwal - Hari,"Specify the weekdays during wich observations are typically made, in UTC","Tentukan hari kerja selama pengamatan biasanya dilakukan, dalam UTC",1,,,*,1,1,0,reporting
+,SCHE_MONTH,Schedule-Month,Jadwal - Bulan,Specify the months of year during wich observations are typically made,Tentukan bulan-bulan dalam setahun di mana pengamatan biasanya dilakukan,1,,,*,1,1,0,reporting
+,SCHE_DIURNAL,Schedule-Diurnal base time,Jadwal - Waktu dasar diurnal,"The time (typically hour of the day) to which the daily (24h) statistics are referenced to [see WMDS 6-07, Diural base time]. That means if one day in your statistical analysis is starting and ending at midnight, the diural base time is 00:00. If a dat is defined to start at noon until noon of the next day, the diural base time would be 12:00","Waktu (biasanya jam dalam sehari) yang menjadi acuan statistik harian (24 jam) [lihat WMDS 6-07, Waktu dasar diural]. Itu berarti jika suatu hari dalam analisis statistik Anda dimulai dan berakhir pada tengah malam, waktu dasar diural adalah 00:00. Jika suatu tanggal ditetapkan untuk dimulai pada siang hari hingga siang hari berikutnya, waktu dasar diural adalah 12:00",1,,,**,1,1,0,reporting
+,OBS,Number of observations in reporting period,Jumlah observasi dalam periode pelaporan,Specify the number of observations made in the reporting period,Tentukan jumlah pengamatan yang dilakukan dalam periode pelaporan,1,,,,1,0,0,reporting
+,MEASURMENT,Measurement unit,Unit pengukuran,"Real scalar quantity, defined and adopted by convention, with which any other quantity of the same kind can be compared to wexpress the ration of the two quantities as a number [see WMDS 1-02, Measurement unit]","Besaran skalar nyata, ditentukan dan diadopsi oleh konvensi, yang dengannya besaran lain dari jenis yang sama dapat dibandingkan dengan w menyatakan rasio dua besaran sebagai suatu bilangan [lihat WMDS 1-02, Satuan pengukuran]",1,,,**,1,1,0,reporting
+,POLICY,Data policy,Kebijakan data,"Details relating to the use and limitations surrounding data imposed by the supervising organization. [see WMDS 9-02, Data policy/use constraints]","Rincian yang berkaitan dengan penggunaan dan batasan seputar data yang diberlakukan oleh organisasi pengawas. [lihat WMDS 9-02, Kebijakan data/kendala penggunaan]",,,,**,0,1,0,reporting
+,INTERVAL,Spatial reporting interval (m),Interval pelaporan spasial (m),"Only applicable to remote sensing observations and mobile platforms in general. For most remote sensing observations, this will be strongly correlated with ""Temporal reporting interval"" (WMDS 7-04). Specify a representative value (e.g., the median square root of a pixel area), dimension is length","Hanya berlaku untuk pengamatan penginderaan jauh dan platform seluler secara umum. Untuk sebagian besar pengamatan penginderaan jauh, ini akan sangat berkorelasi dengan ""Interval pelaporan temporal"" (WMDS 7-04). Tentukan nilai perwakilan (misalnya, akar kuadrat median dari area piksel), dimensi adalah panjang",1,,,**,0,1,0,reporting
+,TIMELINESS,Timeliness,Ketepatan waktu,"Specify the usual time lag until the observational data become available to the end user. [see WMDS 7-13, Latency (of reporting)]","Tentukan jeda waktu yang biasa sampai data pengamatan tersedia bagi pengguna akhir. [lihat WMDS 7-13, Latensi (pelaporan)]",1,,,,0,1,0,reporting
+,RESOLUTION,Numerical resolution,Resolusi numerik,"Number of digits indicating the precision in wich a numerical quantity is reported. Note this does not inform about the measurement uncertainity. [see WMDS 7-12, Numerical resolution]","Jumlah digit yang menunjukkan presisi di mana kuantitas numerik dilaporkan. Catatan ini tidak menginformasikan tentang ketidakpastian pengukuran. [lihat WMDS 7-12, Resolusi numerik]",1,,,,0,1,0,reporting
+,LEVEL,Level of data,Tingkat data,"Level of data processing. [see WMDS 7-06, Level of data]","Tingkat pemrosesan data. [lihat WMDS 7-06, Tingkat data]",1,,,,0,1,0,reporting
+,FORMAT,Data format,Format data,"Specify the primary data transmission format for the observations. Note that products derived from the data may be using a different format. [see WMDS 7-07, Data format]","Tentukan format transmisi data primer untuk observasi. Perhatikan bahwa produk yang berasal dari data mungkin menggunakan format yang berbeda. [lihat WMDS 7-07, Format data]",1,,,,0,1,0,reporting
+,VERSION,Data format version,Versi format data,"Specify the version of the data format used. [see WMDS 7-08, Data format version]","Tentukan versi format data yang digunakan. [lihat WMDS 7-08, Versi format data]",,,,,0,1,0,reporting
+,DATUM,Reference datum,Referensi datum,"Briefly describe reerence datum to which the observed varable is reported. [see WMDS 7-11, Reference datum]","Jelaskan secara singkat datum referensi yang melaporkan variabel yang diamati. [lihat WMDS 7-11, Referensi datum]",,,,**,0,1,0,reporting
+,TIME_SOURCE,Reference time source,Referensi sumber waktu ,"Specify the source for date and time of the observations. [see WMDS 7-10, Reference time]","Tentukan sumber untuk tanggal dan waktu pengamatan. [lihat WMDS 7-10, Referensi waktu]",,,,,0,1,0,reporting
+,OBSERVATION_STANDART,Is the observation traceeable to standard?,Apakah pengamatan dapat dilacak ke standar?,"Statement defining traceability to a standard, indcluding sequence of measurement standards and calibrations that used to relate a measurement result to a reference [VIM 3 2.4.2] [ WMDS 8-05, Treaceability]","Pernyataan yang mendefinisikan ketertelusuran ke standar, termasuk urutan standar pengukuran dan kalibrasi yang digunakan untuk menghubungkan hasil pengukuran dengan referensi [VIM 3 2.4.2] [ WMDS 8-05, Treaceability]",,,,,0,1,0,reporting
+,QUALITY_FLAGGING,Data quality flagging system,Sistem penandaan kualitas data,Indicate which data quality flagging system is used to characterize data quality. A publicly accesible reference is acceptable,Tunjukkan sistem penandaan kualitas data mana yang digunakan untuk mengkarakterisasi kualitas data. Referensi yang dapat diakses publik dapat diterima,,,,,0,1,0,reporting
+,PRIMARY_OBSERVATION,Primary observation,Pengamatan utama,"Indicate whether the observation is the primary/official one or an additional/supplementary observation. [see WMDS 5-14, Status of observation]","Tunjukkan apakah pengamatan tersebut merupakan pengamatan primer/resmi atau pengamatan tambahan/tambahan. [lihat WMDS 5-14, Status pengamatan]",,,,,0,1,0,reporting
+,MEANING_TIMESTAMPP,Meaning of timestampp in data reports,Arti timestampp dalam laporan data,"Specify wheter timestamps indicate the beginning, middle, or end of a reporting period.","Tentukan apakah stempel waktu menunjukkan awal, tengah, atau akhir periode pelaporan.",,,,**,0,1,0,reporting
+,TITTLE_WORK,Attribution-Title of work,Atribusi - Judul karya,,,,,,,0,1,0,reporting
+,ATTRIBUTION_URL,Attribution-Attribution (URL),Atribusi - Atribusi (URL),,,,,,,0,1,0,reporting
+,ORIGINATOR,Attribution-Originator of work,Atribusi - Pengarang karya,,,,,,,0,1,0,reporting
+,SOURCE_URL,Attribution-Source work is based on (URL), Atribusi - Pekerjaan sumber didasarkan pada (URL),,,,,,,0,1,0,reporting

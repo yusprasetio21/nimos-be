@@ -1,0 +1,10 @@
+notation,name.en,name.id,description.en,description.id
+depression,A depression,Cekungan,"Lower than surrounding land beyond a 50 m radius, with no surface outlet for water.","Lebih rendah dari tanah sekitarnya di luar radius 50 m, tanpa saluran keluar untuk air."
+flat,A flat,Datar,"Slope less than 3 degrees and not a hilltop, ridge, valley bottom or depression.","Kemiringan kurang dari 3 derajat dan bukan merupakan puncak bukit, punggung bukit, dasar lembah atau cekungan."
+hilltop,A hilltop,Puncak bukit,Higher than all or nearly all of the surrounding land beyond a 50 m radius.,Lebih tinggi dari semua atau hampir semua tanah di sekitarnya di luar radius 50 m.
+ridge,A ridge,Punggung bukit,"Higher than all or nearly all of the surrounding land, but elongated and extending beyond a 50 m radius.","Lebih tinggi dari semua atau hampir semua tanah di sekitarnya, tetapi memanjang dan melampaui radius 50 m."
+saddle,A saddle,Pelana,A depression located along the axial trend of an anticline; an area confined on two sides by downward slopes and on two sides by upward slopes.,Cekungan yang terletak di sepanjang tren aksial antiklin; suatu daerah yang dibatasi pada dua sisinya oleh lereng ke bawah dan pada dua sisinya oleh lereng ke atas.
+slope,A slope,Lereng,"Neither crest nor depression or valley bottom, and with slope more than 3 degrees.","Bukan puncak maupun cekungan atau dasar lembah, dan dengan kemiringan lebih dari 3 derajat."
+valleyBottom,A valley bottom,Dasar lembah,"Lower than nearly all of surrounding land beyond a 50 m radius, but water can flow out.","Lebih rendah dari hampir semua tanah di sekitarnya di luar radius 50 m, tetapi air dapat mengalir keluar."
+inapplicable,inapplicable,tidak dapat diterapkan,None of the codes in the table are applicable in the context of this particular station/platform.,Tak satu pun dari kode dalam tabel yang berlaku dalam konteks stasiun/platform tertentu ini.
+unknown,unknown,tidak diketahui,Unknown local topography,Topografi lokal tidak diketahui

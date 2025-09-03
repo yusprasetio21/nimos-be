@@ -1,0 +1,31 @@
+name: 'SurfaceRoughnessType List'
+description: |-
+
+  APIs for viewing surface_roughness_types list
+endpoints:
+  -
+    httpMethods:
+      - GET
+    uri: api/lists/types/surface-roughness-types
+    metadata:
+      title: 'Display a listing of the resource.'
+      description: ''
+      authenticated: false
+      custom: []
+    headers:
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters: []
+    queryParameters: []
+    bodyParameters: []
+    responses:
+      -
+        status: 200
+        content: '{"environment":{"application_name":"Sistem Metadata","laravel_version":"9.38.0","php_version":"8.1.11","composer_version":"2.4.3","environment":"local","debug_mode":"ENABLED","url":"localhost:${APP_PORT}","maintenance_mode":"OFF"},"cache":{"config":"CACHED","events":"NOT CACHED","routes":"CACHED","views":"NOT CACHED"},"drivers":{"broadcasting":"log","cache":"redis","database":"pgsql","logs":"stack \/ daily","mail":"smtp","octane":"swoole","queue":"redis","session":"redis"}}'
+        headers:
+          cache-control: 'no-cache, private'
+          content-type: application/json
+          vary: Origin
+          set-cookie: 'XSRF-TOKEN=eyJpdiI6IlFNYXl5YXViMmZ4TTVSZmpha3hkNlE9PSIsInZhbHVlIjoibllGY2NZN3QwK1Y3VFJLNk9DWlJhOGVaVDl5dkdJYmVjOUhKSWV2VzlHNFdPcVdsVmwxT0lKNnh6d2VFRWMzODdhRzdJaFRNM2VoelVQSFhCVjJod0JXUHREV29iUmdTOHNENDdsVnJqS1oyWlpMam1CbjZuVGErRldvcVRXeHoiLCJtYWMiOiI2NzJkZGY3NzVjYjAzNTE0ZDNlOTRjYWM1OTU5ZmJiM2MzMjczODcyZDU3ZjcwMzEyYzFmNWIyMzBiNzFiYWU4IiwidGFnIjoiIn0%3D; expires=Wed, 02 Nov 2022 12:26:06 GMT; Max-Age=7200; path=/; domain=localhost; samesite=lax; sistem_metadata_session=eyJpdiI6Im9ZT3lDdDJ2YklIcWtXc2k5QVlSemc9PSIsInZhbHVlIjoiK2VYbEdFMXh4VE81dmpFQWFwZCtzSE4yZjZtU29XSkorOWJ1NjRKdlNkUHpQM1pFWDF3QjFrZkxsUVpmY0I5dy9qaG5XZHlDK2tqWDZYZEUvWFJTWmJwMVhZbVk4cEpITzZoTEIyK1k3dCtTTklQYmtLemFoYTBURnpjSTRkYXciLCJtYWMiOiJjOWVjMGM4ZWUwMzZjN2IxZDY0NGM2NDAyZWQ3Mzc2MzIyZmQyMDM5ODViMDdhNDRjZWY0ODQ4OWUxNjc2YWVjIiwidGFnIjoiIn0%3D; expires=Wed, 02 Nov 2022 12:26:06 GMT; Max-Age=7200; path=/; domain=localhost; httponly; samesite=lax'
+        description: null
+    responseFields: []
